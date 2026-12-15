@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="REV" style="id">n</book>
   <para style="ide">UTF-8
 </para>
@@ -53,7 +53,7 @@
 <verse eid="REV 1:1"/><verse number="2" style="v" sid="REV 1:2"/>जिसने परमेश्वर के वचन और यीशु मसीह की गवाही, अर्थात् जो कुछ उसने देखा था उसकी गवाही दी।
 <verse eid="REV 1:2"/><verse number="3" style="v" sid="REV 1:3"/>धन्य है वह जो इस भविष्यद्वाणी के वचन को पढ़ता है, और वे जो सुनते हैं और इसमें लिखी हुई बातों को मानते हैं, क्योंकि समय निकट है।
 <verse eid="REV 1:3"/></para>
-  <para style="s">सातों कलीसियाओं को यूहन्ना का अभिवादन
+  <para style="s" vid="REV 1:3">सातों कलीसियाओं को यूहन्ना का अभिवादन
 </para>
   <para style="p"><verse number="4" style="v" sid="REV 1:4"/>यूहन्ना की ओर से आसिया की सात कलीसियाओं के नाम: उसकी ओर से जो है, और जो था, और जो आनेवाला है; और उन सात आत्माओं की ओर से, जो उसके सिंहासन के सामने हैं,
 <verse eid="REV 1:4"/></para>
@@ -64,7 +64,7 @@
 <verse eid="REV 1:7"/></para>
   <para style="p"><verse number="8" style="v" sid="REV 1:8"/>प्रभु परमेश्वर, जो है, और जो था, और जो आनेवाला है; जो सर्वशक्तिमान है: यह कहता है, “मैं ही <char style="it" closed="true">अल्फा और ओमेगा</char><note style="f" caller="+"> <char style="fr" closed="false">1:8 </char><char style="fq" closed="false">अल्फा और ओमेगा: </char><char style="ft" closed="false">ये यूनानी वर्णमाला के प्रथम और अन्तिम अक्षर हैं, और प्रथम और अन्तिम का भाव प्रकट करते हैं।</char></note> हूँ।” <char style="bdit" closed="true">(प्रका. 22:13, यशा. 41:4, यशा. 44:6) </char>
 <verse eid="REV 1:8"/></para>
-  <para style="s">यूहन्ना को मसीह का दर्शन
+  <para style="s" vid="REV 1:8">यूहन्ना को मसीह का दर्शन
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 1:9"/>मैं यूहन्ना, जो तुम्हारा भाई, और यीशु के क्लेश, और राज्य, और धीरज में तुम्हारा सहभागी हूँ, परमेश्वर के वचन, और यीशु की गवाही के कारण पतमुस नामक टापू में था।
 <verse eid="REV 1:9"/><verse number="10" style="v" sid="REV 1:10"/><char style="it" closed="true">मैं प्रभु के दिन आत्मा में आ गया</char><note style="f" caller="+"> <char style="fr" closed="false">1:10 </char><char style="fq" closed="false">मैं प्रभु के दिन आत्मा में आ गया: </char><char style="ft" closed="false">“आत्मा” शब्द या तो पवित्र आत्मा को दर्शाने के लिए उल्लेख किया गया हैं, या पवित्र आत्मा द्वारा उत्पन्न मन की स्थिति है।</char></note>, और अपने पीछे तुरही का सा बड़ा शब्द यह कहते सुना,
@@ -80,14 +80,14 @@
 <verse eid="REV 1:18"/></para>
   <para style="p"><verse number="19" style="v" sid="REV 1:19"/><char style="wj" closed="true">“इसलिए जो बातें तूने देखीं हैं और जो बातें हो रही हैं; और जो इसके बाद होनेवाली हैं, उन सब को लिख ले।”</char>
 <verse eid="REV 1:19"/><verse number="20" style="v" sid="REV 1:20"/><char style="wj" closed="true">अर्थात् उन सात तारों का भेद जिन्हें तूने मेरे दाहिने हाथ में देखा था, और उन सात सोने की दीवटों का भेद: वे सात तारे सातों कलीसियाओं के स्वर्गदूत हैं, और वे सात दीवट सात कलीसियाएँ हैं।</char>
-<verse eid="REV 1:20"/><verse eid="REV 1:20"/></para>
+<verse eid="REV 1:20"/></para>
   <chapter eid="REV 1"/>
   <chapter number="2" style="c" sid="REV 2"/>
   <para style="s">इफिसुस - प्रेमहीन कलीसिया
 </para>
   <para style="p"><verse number="1" style="v" sid="REV 2:1"/><char style="wj" closed="true">“इफिसुस की कलीसिया के स्वर्गदूत को यह लिख:</char>
 </para>
-  <para style="p"><char style="wj" closed="true">“जो सातों तारे अपने दाहिने हाथ में लिए हुए है, और सोने की सातों दीवटों के बीच में फिरता है, वह यह कहता है:</char>
+  <para style="p" vid="REV 2:1"><char style="wj" closed="true">“जो सातों तारे अपने दाहिने हाथ में लिए हुए है, और सोने की सातों दीवटों के बीच में फिरता है, वह यह कहता है:</char>
 <verse eid="REV 2:1"/><verse number="2" style="v" sid="REV 2:2"/><char style="wj" closed="true">मैं तेरे काम, और तेरे परिश्रम, और तेरे धीरज को जानता हूँ; और यह भी कि तू बुरे लोगों को तो देख नहीं सकता; और जो अपने आपको प्रेरित कहते हैं, और हैं नहीं, उन्हें तूने परखकर झूठा पाया।</char>
 <verse eid="REV 2:2"/><verse number="3" style="v" sid="REV 2:3"/><char style="wj" closed="true">और तू धीरज धरता है, और मेरे नाम के लिये दुःख उठाते-उठाते थका नहीं।</char>
 <verse eid="REV 2:3"/><verse number="4" style="v" sid="REV 2:4"/><char style="wj" closed="true">पर मुझे तेरे विरुद्ध यह कहना है कि तूने अपना पहला सा प्रेम छोड़ दिया है।</char>
@@ -95,7 +95,7 @@
 <verse eid="REV 2:5"/><verse number="6" style="v" sid="REV 2:6"/><char style="wj" closed="true">पर हाँ, तुझ में यह बात तो है, कि तू नीकुलइयों के कामों से घृणा करता है, जिनसे मैं भी घृणा करता हूँ।</char> <char style="bdit" closed="true">(भज. 139:21) </char>
 <verse eid="REV 2:6"/><verse number="7" style="v" sid="REV 2:7"/><char style="wj" closed="true">जिसके कान हों, वह सुन ले कि पवित्र आत्मा कलीसियाओं से क्या कहता है:</char> <char style="it" closed="true"><char style="wj" closed="true">जो जय पाए<note style="f" caller="+"> <char style="fr" closed="false">2:7 </char><char style="fq" closed="false">जो जय पाए: </char><char style="ft" closed="false">उसके लिए जो जय प्राप्त करें या जो विजेता है।</char></note></char></char><char style="wj" closed="true">, मैं उसे उस जीवन के पेड़ में से जो परमेश्वर के स्वर्गलोक में है, फल खाने को दूँगा।</char> <char style="bdit" closed="true">(प्रका. 2:11) </char>
 <verse eid="REV 2:7"/></para>
-  <para style="s">स्मुरना - सताई हुई कलीसिया
+  <para style="s" vid="REV 2:7">स्मुरना - सताई हुई कलीसिया
 </para>
   <para style="p"><verse number="8" style="v" sid="REV 2:8"/><char style="wj" closed="true">“स्मुरना की कलीसिया के स्वर्गदूत को यह लिख: “जो प्रथम और अन्तिम है; जो मर गया था और अब जीवित हो गया है, वह यह कहता है:</char> <char style="bdit" closed="true">(प्रका. 1:17-18) </char>
 <verse eid="REV 2:8"/></para>
@@ -103,11 +103,11 @@
 <verse eid="REV 2:9"/><verse number="10" style="v" sid="REV 2:10"/><char style="wj" closed="true">जो दुःख तुझको झेलने होंगे, उनसे मत डर: क्योंकि, शैतान तुम में से कुछ को जेलखाने में डालने पर है ताकि तुम परखे जाओ; और तुम्हें दस दिन तक क्लेश उठाना होगा। प्राण देने तक विश्वासयोग्य रह; तो मैं तुझे जीवन का मुकुट दूँगा।</char> <char style="bdit" closed="true">(याकू. 1:12) </char>
 <verse eid="REV 2:10"/><verse number="11" style="v" sid="REV 2:11"/><char style="wj" closed="true">जिसके कान हों, वह सुन ले कि आत्मा कलीसियाओं से क्या कहता है: जो जय पाए, उसको दूसरी मृत्यु से हानि न पहुँचेगी।</char>
 <verse eid="REV 2:11"/></para>
-  <para style="s">पिरगमुन - समझौता की हुई कलीसिया
+  <para style="s" vid="REV 2:11">पिरगमुन - समझौता की हुई कलीसिया
 </para>
   <para style="p"><verse number="12" style="v" sid="REV 2:12"/><char style="wj" closed="true">“पिरगमुन की कलीसिया के स्वर्गदूत को यह लिख:</char>
 </para>
-  <para style="p"><char style="wj" closed="true">“जिसके पास तेज दोधारी तलवार है, वह यह कहता है:</char>
+  <para style="p" vid="REV 2:12"><char style="wj" closed="true">“जिसके पास तेज दोधारी तलवार है, वह यह कहता है:</char>
 <verse eid="REV 2:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 2:13"/><char style="wj" closed="true">“मैं यह तो जानता हूँ, कि तू वहाँ रहता है जहाँ शैतान का सिंहासन है, और मेरे नाम पर स्थिर रहता है; और मुझ पर विश्वास करने से उन दिनों में भी पीछे नहीं हटा जिनमें मेरा विश्वासयोग्य साक्षी अन्तिपास, तुम्हारे बीच उस स्थान पर मारा गया जहाँ शैतान रहता है।</char>
 <verse eid="REV 2:13"/><verse number="14" style="v" sid="REV 2:14"/><char style="wj" closed="true">पर मुझे तेरे विरुद्ध कुछ बातें कहनी हैं, क्योंकि तेरे यहाँ कुछ तो ऐसे हैं, जो</char> <char style="it" closed="true"><char style="wj" closed="true">बिलाम की शिक्षा<note style="f" caller="+"> <char style="fr" closed="false">2:14 </char><char style="fq" closed="false">बिलाम की शिक्षा: </char><char style="ft" closed="false">अर्थात् वही शिक्षाएँ बिलाम ने दी थी अत: वे बिलाम के साथ रखने योग्य थे।</char></note></char></char> <char style="wj" closed="true">को मानते हैं, जिसने बालाक को इस्राएलियों के आगे ठोकर का कारण रखना सिखाया, कि वे मूर्तियों पर चढ़ाई गई वस्तुएँ खाएँ, और व्यभिचार करें।</char> <char style="bdit" closed="true">(2 पत. 2:15, गिन. 31:16) </char>
@@ -115,11 +115,11 @@
 <verse eid="REV 2:15"/><verse number="16" style="v" sid="REV 2:16"/><char style="wj" closed="true">अतः मन फिरा, नहीं तो मैं तेरे पास शीघ्र ही आकर, अपने मुख की तलवार से उनके साथ लड़ूँगा।</char> <char style="bdit" closed="true">(प्रका. 2:5) </char>
 <verse eid="REV 2:16"/><verse number="17" style="v" sid="REV 2:17"/><char style="wj" closed="true">जिसके कान हों, वह सुन ले कि पवित्र आत्मा कलीसियाओं से क्या कहता है; जो जय पाए, उसको मैं गुप्त मन्ना में से दूँगा, और उसे एक श्वेत पत्थर भी दूँगा; और उस पत्थर पर एक नाम लिखा हुआ होगा, जिसे उसके पानेवाले के सिवाय और कोई न जानेगा।</char> <char style="bdit" closed="true">(प्रका. 2:7) </char>
 <verse eid="REV 2:17"/></para>
-  <para style="s">थुआतीरा - भ्रष्ट कलीसिया
+  <para style="s" vid="REV 2:17">थुआतीरा - भ्रष्ट कलीसिया
 </para>
   <para style="p"><verse number="18" style="v" sid="REV 2:18"/><char style="wj" closed="true">“थुआतीरा की कलीसिया के स्वर्गदूत को यह लिख:</char>
 </para>
-  <para style="p"><char style="wj" closed="true">“परमेश्वर का पुत्र जिसकी आँखें आग की ज्वाला के समान, और जिसके पाँव उत्तम पीतल के समान हैं, वह यह कहता है:</char> <char style="bdit" closed="true">(दानि. 10:6) </char>
+  <para style="p" vid="REV 2:18"><char style="wj" closed="true">“परमेश्वर का पुत्र जिसकी आँखें आग की ज्वाला के समान, और जिसके पाँव उत्तम पीतल के समान हैं, वह यह कहता है:</char> <char style="bdit" closed="true">(दानि. 10:6) </char>
 <verse eid="REV 2:18"/><verse number="19" style="v" sid="REV 2:19"/><char style="wj" closed="true">मैं तेरे कामों, और प्रेम, और विश्वास, और सेवा, और धीरज को जानता हूँ, और यह भी कि तेरे पिछले काम पहले से बढ़कर हैं।</char>
 <verse eid="REV 2:19"/><verse number="20" style="v" sid="REV 2:20"/><char style="wj" closed="true">पर मुझे तेरे विरुद्ध यह कहना है, कि तू उस स्त्री ईजेबेल को रहने देता है जो अपने आपको भविष्यद्वक्तिन कहती है, और मेरे दासों को व्यभिचार करने, और मूर्तियों के आगे चढ़ाई गई वस्तुएँ खाना सिखाकर भरमाती है।</char> <char style="bdit" closed="true">(प्रका. 2:14) </char>
 <verse eid="REV 2:20"/><verse number="21" style="v" sid="REV 2:21"/><char style="wj" closed="true">मैंने उसको मन फिराने के लिये अवसर दिया, पर वह अपने व्यभिचार से मन फिराना नहीं चाहती।</char>
@@ -131,25 +131,25 @@
 <verse eid="REV 2:26"/><verse number="27" style="v" sid="REV 2:27"/><char style="wj" closed="true">और वह लोहे का राजदण्ड लिये हुए उन पर राज्य करेगा, जिस प्रकार कुम्हार के मिट्टी के बर्तन चकनाचूर हो जाते हैं: मैंने भी ऐसा ही अधिकार अपने पिता से पाया है।</char>
 <verse eid="REV 2:27"/><verse number="28" style="v" sid="REV 2:28"/><char style="wj" closed="true">और मैं उसे भोर का तारा दूँगा।</char>
 <verse eid="REV 2:28"/><verse number="29" style="v" sid="REV 2:29"/><char style="wj" closed="true">जिसके कान हों, वह सुन ले कि आत्मा कलीसियाओं से क्या कहता है।</char>
-<verse eid="REV 2:29"/><verse eid="REV 2:29"/></para>
+<verse eid="REV 2:29"/></para>
   <chapter eid="REV 2"/>
   <chapter number="3" style="c" sid="REV 3"/>
   <para style="s">सरदीस - मृत कलीसिया
 </para>
   <para style="p"><verse number="1" style="v" sid="REV 3:1"/><char style="wj" closed="true">“सरदीस की कलीसिया के स्वर्गदूत को लिख:</char>
 </para>
-  <para style="p"><char style="wj" closed="true">“जिसके पास परमेश्वर की सात आत्माएँ और सात तारे हैं, यह कहता है कि मैं तेरे कामों को जानता हूँ, कि तू जीवित तो कहलाता है, पर है मरा हुआ।</char>
+  <para style="p" vid="REV 3:1"><char style="wj" closed="true">“जिसके पास परमेश्वर की सात आत्माएँ और सात तारे हैं, यह कहता है कि मैं तेरे कामों को जानता हूँ, कि तू जीवित तो कहलाता है, पर है मरा हुआ।</char>
 <verse eid="REV 3:1"/><verse number="2" style="v" sid="REV 3:2"/><char style="wj" closed="true">जागृत हो, और उन वस्तुओं को जो बाकी रह गई हैं, और जो मिटने को हैं, उन्हें दृढ़ कर; क्योंकि मैंने तेरे किसी काम को अपने परमेश्वर के निकट पूरा नहीं पाया।</char>
 <verse eid="REV 3:2"/><verse number="3" style="v" sid="REV 3:3"/><char style="wj" closed="true">इसलिए स्मरण कर, कि तूने किस रीति से शिक्षा प्राप्त की और सुनी थी, और उसमें बना रह, और मन फिरा: और यदि तू जागृत न रहेगा तो</char> <char style="it" closed="true"><char style="wj" closed="true">मैं चोर के समान आ जाऊँगा<note style="f" caller="+"> <char style="fr" closed="false">3:3 </char><char style="fq" closed="false">मैं चोर के समान आ जाऊँगा: </char><char style="ft" closed="false">अचानक और अनापेक्षित तरीके से।</char></note></char></char> <char style="wj" closed="true">और तू कदापि न जान सकेगा, कि मैं किस घड़ी तुझ पर आ पड़ूँगा।</char>
 <verse eid="REV 3:3"/><verse number="4" style="v" sid="REV 3:4"/><char style="wj" closed="true">पर हाँ, सरदीस में तेरे यहाँ कुछ ऐसे लोग हैं, जिन्होंने अपने-अपने वस्त्र अशुद्ध नहीं किए, वे श्वेत वस्त्र पहने हुए मेरे साथ घूमेंगे, क्योंकि वे इस योग्य हैं।</char>
 <verse eid="REV 3:4"/><verse number="5" style="v" sid="REV 3:5"/><char style="wj" closed="true">जो जय पाए, उसे इसी प्रकार श्वेत वस्त्र पहनाया जाएगा, और मैं उसका नाम जीवन की पुस्तक में से किसी रीति से न काटूँगा, पर उसका नाम अपने पिता और उसके स्वर्गदूतों के सामने मान लूँगा।</char> <char style="bdit" closed="true">(प्रका. 21:27) </char>
 <verse eid="REV 3:5"/><verse number="6" style="v" sid="REV 3:6"/><char style="wj" closed="true">जिसके कान हों, वह सुन ले कि आत्मा कलीसियाओं से क्या कहता है।</char>
 <verse eid="REV 3:6"/></para>
-  <para style="s">फिलदिलफिया - विश्वासयोग्य कलीसिया
+  <para style="s" vid="REV 3:6">फिलदिलफिया - विश्वासयोग्य कलीसिया
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 3:7"/><char style="wj" closed="true">“फिलदिलफिया की कलीसिया के स्वर्गदूत को यह लिख:</char>
 </para>
-  <para style="p"><char style="wj" closed="true">“जो पवित्र और सत्य है, और जो दाऊद की कुँजी रखता है,</char> <char style="it" closed="true"><char style="wj" closed="true">जिसके खोले हुए को कोई बन्द नहीं कर सकता<note style="f" caller="+"> <char style="fr" closed="false">3:7 </char><char style="fq" closed="false">जिसके खोले हुए को कोई बन्द नहीं कर सकता: </char><char style="ft" closed="false">कि उनके राज्य में वह किसी के प्रवेश या बहिष्कार के सम्बंध में पूर्ण नियंत्रण रखता है।</char></note></char></char> <char style="wj" closed="true">और बन्द किए हुए को कोई खोल नहीं सकता, वह यह कहता है,</char> <char style="bdit" closed="true">(अय्यू. 12:14, यशा. 22:22) </char>
+  <para style="p" vid="REV 3:7"><char style="wj" closed="true">“जो पवित्र और सत्य है, और जो दाऊद की कुँजी रखता है,</char> <char style="it" closed="true"><char style="wj" closed="true">जिसके खोले हुए को कोई बन्द नहीं कर सकता<note style="f" caller="+"> <char style="fr" closed="false">3:7 </char><char style="fq" closed="false">जिसके खोले हुए को कोई बन्द नहीं कर सकता: </char><char style="ft" closed="false">कि उनके राज्य में वह किसी के प्रवेश या बहिष्कार के सम्बंध में पूर्ण नियंत्रण रखता है।</char></note></char></char> <char style="wj" closed="true">और बन्द किए हुए को कोई खोल नहीं सकता, वह यह कहता है,</char> <char style="bdit" closed="true">(अय्यू. 12:14, यशा. 22:22) </char>
 <verse eid="REV 3:7"/><verse number="8" style="v" sid="REV 3:8"/><char style="wj" closed="true">मैं तेरे कामों को जानता हूँ। देख, मैंने तेरे सामने एक द्वार खोल रखा है, जिसे कोई बन्द नहीं कर सकता; तेरी सामर्थ्य थोड़ी सी तो है, फिर भी तूने मेरे वचन का पालन किया है और मेरे नाम का इन्कार नहीं किया।</char>
 <verse eid="REV 3:8"/><verse number="9" style="v" sid="REV 3:9"/><char style="wj" closed="true">देख, मैं</char> <char style="it" closed="true"><char style="wj" closed="true">शैतान के उन आराधनालय वालों<note style="f" caller="+"> <char style="fr" closed="false">3:9 </char><char style="fq" closed="false">शैतान के उन आराधनालय वालों: </char><char style="ft" closed="false">इसका अर्थ यह है कि, हालांकि वे यहूदियों से आए थे, और यहूदी होने का बहुत घमण्ड करते थे, परन्तु वे वास्तव में शैतान के प्रभाव के अधीन थे।</char></note></char></char> <char style="wj" closed="true">को तेरे वश में कर दूँगा जो यहूदी बन बैठे हैं, पर हैं नहीं, वरन् झूठ बोलते हैं—मैं ऐसा करूँगा, कि वे आकर तेरे चरणों में दण्डवत् करेंगे, और यह जान लेंगे, कि मैंने तुझ से प्रेम रखा है।</char>
 <verse eid="REV 3:9"/><verse number="10" style="v" sid="REV 3:10"/><char style="wj" closed="true">तूने मेरे धीरज के वचन को थामा है, इसलिए मैं भी तुझे परीक्षा के उस समय बचा रखूँगा, जो पृथ्वी पर रहनेवालों के परखने के लिये सारे संसार पर आनेवाला है।</char>
@@ -157,11 +157,11 @@
 <verse eid="REV 3:11"/><verse number="12" style="v" sid="REV 3:12"/><char style="wj" closed="true">जो जय पाए, उसे मैं अपने परमेश्वर के मन्दिर में एक खम्भा बनाऊँगा; और वह फिर कभी बाहर न निकलेगा; और मैं अपने परमेश्वर का नाम, और अपने परमेश्वर के नगर अर्थात् नये यरूशलेम का नाम, जो मेरे परमेश्वर के पास से स्वर्ग पर से उतरनेवाला है और अपना नया नाम उस पर लिखूँगा।</char> <char style="bdit" closed="true">(प्रका. 21:2, यशा. 65:15, यहे. 48:35) </char>
 <verse eid="REV 3:12"/><verse number="13" style="v" sid="REV 3:13"/><char style="wj" closed="true">जिसके कान हों, वह सुन ले कि आत्मा कलीसियाओं से क्या कहता है।</char>
 <verse eid="REV 3:13"/></para>
-  <para style="s">लौदीकिया - गुनगुनी कलीसिया
+  <para style="s" vid="REV 3:13">लौदीकिया - गुनगुनी कलीसिया
 </para>
   <para style="p"><verse number="14" style="v" sid="REV 3:14"/><char style="wj" closed="true">“लौदीकिया की कलीसिया के स्वर्गदूत को यह लिख:</char>
 </para>
-  <para style="p"><char style="wj" closed="true">“जो आमीन, और विश्वासयोग्य, और सच्चा गवाह है, और परमेश्वर की सृष्टि का मूल कारण है, वह यह कहता है:</char>
+  <para style="p" vid="REV 3:14"><char style="wj" closed="true">“जो आमीन, और विश्वासयोग्य, और सच्चा गवाह है, और परमेश्वर की सृष्टि का मूल कारण है, वह यह कहता है:</char>
 <verse eid="REV 3:14"/></para>
   <para style="p"><verse number="15" style="v" sid="REV 3:15"/><char style="wj" closed="true">“मैं तेरे कामों को जानता हूँ कि तू न तो ठंडा है और न गर्म; भला होता कि तू ठंडा या गर्म होता।</char>
 <verse eid="REV 3:15"/><verse number="16" style="v" sid="REV 3:16"/><char style="wj" closed="true">इसलिए कि तू गुनगुना है, और न ठंडा है और न गर्म, मैं तुझे अपने मुँह से उगलने पर हूँ।</char>
@@ -171,7 +171,7 @@
 <verse eid="REV 3:19"/><verse number="20" style="v" sid="REV 3:20"/><char style="wj" closed="true">देख, मैं द्वार पर खड़ा हुआ खटखटाता हूँ; यदि कोई मेरा शब्द सुनकर द्वार खोलेगा, तो मैं उसके पास भीतर आकर उसके साथ भोजन करूँगा, और वह मेरे साथ।</char>
 <verse eid="REV 3:20"/><verse number="21" style="v" sid="REV 3:21"/><char style="wj" closed="true">जो जय पाए, मैं उसे अपने साथ अपने सिंहासन पर बैठाऊँगा, जैसा मैं भी जय पाकर अपने पिता के साथ उसके सिंहासन पर बैठ गया।</char>
 <verse eid="REV 3:21"/><verse number="22" style="v" sid="REV 3:22"/><char style="wj" closed="true">जिसके कान हों वह सुन ले कि आत्मा कलीसियाओं से क्या कहता है।”</char>
-<verse eid="REV 3:22"/><verse eid="REV 3:22"/></para>
+<verse eid="REV 3:22"/></para>
   <chapter eid="REV 3"/>
   <chapter number="4" style="c" sid="REV 4"/>
   <para style="s">स्वर्ग में दृश्य
@@ -181,30 +181,30 @@
 <verse eid="REV 4:2"/><verse number="3" style="v" sid="REV 4:3"/>और जो उस पर बैठा है, वह यशब और माणिक्य जैसा दिखाई पड़ता है, और उस सिंहासन के चारों ओर मरकत के समान एक मेघधनुष दिखाई देता है। <char style="bdit" closed="true">(यहे. 1:28) </char>
 <verse eid="REV 4:3"/><verse number="4" style="v" sid="REV 4:4"/>उस सिंहासन के चारों ओर चौबीस सिंहासन है; और इन सिंहासनों पर चौबीस प्राचीन श्वेत वस्त्र पहने हुए बैठे हैं, और उनके सिरों पर सोने के मुकुट हैं। <char style="bdit" closed="true">(प्रका. 11:16) </char>
 <verse eid="REV 4:4"/></para>
-  <para style="s">स्वर्ग में आराधना
+  <para style="s" vid="REV 4:4">स्वर्ग में आराधना
 </para>
   <para style="p"><verse number="5" style="v" sid="REV 4:5"/><char style="it" closed="true">उस सिंहासन में से बिजलियाँ और गर्जन निकलते हैं</char><note style="f" caller="+"> <char style="fr" closed="false">4:5 </char><char style="fq" closed="false">उस सिंहासन में से बिजलियाँ और गर्जन निकलते हैं: </char><char style="ft" closed="false">उसके गौरव और महिमा को व्यक्त करता हैं जो उस पर बैठा है,</char></note> और सिंहासन के सामने आग के सात दीपक जल रहे हैं, वे परमेश्वर की सात आत्माएँ हैं, <char style="bdit" closed="true">(जक. 4:2) </char>
 <verse eid="REV 4:5"/><verse number="6" style="v" sid="REV 4:6"/>और उस सिंहासन के सामने मानो बिल्लौर के <char style="it" closed="true">समान काँच के जैसा समुद्र है</char><note style="f" caller="+"> <char style="fr" closed="false">4:6 </char><char style="fq" closed="false">समान काँच के जैसा समुद्र है: </char><char style="ft" closed="false">अर्थात्, वह शीशे की तरह पारदर्शी था। यह पूरी तरह से साफ था।</char></note>,
 </para>
-  <para style="p">और सिंहासन के बीच में और सिंहासन के चारों ओर चार प्राणी हैं, जिनके आगे-पीछे आँखें ही आँखें हैं। <char style="bdit" closed="true">(यहे. 10:12) </char>
+  <para style="p" vid="REV 4:6">और सिंहासन के बीच में और सिंहासन के चारों ओर चार प्राणी हैं, जिनके आगे-पीछे आँखें ही आँखें हैं। <char style="bdit" closed="true">(यहे. 10:12) </char>
 <verse eid="REV 4:6"/><verse number="7" style="v" sid="REV 4:7"/>पहला प्राणी सिंह के समान है, और दूसरा प्राणी बछड़े के समान है, तीसरे प्राणी का मुँह मनुष्य के समान है, और चौथा प्राणी उड़ते हुए उकाब के समान है। <char style="bdit" closed="true">(यहे. 1:10, यहे. 10:14) </char>
 <verse eid="REV 4:7"/><verse number="8" style="v" sid="REV 4:8"/>और चारों प्राणियों के छः छः पंख हैं, और चारों ओर, और भीतर आँखें ही आँखें हैं; और वे रात-दिन बिना विश्राम लिए यह कहते रहते हैं, <char style="bdit" closed="true">(यशा. 6:2,3) </char>
 </para>
-  <para style="q">“पवित्र, पवित्र, पवित्र प्रभु परमेश्वर, सर्वशक्तिमान,
+  <para style="q" vid="REV 4:8">“पवित्र, पवित्र, पवित्र प्रभु परमेश्वर, सर्वशक्तिमान,
 </para>
-  <para style="q">जो था, और जो है, और जो आनेवाला है।”
+  <para style="q" vid="REV 4:8">जो था, और जो है, और जो आनेवाला है।”
 <verse eid="REV 4:8"/></para>
   <para style="p"><verse number="9" style="v" sid="REV 4:9"/>और जब वे प्राणी उसकी जो सिंहासन पर बैठा है, और जो युगानुयुग जीविता है, महिमा और आदर और धन्यवाद करेंगे। <char style="bdit" closed="true">(दानि. 12:7) </char>
 <verse eid="REV 4:9"/><verse number="10" style="v" sid="REV 4:10"/>तब चौबीसों प्राचीन सिंहासन पर बैठनेवाले के सामने गिर पड़ेंगे, और उसे जो युगानुयुग जीविता है प्रणाम करेंगे; <char style="it" closed="true">और अपने-अपने मुकुट सिंहासन के सामने</char><note style="f" caller="+"> <char style="fr" closed="false">4:10 </char><char style="fq" closed="false">और अपने-अपने मुकुट सिंहासन के सामने: </char><char style="ft" closed="false">उन्हें ताज पहने हुए दिखाया गया है अर्थात् जयवन्त और राजाओं के रूप में, और दर्शाया गया है कि वे अपने-अपने मुकुट उसके पाँव में डाल रहे है, यह इस बात का प्रतीक है कि उनकी विजय का श्रेय उसी को जाता है।</char></note> यह कहते हुए डाल देंगे, <char style="bdit" closed="true">(भज. 47:8) </char>
 <verse eid="REV 4:10"/></para>
   <para style="q"><verse number="11" style="v" sid="REV 4:11"/>“हे हमारे प्रभु, और परमेश्वर, तू ही महिमा,
 </para>
-  <para style="q">और आदर, और सामर्थ्य के योग्य है;
+  <para style="q" vid="REV 4:11">और आदर, और सामर्थ्य के योग्य है;
 </para>
-  <para style="q">क्योंकि तू ही ने सब वस्तुएँ सृजीं और
+  <para style="q" vid="REV 4:11">क्योंकि तू ही ने सब वस्तुएँ सृजीं और
 </para>
-  <para style="q">तेरी ही इच्छा से, वे अस्तित्व में थीं और सृजी गईं।”
-<verse eid="REV 4:11"/><verse eid="REV 4:11"/></para>
+  <para style="q" vid="REV 4:11">तेरी ही इच्छा से, वे अस्तित्व में थीं और सृजी गईं।”
+<verse eid="REV 4:11"/></para>
   <chapter eid="REV 4"/>
   <chapter number="5" style="c" sid="REV 5"/>
   <para style="s">मुहरबन्द पुस्तक कौन खोल सकता है?
@@ -221,23 +221,23 @@
 <verse eid="REV 5:8"/></para>
   <para style="q"><verse number="9" style="v" sid="REV 5:9"/>और वे यह नया गीत गाने लगे,
 </para>
-  <para style="q">“तू इस पुस्तक के लेने, और उसकी मुहरें खोलने के योग्य है;
+  <para style="q" vid="REV 5:9">“तू इस पुस्तक के लेने, और उसकी मुहरें खोलने के योग्य है;
 </para>
-  <para style="q">क्योंकि तूने वध होकर अपने लहू से हर एक कुल, और भाषा, और लोग, और जाति में से
+  <para style="q" vid="REV 5:9">क्योंकि तूने वध होकर अपने लहू से हर एक कुल, और भाषा, और लोग, और जाति में से
 </para>
-  <para style="q">परमेश्वर के लिये लोगों को मोल लिया है। <char style="bdit" closed="true">(प्रका. 5:12) </char>
+  <para style="q" vid="REV 5:9">परमेश्वर के लिये लोगों को मोल लिया है। <char style="bdit" closed="true">(प्रका. 5:12) </char>
 <verse eid="REV 5:9"/></para>
   <para style="q"><verse number="10" style="v" sid="REV 5:10"/>“और उन्हें हमारे परमेश्वर के लिये एक राज्य और याजक बनाया;
 </para>
-  <para style="q">और वे पृथ्वी पर राज्य करते हैं।” <char style="bdit" closed="true">(प्रका. 1:6) </char>
+  <para style="q" vid="REV 5:10">और वे पृथ्वी पर राज्य करते हैं।” <char style="bdit" closed="true">(प्रका. 1:6) </char>
 <verse eid="REV 5:10"/></para>
-  <para style="s">स्वर्गदूतों द्वारा मेम्ने की प्रशंसा
+  <para style="s" vid="REV 5:10">स्वर्गदूतों द्वारा मेम्ने की प्रशंसा
 </para>
   <para style="p"><verse number="11" style="v" sid="REV 5:11"/>जब मैंने देखा, तो उस सिंहासन और उन प्राणियों और उन प्राचीनों के चारों ओर बहुत से स्वर्गदूतों का शब्द सुना, जिनकी गिनती लाखों और करोड़ों की थी। <char style="bdit" closed="true">(दानि. 7:10) </char>
 <verse eid="REV 5:11"/><verse number="12" style="v" sid="REV 5:12"/>और वे ऊँचे शब्द से कहते थे, “वध किया हुआ मेम्ना ही सामर्थ्य, और धन, और ज्ञान, और शक्ति, और आदर, और महिमा, और <char style="it" closed="true">स्तुति के योग्य है</char><note style="f" caller="+"> <char style="fr" closed="false">5:12 </char><char style="fq" closed="false">स्तुति के योग्य है: </char><char style="ft" closed="false">यहाँ अर्थ है कि वह योग्य था कि उसे इन सब बातों का श्रेय प्राप्त हो।</char></note>।” <char style="bdit" closed="true">(प्रका. 5:9) </char>
 <verse eid="REV 5:12"/><verse number="13" style="v" sid="REV 5:13"/>फिर मैंने स्वर्ग में, और पृथ्वी पर, और पृथ्वी के नीचे, और समुद्र की सब रची हुई वस्तुओं को, और सब कुछ को जो उनमें हैं, यह कहते सुना, “जो सिंहासन पर बैठा है, उसकी, और मेम्ने की स्तुति, और आदर, और महिमा, और राज्य, युगानुयुग रहे।”
 <verse eid="REV 5:13"/><verse number="14" style="v" sid="REV 5:14"/>और चारों प्राणियों ने आमीन कहा, और प्राचीनों ने गिरकर दण्डवत् किया।
-<verse eid="REV 5:14"/><verse eid="REV 5:14"/></para>
+<verse eid="REV 5:14"/></para>
   <chapter eid="REV 5"/>
   <chapter number="6" style="c" sid="REV 6"/>
   <para style="s">प्रथम मुहर—सफेद घोड़े पर सवार
@@ -245,28 +245,28 @@
   <para style="p"><verse number="1" style="v" sid="REV 6:1"/>फिर मैंने देखा कि <char style="it" closed="true">मेम्ने ने उन सात मुहरों में से एक को खोला</char><note style="f" caller="+"> <char style="fr" closed="false">6:1 </char><char style="fq" closed="false">मेम्ने ने उन सात मुहरों में से एक को खोला: </char><char style="ft" closed="false">यह प्रथम या बाहरी मुहर थी, और उसके खोले जाने से पुस्तक का कुछ भाग खुला की पड़ा जाए।</char></note>; और उन चारों प्राणियों में से एक का गर्जन के समान शब्द सुना, “आ।”
 <verse eid="REV 6:1"/><verse number="2" style="v" sid="REV 6:2"/>मैंने दृष्टि की, और एक श्वेत घोड़ा है, और उसका सवार धनुष लिए हुए है: और उसे एक मुकुट दिया गया, और वह जय करता हुआ निकला कि और भी जय प्राप्त करे।
 <verse eid="REV 6:2"/></para>
-  <para style="s">दूसरी मुहर—युद्ध
+  <para style="s" vid="REV 6:2">दूसरी मुहर—युद्ध
 </para>
   <para style="p"><verse number="3" style="v" sid="REV 6:3"/>जब उसने दूसरी मुहर खोली, तो मैंने दूसरे प्राणी को यह कहते सुना, “आ।”
 <verse eid="REV 6:3"/><verse number="4" style="v" sid="REV 6:4"/>फिर एक और घोड़ा निकला, जो लाल रंग का था; उसके सवार को यह अधिकार दिया गया कि पृथ्वी पर से मेल उठा ले, ताकि लोग एक दूसरे का वध करें; और उसे एक बड़ी तलवार दी गई।
 <verse eid="REV 6:4"/></para>
-  <para style="s">तीसरी मुहर—अकाल
+  <para style="s" vid="REV 6:4">तीसरी मुहर—अकाल
 </para>
   <para style="p"><verse number="5" style="v" sid="REV 6:5"/>जब उसने तीसरी मुहर खोली, तो मैंने तीसरे प्राणी को यह कहते सुना, “आ।” और मैंने दृष्टि की, और एक काला घोड़ा है; और उसके सवार के हाथ में एक तराजू है। <char style="bdit" closed="true">(जक. 6:2,3 जक. 6:6) </char>
 <verse eid="REV 6:5"/><verse number="6" style="v" sid="REV 6:6"/>और मैंने उन चारों प्राणियों के बीच में से एक शब्द यह कहते सुना, “दीनार का सेर भर गेहूँ, और दीनार का तीन सेर जौ, पर तेल, और दाखरस की हानि न करना।”
 <verse eid="REV 6:6"/></para>
-  <para style="s">चौथी मुहर—मृत्यु
+  <para style="s" vid="REV 6:6">चौथी मुहर—मृत्यु
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 6:7"/>और जब उसने चौथी मुहर खोली, तो मैंने चौथे प्राणी का शब्द यह कहते सुना, “आ।”
 <verse eid="REV 6:7"/><verse number="8" style="v" sid="REV 6:8"/>मैंने दृष्टि की, और एक पीला घोड़ा है; और उसके सवार का नाम मृत्यु है; और अधोलोक उसके पीछे-पीछे है और उन्हें पृथ्वी की एक चौथाई पर यह अधिकार दिया गया, कि तलवार, और अकाल, और मरी, और पृथ्वी के वन-पशुओं के द्वारा लोगों को मार डालें। <char style="bdit" closed="true">(यिर्म. 15:2,3) </char>
 <verse eid="REV 6:8"/></para>
-  <para style="s">पाँचवी मुहर—शहीद
+  <para style="s" vid="REV 6:8">पाँचवी मुहर—शहीद
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 6:9"/>जब उसने पाँचवी मुहर खोली, तो मैंने वेदी के नीचे उनके प्राणों को देखा, जो परमेश्वर के वचन के कारण, और उस गवाही के कारण जो उन्होंने दी थी, वध किए गए थे।
 <verse eid="REV 6:9"/><verse number="10" style="v" sid="REV 6:10"/>और उन्होंने बड़े शब्द से पुकारकर कहा, “हे प्रभु, हे पवित्र, और सत्य; तू कब तक न्याय न करेगा? और पृथ्वी के रहनेवालों से हमारे लहू का पलटा कब तक न लेगा?” <char style="bdit" closed="true">(प्रका. 16:5,6) </char>
 <verse eid="REV 6:10"/><verse number="11" style="v" sid="REV 6:11"/>और उनमें से हर एक को श्वेत वस्त्र दिया गया, और उनसे कहा गया, कि और थोड़ी देर तक विश्राम करो, जब तक कि तुम्हारे संगी दास और भाई जो तुम्हारे समान वध होनेवाले हैं, उनकी भी गिनती पूरी न हो ले।
 <verse eid="REV 6:11"/></para>
-  <para style="s">छठवीं मुहर—आतंक
+  <para style="s" vid="REV 6:11">छठवीं मुहर—आतंक
 </para>
   <para style="p"><verse number="12" style="v" sid="REV 6:12"/>जब उसने छठवीं मुहर खोली, तो मैंने देखा कि एक बड़ा <char style="it" closed="true">भूकम्प हुआ</char><note style="f" caller="+"> <char style="fr" closed="false">6:12 </char><char style="fq" closed="false">भूकम्प हुआ: </char><char style="ft" closed="false">भूकम्प, बहुत बड़ी उथल-पुथल या पृथ्वी पर परिवर्तनों को दर्शाता हैं। </char></note>; और सूर्य कम्बल के समान काला, और पूरा चन्द्रमा लहू के समान हो गया। <char style="bdit" closed="true">(योए. 2:10) </char>
 <verse eid="REV 6:12"/><verse number="13" style="v" sid="REV 6:13"/>और आकाश के तारे पृथ्वी पर ऐसे गिर पड़े जैसे बड़ी आँधी से हिलकर अंजीर के पेड़ में से कच्चे फल झड़ते हैं। <char style="bdit" closed="true">(प्रका. 8:10, मत्ती 24:29) </char>
@@ -274,7 +274,7 @@
 <verse eid="REV 6:14"/><verse number="15" style="v" sid="REV 6:15"/>पृथ्वी के राजा, और प्रधान, और सरदार, और धनवान और सामर्थी लोग, और हर एक दास, और हर एक स्वतंत्र, पहाड़ों की गुफाओं और चट्टानों में जा छिपे; <char style="bdit" closed="true">(यशा. 2:10, यशा. 2:19) </char>
 <verse eid="REV 6:15"/><verse number="16" style="v" sid="REV 6:16"/>और पहाड़ों, और चट्टानों से कहने लगे, “हम पर गिर पड़ो; और हमें उसके मुँह से जो सिंहासन पर बैठा है और मेम्ने के प्रकोप से छिपा लो; <char style="bdit" closed="true">(लूका 23:30) </char>
 <verse eid="REV 6:16"/><verse number="17" style="v" sid="REV 6:17"/>क्योंकि उनके प्रकोप का भयानक दिन आ पहुँचा है, अब कौन ठहर सकता है?” <char style="bdit" closed="true">(मला. 3:2, योए. 2:11, नहू. 1:6, सप. 1:14,15, मला. 3:2) </char>
-<verse eid="REV 6:17"/><verse eid="REV 6:17"/></para>
+<verse eid="REV 6:17"/></para>
   <chapter eid="REV 6"/>
   <chapter number="7" style="c" sid="REV 7"/>
   <para style="s">एक अंतराल
@@ -283,7 +283,7 @@
 <verse eid="REV 7:1"/><verse number="2" style="v" sid="REV 7:2"/>फिर मैंने एक और स्वर्गदूत को जीविते परमेश्वर की मुहर लिए हुए पूरब से ऊपर की ओर आते देखा; उसने उन चारों स्वर्गदूतों से जिन्हें पृथ्वी और समुद्र की हानि करने का अधिकार दिया गया था, ऊँचे शब्द से पुकारकर कहा,
 <verse eid="REV 7:2"/><verse number="3" style="v" sid="REV 7:3"/>“जब तक हम अपने परमेश्वर के दासों के माथे पर मुहर न लगा दें, तब तक पृथ्वी और समुद्र और पेड़ों को हानि न पहुँचाना।” <char style="bdit" closed="true">(यहे. 9:4) </char>
 <verse eid="REV 7:3"/></para>
-  <para style="s">इस्राएल के 1,44,000 लोग
+  <para style="s" vid="REV 7:3">इस्राएल के 1,44,000 लोग
 </para>
   <para style="p"><verse number="4" style="v" sid="REV 7:4"/>और जिन पर मुहर दी गई, मैंने उनकी गिनती सुनी, कि इस्राएल की सन्तानों के सब गोत्रों में से एक लाख चौवालीस हजार पर मुहर दी गई:
 <verse eid="REV 7:4"/><verse number="5" style="v" sid="REV 7:5"/>यहूदा के गोत्र में से बारह हजार पर मुहर दी गई, रूबेन के गोत्र में से बारह हजार पर, गाद के गोत्र में से बारह हजार पर,
@@ -291,7 +291,7 @@
 <verse eid="REV 7:6"/><verse number="7" style="v" sid="REV 7:7"/>शमौन के गोत्र में से बारह हजार पर, लेवी के गोत्र में से बारह हजार पर, इस्साकार के गोत्र में से बारह हजार पर,
 <verse eid="REV 7:7"/><verse number="8" style="v" sid="REV 7:8"/>जबूलून के गोत्र में से बारह हजार पर, यूसुफ के गोत्र में से बारह हजार पर, और बिन्यामीन के गोत्र में से बारह हजार पर मुहर दी गई।
 <verse eid="REV 7:8"/></para>
-  <para style="s">क्लेश से एक बड़ी भीड़
+  <para style="s" vid="REV 7:8">क्लेश से एक बड़ी भीड़
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 7:9"/>इसके बाद मैंने दृष्टि की, और हर एक जाति, और कुल, और लोग और भाषा में से एक ऐसी बड़ी भीड़, जिसे कोई गिन नहीं सकता था श्वेत वस्त्र पहने और अपने हाथों में खजूर की डालियाँ लिये हुए सिंहासन के सामने और मेम्ने के सामने खड़ी है;
 <verse eid="REV 7:9"/><verse number="10" style="v" sid="REV 7:10"/>और बड़े शब्द से पुकारकर कहती है, “<char style="it" closed="true">उद्धार के लिये हमारे परमेश्वर का</char><note style="f" caller="+"> <char style="fr" closed="false">7:10 </char><char style="fq" closed="false">उद्धार के लिये हमारे परमेश्वर का: </char><char style="ft" closed="false">जिसका अर्थ हैं, पाप और मृत्यु से उद्धार, अनन्तकाल की आग के दण्ड से बचाव, पवित्र स्वर्ग में प्रवेश – उस शब्द से जो भी अभिप्राय व्यक्त होता है उस पर विजय परमेश्वर से है।</char></note>, जो सिंहासन पर बैठा है, और मेम्ने का जय जयकार हो।” <char style="bdit" closed="true">(प्रका. 19:1, भज. 3:8) </char>
@@ -302,20 +302,20 @@
 <verse eid="REV 7:14"/></para>
   <para style="q"><verse number="15" style="v" sid="REV 7:15"/>“इसी कारण वे परमेश्वर के सिंहासन के सामने हैं,
 </para>
-  <para style="q">और उसके मन्दिर में दिन-रात उसकी सेवा करते हैं;
+  <para style="q" vid="REV 7:15">और उसके मन्दिर में दिन-रात उसकी सेवा करते हैं;
 </para>
-  <para style="q">और जो सिंहासन पर बैठा है, वह उनके ऊपर अपना तम्बू तानेगा। <char style="bdit" closed="true">(प्रका. 22:3, भज. 134:1,2) </char>
+  <para style="q" vid="REV 7:15">और जो सिंहासन पर बैठा है, वह उनके ऊपर अपना तम्बू तानेगा। <char style="bdit" closed="true">(प्रका. 22:3, भज. 134:1,2) </char>
 <verse eid="REV 7:15"/></para>
   <para style="q"><verse number="16" style="v" sid="REV 7:16"/>“वे फिर भूखे और प्यासे न होंगे;
 </para>
-  <para style="q">और न उन पर धूप, न कोई तपन पड़ेगी।
+  <para style="q" vid="REV 7:16">और न उन पर धूप, न कोई तपन पड़ेगी।
 <verse eid="REV 7:16"/></para>
   <para style="q"><verse number="17" style="v" sid="REV 7:17"/>क्योंकि मेम्ना जो सिंहासन के बीच में है, उनकी रखवाली करेगा;
 </para>
-  <para style="q">और उन्हें जीवनरूपी जल के सोतों के पास ले जाया करेगा,
+  <para style="q" vid="REV 7:17">और उन्हें जीवनरूपी जल के सोतों के पास ले जाया करेगा,
 </para>
-  <para style="q">और परमेश्वर उनकी आँखों से सब आँसू पोंछ डालेगा।” <char style="bdit" closed="true">(भज. 23:1, भज. 23:2, यशा. 25:8) </char>
-<verse eid="REV 7:17"/><verse eid="REV 7:17"/></para>
+  <para style="q" vid="REV 7:17">और परमेश्वर उनकी आँखों से सब आँसू पोंछ डालेगा।” <char style="bdit" closed="true">(भज. 23:1, भज. 23:2, यशा. 25:8) </char>
+<verse eid="REV 7:17"/></para>
   <chapter eid="REV 7"/>
   <chapter number="8" style="c" sid="REV 8"/>
   <para style="s">सातवीं मुहर—तुरहियाँ और सोने का धूपदान
@@ -329,26 +329,26 @@
 <verse eid="REV 8:5"/></para>
   <para style="p"><verse number="6" style="v" sid="REV 8:6"/>और वे सातों स्वर्गदूत जिनके पास सात तुरहियां थीं, फूँकने को तैयार हुए।
 <verse eid="REV 8:6"/></para>
-  <para style="s">प्रथम तुरही
+  <para style="s" vid="REV 8:6">प्रथम तुरही
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 8:7"/>पहले स्वर्गदूत ने तुरही फूँकी, और लहू से मिले हुए ओले और आग उत्पन्न हुई, और पृथ्वी पर डाली गई; और एक तिहाई पृथ्वी जल गई, और एक तिहाई पेड़ जल गई, और सब हरी घास भी जल गई। <char style="bdit" closed="true">(यहे. 38:22) </char>
 <verse eid="REV 8:7"/></para>
-  <para style="s">दूसरी तुरही
+  <para style="s" vid="REV 8:7">दूसरी तुरही
 </para>
   <para style="p"><verse number="8" style="v" sid="REV 8:8"/>दूसरे स्वर्गदूत ने तुरही फूँकी, तो मानो आग के समान जलता हुआ एक बड़ा पहाड़ समुद्र में डाला गया; और <char style="it" closed="true">समुद्र भी एक तिहाई लहू हो गया</char><note style="f" caller="+"> <char style="fr" closed="false">8:8 </char><char style="fq" closed="false">समुद्र भी एक तिहाई लहू हो गया: </char><char style="ft" closed="false">लहू के सदृश्य, लहू के जैसा लाल हो गया।</char></note>, <char style="bdit" closed="true">(निर्ग. 7:17, यिर्म. 51:25) </char>
 <verse eid="REV 8:8"/><verse number="9" style="v" sid="REV 8:9"/>और समुद्र की एक तिहाई सृजी हुई वस्तुएँ जो सजीव थीं मर गईं, और एक तिहाई जहाज नाश हो गए।
 <verse eid="REV 8:9"/></para>
-  <para style="s">तीसरी तुरही
+  <para style="s" vid="REV 8:9">तीसरी तुरही
 </para>
   <para style="p"><verse number="10" style="v" sid="REV 8:10"/>तीसरे स्वर्गदूत ने तुरही फूँकी, और एक बड़ा तारा जो मशाल के समान जलता था, स्वर्ग से टूटा, और नदियों की एक तिहाई पर, और पानी के सोतों पर आ पड़ा। <char style="bdit" closed="true">(प्रका. 6:13) </char>
 <verse eid="REV 8:10"/><verse number="11" style="v" sid="REV 8:11"/>उस तारे का नाम नागदौना है, और एक तिहाई पानी नागदौना जैसा कड़वा हो गया, और बहुत से मनुष्य उस पानी के कड़वे हो जाने से मर गए। <char style="bdit" closed="true">(यिर्म. 9:15) </char>
 <verse eid="REV 8:11"/></para>
-  <para style="s">चौथी तुरही
+  <para style="s" vid="REV 8:11">चौथी तुरही
 </para>
   <para style="p"><verse number="12" style="v" sid="REV 8:12"/>चौथे स्वर्गदूत ने तुरही फूँकी, और सूर्य की एक तिहाई, और चाँद की एक तिहाई और तारों की एक तिहाई पर आपत्ति आई, यहाँ तक कि उनका एक तिहाई अंग अंधेरा हो गया और दिन की एक तिहाई में उजाला न रहा, और वैसे ही रात में भी। <char style="bdit" closed="true">(यशा. 13:10, योए. 2:10) </char>
 <verse eid="REV 8:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 8:13"/>जब मैंने फिर देखा, तो आकाश के बीच में एक उकाब को उड़ते और ऊँचे शब्द से यह कहते सुना, “उन तीन स्वर्गदूतों की तुरही के शब्दों के कारण जिनका फूँकना अभी बाकी है, पृथ्वी के रहनेवालों पर <char style="it" closed="true">हाय, हाय, हाय</char><note style="f" caller="+"> <char style="fr" closed="false">8:13 </char><char style="fq" closed="false">हाय, हाय, हाय: </char><char style="ft" closed="false">अर्थात्, वहाँ महान शोक होगा, यह बहुत बड़ा और भयंकर आपदाओं का संकेत करता हैं।</char></note>!”
-<verse eid="REV 8:13"/><verse eid="REV 8:13"/></para>
+<verse eid="REV 8:13"/></para>
   <chapter eid="REV 8"/>
   <chapter number="9" style="c" sid="REV 9"/>
   <para style="s">पाँचवी तुरही
@@ -368,7 +368,7 @@
 <verse eid="REV 9:11"/></para>
   <para style="p"><verse number="12" style="v" sid="REV 9:12"/>पहली विपत्ति बीत चुकी, अब इसके बाद दो विपत्तियाँ और आनेवाली हैं।
 <verse eid="REV 9:12"/></para>
-  <para style="s">छठवीं तुरही
+  <para style="s" vid="REV 9:12">छठवीं तुरही
 </para>
   <para style="p"><verse number="13" style="v" sid="REV 9:13"/>जब छठवें स्वर्गदूत ने तुरही फूँकी तो जो सोने की वेदी परमेश्वर के सामने है उसके सींगों में से मैंने ऐसा शब्द सुना,
 <verse eid="REV 9:13"/><verse number="14" style="v" sid="REV 9:14"/>मानो कोई छठवें स्वर्गदूत से, जिसके पास तुरही थी कह रहा है, “उन चार स्वर्गदूतों को जो बड़ी नदी फरात के पास बंधे हुए हैं, खोल दे।”
@@ -379,7 +379,7 @@
 <verse eid="REV 9:18"/><verse number="19" style="v" sid="REV 9:19"/>क्योंकि उन <char style="it" closed="true">घोड़ों की सामर्थ्य उनके मुँह, और उनकी पूँछों में थी</char><note style="f" caller="+"> <char style="fr" closed="false">9:19 </char><char style="fq" closed="false">घोड़ों की सामर्थ्य उनके मुँह, .... में थी: </char><char style="ft" closed="false">अर्थात्, आग, धुआँ, और गन्धक जो उनके मुँह से बाहर निकलती हैं।</char></note>; इसलिए कि उनकी पूँछे साँपों की जैसी थीं, और उन पूँछों के सिर भी थे, और इन्हीं से वे पीड़ा पहुँचाते थे।
 <verse eid="REV 9:19"/><verse number="20" style="v" sid="REV 9:20"/>बाकी मनुष्यों ने जो उन महामारियों से न मरे थे, अपने हाथों के कामों से मन न फिराया, कि दुष्टात्माओं की, और सोने, चाँदी, पीतल, पत्थर, और काठ की मूर्तियों की पूजा न करें, जो न देख, न सुन, न चल सकती हैं। <char style="bdit" closed="true">(1 इति. 34:25) </char>
 <verse eid="REV 9:20"/><verse number="21" style="v" sid="REV 9:21"/>और जो खून, और टोना, और व्यभिचार, और चोरियाँ, उन्होंने की थीं, उनसे मन न फिराया।
-<verse eid="REV 9:21"/><verse eid="REV 9:21"/></para>
+<verse eid="REV 9:21"/></para>
   <chapter eid="REV 9"/>
   <chapter number="10" style="c" sid="REV 10"/>
   <para style="s">स्वर्गदूत और छोटी पुस्तक
@@ -395,7 +395,7 @@
 <verse eid="REV 10:8"/><verse number="9" style="v" sid="REV 10:9"/>और मैंने स्वर्गदूत के पास जाकर कहा, “यह छोटी पुस्तक मुझे दे।” और उसने मुझसे कहा, “ले, इसे खा ले; यह तेरा पेट कड़वा तो करेगी, पर तेरे मुँह में मधु जैसी मीठी लगेगी।” <char style="bdit" closed="true">(यहे. 3:1-3) </char>
 <verse eid="REV 10:9"/><verse number="10" style="v" sid="REV 10:10"/>अतः मैं वह छोटी पुस्तक उस स्वर्गदूत के हाथ से लेकर खा गया। वह मेरे मुँह में मधु जैसी मीठी तो लगी, पर जब मैं उसे खा गया, तो मेरा पेट कड़वा हो गया।
 <verse eid="REV 10:10"/><verse number="11" style="v" sid="REV 10:11"/>तब मुझसे यह कहा गया, “तुझे बहुत से लोगों, जातियों, भाषाओं, और राजाओं के विषय में फिर भविष्यद्वाणी करनी होगी।”
-<verse eid="REV 10:11"/><verse eid="REV 10:11"/></para>
+<verse eid="REV 10:11"/></para>
   <chapter eid="REV 10"/>
   <chapter number="11" style="c" sid="REV 11"/>
   <para style="s">दो गवाह
@@ -417,30 +417,30 @@
 <verse eid="REV 11:13"/></para>
   <para style="p"><verse number="14" style="v" sid="REV 11:14"/>दूसरी विपत्ति बीत चुकी; तब, तीसरी विपत्ति शीघ्र आनेवाली है।
 <verse eid="REV 11:14"/></para>
-  <para style="s">सातवीं तुरही
+  <para style="s" vid="REV 11:14">सातवीं तुरही
 </para>
   <para style="p"><verse number="15" style="v" sid="REV 11:15"/>जब सातवें स्वर्गदूत ने तुरही फूँकी, तो स्वर्ग में इस विषय के बड़े-बड़े शब्द होने लगे: “जगत का राज्य हमारे प्रभु का और उसके मसीह का हो गया और वह युगानुयुग राज्य करेगा।” <char style="bdit" closed="true">(दानि. 7:27, जक. 14:9) </char>
 <verse eid="REV 11:15"/><verse number="16" style="v" sid="REV 11:16"/>और चौबीसों प्राचीन जो परमेश्वर के सामने अपने-अपने सिंहासन पर बैठे थे, मुँह के बल गिरकर परमेश्वर को दण्डवत् करके,
 <verse eid="REV 11:16"/><verse number="17" style="v" sid="REV 11:17"/>यह कहने लगे,
 </para>
-  <para style="q">“हे सर्वशक्तिमान प्रभु परमेश्वर, <char style="it" closed="true">जो है और जो था</char><note style="f" caller="+"> <char style="fr" closed="false">11:17 </char><char style="fq" closed="false">जो है और जो था: </char><char style="ft" closed="false">पृथ्वी पर जितनी भी घटनाएँ होती हैं, वह हमेशा एक ही जैसा रहता है। वह पिछले समय में जैसा था अब भी वह वैसे ही है; वह अभी जैसा है वह हमेशा ऐसे ही रहेगा।</char></note>,
+  <para style="q" vid="REV 11:17">“हे सर्वशक्तिमान प्रभु परमेश्वर, <char style="it" closed="true">जो है और जो था</char><note style="f" caller="+"> <char style="fr" closed="false">11:17 </char><char style="fq" closed="false">जो है और जो था: </char><char style="ft" closed="false">पृथ्वी पर जितनी भी घटनाएँ होती हैं, वह हमेशा एक ही जैसा रहता है। वह पिछले समय में जैसा था अब भी वह वैसे ही है; वह अभी जैसा है वह हमेशा ऐसे ही रहेगा।</char></note>,
 </para>
-  <para style="q">हम तेरा धन्यवाद करते हैं कि
+  <para style="q" vid="REV 11:17">हम तेरा धन्यवाद करते हैं कि
 </para>
-  <para style="q">तूने अपनी बड़ी सामर्थ्य को काम में लाकर राज्य किया है। <char style="bdit" closed="true">(प्रका. 1:8) </char>
+  <para style="q" vid="REV 11:17">तूने अपनी बड़ी सामर्थ्य को काम में लाकर राज्य किया है। <char style="bdit" closed="true">(प्रका. 1:8) </char>
 <verse eid="REV 11:17"/></para>
   <para style="q"><verse number="18" style="v" sid="REV 11:18"/>अन्यजातियों ने क्रोध किया, और तेरा प्रकोप आ पड़ा
 </para>
-  <para style="q">और वह समय आ पहुँचा है कि मरे हुओं का न्याय किया जाए,
+  <para style="q" vid="REV 11:18">और वह समय आ पहुँचा है कि मरे हुओं का न्याय किया जाए,
 </para>
-  <para style="q">और तेरे दास भविष्यद्वक्ताओं और पवित्र लोगों को
+  <para style="q" vid="REV 11:18">और तेरे दास भविष्यद्वक्ताओं और पवित्र लोगों को
 </para>
-  <para style="q">और उन छोटे-बड़ों को जो तेरे नाम से डरते हैं, बदला दिया जाए,
+  <para style="q" vid="REV 11:18">और उन छोटे-बड़ों को जो तेरे नाम से डरते हैं, बदला दिया जाए,
 </para>
-  <para style="q">और पृथ्वी के बिगाड़नेवाले नाश किए जाएँ।” <char style="bdit" closed="true">(प्रका. 19:5) </char>
+  <para style="q" vid="REV 11:18">और पृथ्वी के बिगाड़नेवाले नाश किए जाएँ।” <char style="bdit" closed="true">(प्रका. 19:5) </char>
 <verse eid="REV 11:18"/></para>
   <para style="p"><verse number="19" style="v" sid="REV 11:19"/>और परमेश्वर का जो मन्दिर स्वर्ग में है, वह खोला गया, और उसके मन्दिर में उसकी वाचा का सन्दूक दिखाई दिया, बिजलियाँ, शब्द, गर्जन और भूकम्प हुए, और बड़े ओले पड़े। <char style="bdit" closed="true">(प्रका. 15:5) </char>
-<verse eid="REV 11:19"/><verse eid="REV 11:19"/></para>
+<verse eid="REV 11:19"/></para>
   <chapter eid="REV 11"/>
   <chapter number="12" style="c" sid="REV 12"/>
   <para style="s">स्त्री और विशालकाय अजगर
@@ -452,7 +452,7 @@
 <verse eid="REV 12:4"/><verse number="5" style="v" sid="REV 12:5"/>और वह बेटा जनी जो लोहे का राजदण्ड लिए हुए, सब जातियों पर राज्य करने पर था, और उसका बच्चा परमेश्वर के पास, और उसके सिंहासन के पास उठाकर पहुँचा दिया गया।
 <verse eid="REV 12:5"/><verse number="6" style="v" sid="REV 12:6"/>और वह स्त्री उस जंगल को भाग गई, जहाँ परमेश्वर की ओर से उसके लिये एक जगह तैयार की गई थी कि वहाँ वह एक हजार दो सौ साठ दिन तक पाली जाए। (प्रका. 12:14)
 <verse eid="REV 12:6"/></para>
-  <para style="s">अजगर स्वर्ग से बाहर फेंका गया
+  <para style="s" vid="REV 12:6">अजगर स्वर्ग से बाहर फेंका गया
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 12:7"/>फिर स्वर्ग पर लड़ाई हुई, मीकाईल और उसके स्वर्गदूत अजगर से लड़ने को निकले; और अजगर और उसके दूत उससे लड़े,
 <verse eid="REV 12:7"/><verse number="8" style="v" sid="REV 12:8"/>परन्तु प्रबल न हुए, और स्वर्ग में उनके लिये फिर जगह न रही। <char style="bdit" closed="true">(प्रका. 12:11) </char>
@@ -461,7 +461,7 @@
 <verse eid="REV 12:10"/><verse number="11" style="v" sid="REV 12:11"/>और वे मेम्ने के लहू के कारण, और अपनी गवाही के वचन के कारण, उस पर जयवन्त हुए, क्योंकि उन्होंने अपने प्राणों को प्रिय न जाना, यहाँ तक कि मृत्यु भी सह ली।
 <verse eid="REV 12:11"/><verse number="12" style="v" sid="REV 12:12"/>इस कारण, हे स्वर्गों, और उनमें रहनेवालों मगन हो; हे पृथ्वी, और समुद्र, तुम पर हाय! क्योंकि शैतान बड़े क्रोध के साथ तुम्हारे पास उतर आया है; क्योंकि जानता है कि उसका थोड़ा ही समय और बाकी है।” <char style="bdit" closed="true">(प्रका. 8:13) </char>
 <verse eid="REV 12:12"/></para>
-  <para style="s">स्त्री सताई गई
+  <para style="s" vid="REV 12:12">स्त्री सताई गई
 </para>
   <para style="p"><verse number="13" style="v" sid="REV 12:13"/>जब अजगर ने देखा, कि मैं पृथ्वी पर गिरा दिया गया हूँ, तो उस स्त्री को जो बेटा जनी थी, सताया।
 <verse eid="REV 12:13"/><verse number="14" style="v" sid="REV 12:14"/>पर उस स्त्री को बड़े उकाब के दो पंख दिए गए, कि साँप के सामने से उड़कर जंगल में उस जगह पहुँच जाए, जहाँ वह एक समय, और समयों, और आधे समय तक पाली जाए।
@@ -469,7 +469,7 @@
 <verse eid="REV 12:15"/><verse number="16" style="v" sid="REV 12:16"/>परन्तु <char style="it" closed="true">पृथ्वी ने उस स्त्री की सहायता की</char><note style="f" caller="+"> <char style="fr" closed="false">12:16 </char><char style="fq" closed="false">पृथ्वी ने उस स्त्री की सहायता की: </char><char style="ft" closed="false">पृथ्वी स्त्री के साथ उसके संकटकाल में सहानुभूति रखती हुई प्रतीत होती है, और उसे बचाने के लिए हस्तक्षेप करती हैं।</char></note>, और अपना मुँह खोलकर उस नदी को जो अजगर ने अपने मुँह से बहाई थी, पी लिया।
 <verse eid="REV 12:16"/><verse number="17" style="v" sid="REV 12:17"/>तब अजगर स्त्री पर क्रोधित हुआ, और उसकी शेष सन्तान से जो परमेश्वर की आज्ञाओं को मानते, और यीशु की गवाही देने पर स्थिर हैं, लड़ने को गया।
 <verse eid="REV 12:17"/><verse number="18" style="v" sid="REV 12:18"/>और वह समुद्र के रेत पर जा खड़ा हुआ।
-<verse eid="REV 12:18"/><verse eid="REV 12:18"/></para>
+<verse eid="REV 12:18"/></para>
   <chapter eid="REV 12"/>
   <chapter number="13" style="c" sid="REV 13"/>
   <para style="s">समुद्र में से निकले दो पशु
@@ -488,11 +488,11 @@
 <verse eid="REV 13:9"/></para>
   <para style="q"><verse number="10" style="v" sid="REV 13:10"/>जिसको कैद में पड़ना है, वह कैद में पड़ेगा,
 </para>
-  <para style="q">जो तलवार से मारेगा, अवश्य है कि वह तलवार से मारा जाएगा।
+  <para style="q" vid="REV 13:10">जो तलवार से मारेगा, अवश्य है कि वह तलवार से मारा जाएगा।
 </para>
-  <para style="q">पवित्र लोगों का धीरज और विश्वास इसी में है। <char style="bdit" closed="true">(प्रका. 14:12) </char>
+  <para style="q" vid="REV 13:10">पवित्र लोगों का धीरज और विश्वास इसी में है। <char style="bdit" closed="true">(प्रका. 14:12) </char>
 <verse eid="REV 13:10"/></para>
-  <para style="s">पृथ्वी में से निकला पशु
+  <para style="s" vid="REV 13:10">पृथ्वी में से निकला पशु
 </para>
   <para style="p"><verse number="11" style="v" sid="REV 13:11"/>फिर मैंने एक और पशु को पृथ्वी में से निकलते हुए देखा, उसके मेम्ने के समान दो सींग थे; और वह अजगर के समान बोलता था।
 <verse eid="REV 13:11"/><verse number="12" style="v" sid="REV 13:12"/>यह उस पहले पशु का सारा अधिकार उसके सामने काम में लाता था, और पृथ्वी और उसके रहनेवालों से उस पहले पशु की, जिसका प्राणघातक घाव अच्छा हो गया था, पूजा कराता था।
@@ -502,7 +502,7 @@
 <verse eid="REV 13:15"/><verse number="16" style="v" sid="REV 13:16"/>और उसने छोटे-बड़े, धनी-कंगाल, स्वतंत्र-दास सब के दाहिने हाथ या उनके माथे पर एक-एक छाप करा दी,
 <verse eid="REV 13:16"/><verse number="17" style="v" sid="REV 13:17"/>कि उसको छोड़ जिस पर छाप अर्थात् उस पशु का नाम, या उसके नाम का अंक हो, और अन्य कोई <char style="it" closed="true">लेन-देन</char><note style="f" caller="+"> <char style="fr" closed="false">13:17 </char><char style="fq" closed="false">लेन-देन: </char><char style="ft" closed="false">इसका अर्थ है कि उसकी अनुमति बिना के कोई भी “लेन-देन” नहीं कर सकता हैं; और यह स्पष्ट हैं कि “लेन-देन” निर्धारण करने का यह अधिकार किसके के हाथ में है कि किसे लेन-देन करने दे अर्थात् उसे संसार की धन-सम्पति पर सम्पूर्ण नियंत्रण प्राप्त हैं।</char></note> न कर सके।
 <verse eid="REV 13:17"/><verse number="18" style="v" sid="REV 13:18"/>ज्ञान इसी में है: जिसे बुद्धि हो, वह इस पशु का अंक जोड़ ले, क्योंकि वह मनुष्य का अंक है, और उसका अंक छः सौ छियासठ है।
-<verse eid="REV 13:18"/><verse eid="REV 13:18"/></para>
+<verse eid="REV 13:18"/></para>
   <chapter eid="REV 13"/>
   <chapter number="14" style="c" sid="REV 14"/>
   <para style="s">मेम्ना और 1,44,000 लोग
@@ -513,7 +513,7 @@
 <verse eid="REV 14:3"/><verse number="4" style="v" sid="REV 14:4"/>ये वे हैं, जो स्त्रियों के साथ अशुद्ध नहीं हुए, पर कुँवारे हैं; ये वे ही हैं, कि जहाँ कहीं मेम्ना जाता है, वे उसके पीछे हो लेते हैं; ये तो परमेश्वर और मेम्ने के निमित्त पहले फल होने के लिये मनुष्यों में से मोल लिए गए हैं।
 <verse eid="REV 14:4"/><verse number="5" style="v" sid="REV 14:5"/>और उनके मुँह से कभी झूठ न निकला था, वे निर्दोष हैं।
 <verse eid="REV 14:5"/></para>
-  <para style="s">तीन स्वर्गदूतों की घोषणा
+  <para style="s" vid="REV 14:5">तीन स्वर्गदूतों की घोषणा
 </para>
   <para style="p"><verse number="6" style="v" sid="REV 14:6"/>फिर मैंने एक और स्वर्गदूत को आकाश के बीच में उड़ते हुए देखा जिसके पास पृथ्वी पर के रहनेवालों की हर एक जाति, कुल, भाषा, और लोगों को सुनाने के लिये सनातन सुसमाचार था।
 <verse eid="REV 14:6"/><verse number="7" style="v" sid="REV 14:7"/>और उसने बड़े शब्द से कहा, “परमेश्वर से डरो, और उसकी महिमा करो, क्योंकि उसके न्याय करने का समय आ पहुँचा है; और उसकी आराधना करो, जिसने स्वर्ग और पृथ्वी और समुद्र और जल के सोते बनाए।” <char style="bdit" closed="true">(नहे. 9:6, प्रका. 4:11) </char>
@@ -528,7 +528,7 @@
 <verse eid="REV 14:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 14:13"/>और मैंने स्वर्ग से यह शब्द सुना, “लिख: जो मृतक प्रभु में मरते हैं, वे अब से धन्य हैं।” आत्मा कहता है, “हाँ, क्योंकि वे अपने परिश्रमों से विश्राम पाएँगे, और उनके कार्य उनके साथ हो लेते हैं।”
 <verse eid="REV 14:13"/></para>
-  <para style="s">पृथ्वी की फसल की कटनी
+  <para style="s" vid="REV 14:13">पृथ्वी की फसल की कटनी
 </para>
   <para style="p"><verse number="14" style="v" sid="REV 14:14"/>मैंने दृष्टि की, और देखो, एक उजला बादल है, और उस बादल पर मनुष्य के पुत्र सदृश्य कोई बैठा है, जिसके सिर पर सोने का मुकुट और हाथ में उत्तम हँसुआ है। <char style="bdit" closed="true">(दानि. 10:16) </char>
 <verse eid="REV 14:14"/><verse number="15" style="v" sid="REV 14:15"/>फिर एक और स्वर्गदूत ने मन्दिर में से निकलकर, उससे जो बादल पर बैठा था, बड़े शब्द से पुकारकर कहा, “अपना हँसुआ लगाकर लवनी कर, क्योंकि लवने का समय आ पहुँचा है, इसलिए कि <char style="it" closed="true">पृथ्वी की खेती</char><note style="f" caller="+"> <char style="fr" closed="false">14:15 </char><char style="fq" closed="false">पृथ्वी की खेती: </char><char style="ft" closed="false">इसका अभिप्राय यह कि उद्धारकर्ता उस समय एक महान और महिमामय फसल काटेगा।</char></note> पक चुकी है।”
@@ -538,7 +538,7 @@
 <verse eid="REV 14:17"/><verse number="18" style="v" sid="REV 14:18"/>फिर एक और स्वर्गदूत, जिसे आग पर अधिकार था, वेदी में से निकला, और जिसके पास उत्तम हँसुआ था, उससे ऊँचे शब्द से कहा, “अपना उत्तम हँसुआ लगाकर पृथ्वी की दाखलता के गुच्छे काट ले; क्योंकि उसकी दाख पक चुकी है।”
 <verse eid="REV 14:18"/><verse number="19" style="v" sid="REV 14:19"/>तब उस स्वर्गदूत ने पृथ्वी पर अपना हँसुआ लगाया, और पृथ्वी की दाखलता का फल काटकर, अपने परमेश्वर के प्रकोप के बड़े <char style="it" closed="true">रसकुण्ड</char><note style="f" caller="+"> <char style="fr" closed="false">14:19 </char><char style="fq" closed="false">रसकुण्ड: </char><char style="ft" closed="false">अर्थात्, रसकुण्ड जहाँ अंगूर को कुचला जाता हैं, और यहाँ रस प्रतीक स्वरूप काम में लिया गया हैं जो दर्शाता है कि अन्तिम दिन दुष्टों का नाश किया जाएगा।</char></note> में डाल दिया।
 <verse eid="REV 14:19"/><verse number="20" style="v" sid="REV 14:20"/>और नगर के बाहर उस रसकुण्ड में दाख रौंदे गए, और रसकुण्ड में से इतना लहू निकला कि घोड़ों की लगामों तक पहुँचा, और सौ कोस तक बह गया। <char style="bdit" closed="true">(यशा. 63:3) </char>
-<verse eid="REV 14:20"/><verse eid="REV 14:20"/></para>
+<verse eid="REV 14:20"/></para>
   <chapter eid="REV 14"/>
   <chapter number="15" style="c" sid="REV 15"/>
   <para style="s">प्रकोप से भरे हुए सात सोने के कटोरे
@@ -548,29 +548,29 @@
   <para style="p"><verse number="2" style="v" sid="REV 15:2"/>और मैंने आग से मिले हुए काँच के जैसा एक समुद्र देखा, और जो लोग उस पशु पर और उसकी मूर्ति पर, और उसके नाम के अंक पर जयवन्त हुए थे, उन्हें उस काँच के समुद्र के निकट परमेश्वर की वीणाओं को लिए हुए खड़े देखा।
 <verse eid="REV 15:2"/><verse number="3" style="v" sid="REV 15:3"/>और वे परमेश्वर के दास <char style="it" closed="true">मूसा का गीत</char><note style="f" caller="+"> <char style="fr" closed="false">15:3 </char><char style="fq" closed="false">मूसा का गीत: </char><char style="ft" closed="false">धन्यवाद और स्तुति का एक गीत, जैसा मूसा ने इब्रानी लोगों को मिस्र के दासत्व से छुटकारा पाने के बाद सिखाया था।</char></note>, और मेम्ने का गीत गा गाकर कहते थे,
 </para>
-  <para style="q">“हे सर्वशक्तिमान प्रभु परमेश्वर,
+  <para style="q" vid="REV 15:3">“हे सर्वशक्तिमान प्रभु परमेश्वर,
 </para>
-  <para style="q">तेरे कार्य महान, और अद्भुत हैं,
+  <para style="q" vid="REV 15:3">तेरे कार्य महान, और अद्भुत हैं,
 </para>
-  <para style="q">हे युग-युग के राजा,
+  <para style="q" vid="REV 15:3">हे युग-युग के राजा,
 </para>
-  <para style="q">तेरी चाल ठीक और सच्ची है।” <char style="bdit" closed="true">(भज. 111:2, भज. 139:14, भज. 145:17) </char>
+  <para style="q" vid="REV 15:3">तेरी चाल ठीक और सच्ची है।” <char style="bdit" closed="true">(भज. 111:2, भज. 139:14, भज. 145:17) </char>
 <verse eid="REV 15:3"/></para>
   <para style="q"><verse number="4" style="v" sid="REV 15:4"/>“हे प्रभु,
 </para>
-  <para style="q">कौन तुझ से न डरेगा? और तेरे नाम की महिमा न करेगा?
+  <para style="q" vid="REV 15:4">कौन तुझ से न डरेगा? और तेरे नाम की महिमा न करेगा?
 </para>
-  <para style="q">क्योंकि केवल तू ही पवित्र है,
+  <para style="q" vid="REV 15:4">क्योंकि केवल तू ही पवित्र है,
 </para>
-  <para style="q">और सारी जातियाँ आकर तेरे सामने दण्डवत् करेंगी,
+  <para style="q" vid="REV 15:4">और सारी जातियाँ आकर तेरे सामने दण्डवत् करेंगी,
 </para>
-  <para style="q">क्योंकि तेरे न्याय के काम प्रगट हो गए हैं।” <char style="bdit" closed="true">(भज. 86:9, यिर्म. 10:7, मला. 1:11) </char>
+  <para style="q" vid="REV 15:4">क्योंकि तेरे न्याय के काम प्रगट हो गए हैं।” <char style="bdit" closed="true">(भज. 86:9, यिर्म. 10:7, मला. 1:11) </char>
 <verse eid="REV 15:4"/></para>
   <para style="p"><verse number="5" style="v" sid="REV 15:5"/>इसके बाद मैंने देखा, कि स्वर्ग में <char style="it" closed="true">साक्षी के तम्बू</char><note style="f" caller="+"> <char style="fr" closed="false">15:5 </char><char style="fq" closed="false">साक्षी के तम्बू: </char><char style="ft" closed="false">उसे “साक्षी का तम्बू” कहा जाता था, क्योंकि वह लोगों के बीच परमेश्वर की उपस्थिति का एक प्रमाण या साक्षी था, अर्थात्, वह परमेश्वर की उपस्थिति का स्मरण करता था।</char></note> का मन्दिर खोला गया,
 <verse eid="REV 15:5"/><verse number="6" style="v" sid="REV 15:6"/>और वे सातों स्वर्गदूत जिनके पास सातों विपत्तियाँ थीं, मलमल के शुद्ध और चमकदार वस्त्र पहने और छाती पर सोने की पट्टियाँ बाँधे हुए मन्दिर से निकले।
 <verse eid="REV 15:6"/><verse number="7" style="v" sid="REV 15:7"/>तब उन चारों प्राणियों में से एक ने उन सात स्वर्गदूतों को परमेश्वर के, जो युगानुयुग जीविता है, प्रकोप से भरे हुए सात सोने के कटोरे दिए।
 <verse eid="REV 15:7"/><verse number="8" style="v" sid="REV 15:8"/>और परमेश्वर की महिमा, और उसकी सामर्थ्य के कारण मन्दिर <char style="it" closed="true">धुएँ से भर गया</char><note style="f" caller="+"> <char style="fr" closed="false">15:8 </char><char style="fq" closed="false">धुएँ से भर गया: </char><char style="ft" closed="false">मन्दिर में परमेश्वर की उपस्थिति का सामान्य प्रतीक था।</char></note> और जब तक उन सातों स्वर्गदूतों की सातों विपत्तियाँ समाप्त न हुई, तब तक कोई मन्दिर में न जा सका। <char style="bdit" closed="true">(यशा. 6:4) </char>
-<verse eid="REV 15:8"/><verse eid="REV 15:8"/></para>
+<verse eid="REV 15:8"/></para>
   <chapter eid="REV 15"/>
   <chapter number="16" style="c" sid="REV 16"/>
   <para style="s">प्रथम कटोरा
@@ -579,40 +579,40 @@
 <verse eid="REV 16:1"/></para>
   <para style="p"><verse number="2" style="v" sid="REV 16:2"/>अतः पहले स्वर्गदूत ने जाकर अपना कटोरा पृथ्वी पर उण्डेल दिया। और उन मनुष्यों के जिन पर पशु की छाप थी, और जो उसकी मूर्ति की पूजा करते थे, एक प्रकार का बुरा और दुःखदाई फोड़ा निकला। <char style="bdit" closed="true">(प्रका. 16:11) </char>
 <verse eid="REV 16:2"/></para>
-  <para style="s">दूसरा कटोरा
+  <para style="s" vid="REV 16:2">दूसरा कटोरा
 </para>
   <para style="p"><verse number="3" style="v" sid="REV 16:3"/>दूसरे स्वर्गदूत ने अपना कटोरा समुद्र पर उण्डेल दिया और वह मरे हुए के लहू जैसा बन गया, और समुद्र में का हर एक जीवधारी मर गया। <char style="bdit" closed="true">(प्रका. 8:8) </char>
 <verse eid="REV 16:3"/></para>
-  <para style="s">तीसरा कटोरा
+  <para style="s" vid="REV 16:3">तीसरा कटोरा
 </para>
   <para style="p"><verse number="4" style="v" sid="REV 16:4"/>तीसरे स्वर्गदूत ने अपना कटोरा नदियों, और पानी के सोतों पर उण्डेल दिया, और वे लहू बन गए।
 <verse eid="REV 16:4"/><verse number="5" style="v" sid="REV 16:5"/>और मैंने पानी के स्वर्गदूत को यह कहते सुना,
 </para>
-  <para style="q">“हे पवित्र, जो है, और जो था, तू न्यायी है और तूने यह न्याय किया। <char style="bdit" closed="true">(प्रका. 11:17) </char>
+  <para style="q" vid="REV 16:5">“हे पवित्र, जो है, और जो था, तू न्यायी है और तूने यह न्याय किया। <char style="bdit" closed="true">(प्रका. 11:17) </char>
 <verse eid="REV 16:5"/></para>
   <para style="q"><verse number="6" style="v" sid="REV 16:6"/>क्योंकि उन्होंने पवित्र लोगों, और भविष्यद्वक्ताओं का लहू बहाया था,
 </para>
-  <para style="q">और तूने <char style="it" closed="true">उन्हें लहू पिलाया</char><note style="f" caller="+"> <char style="fr" closed="false">16:6 </char><char style="fq" closed="false">उन्हें लहू पिलाया: </char><char style="ft" closed="false">नदियों और झरनों को लहू में बदलकर, प्रका. 16:4.लहू इतनी बहुतायत से बहाया गया कि उनके पीनेवाले पानी के साथ मिल गया।</char></note>;
+  <para style="q" vid="REV 16:6">और तूने <char style="it" closed="true">उन्हें लहू पिलाया</char><note style="f" caller="+"> <char style="fr" closed="false">16:6 </char><char style="fq" closed="false">उन्हें लहू पिलाया: </char><char style="ft" closed="false">नदियों और झरनों को लहू में बदलकर, प्रका. 16:4.लहू इतनी बहुतायत से बहाया गया कि उनके पीनेवाले पानी के साथ मिल गया।</char></note>;
 </para>
-  <para style="q">क्योंकि वे इसी योग्य हैं।”
+  <para style="q" vid="REV 16:6">क्योंकि वे इसी योग्य हैं।”
 <verse eid="REV 16:6"/></para>
   <para style="q"><verse number="7" style="v" sid="REV 16:7"/>फिर मैंने वेदी से यह शब्द सुना,
 </para>
-  <para style="q">“हाँ, हे सर्वशक्तिमान प्रभु परमेश्वर,
+  <para style="q" vid="REV 16:7">“हाँ, हे सर्वशक्तिमान प्रभु परमेश्वर,
 </para>
-  <para style="q">तेरे निर्णय ठीक और सच्चे हैं।” <char style="bdit" closed="true">(भज. 119:137, भज. 19:9) </char>
+  <para style="q" vid="REV 16:7">तेरे निर्णय ठीक और सच्चे हैं।” <char style="bdit" closed="true">(भज. 119:137, भज. 19:9) </char>
 <verse eid="REV 16:7"/></para>
-  <para style="s">चौथा कटोरा
+  <para style="s" vid="REV 16:7">चौथा कटोरा
 </para>
   <para style="p"><verse number="8" style="v" sid="REV 16:8"/>चौथे स्वर्गदूत ने अपना कटोरा सूर्य पर उण्डेल दिया, और उसे मनुष्यों को आग से झुलसा देने का अधिकार दिया गया।
 <verse eid="REV 16:8"/><verse number="9" style="v" sid="REV 16:9"/>मनुष्य बड़ी तपन से झुलस गए, और परमेश्वर के नाम की जिसे इन विपत्तियों पर अधिकार है, निन्दा की और उन्होंने न मन फिराया और न <char style="it" closed="true">महिमा</char><note style="f" caller="+"> <char style="fr" closed="false">16:9 </char><char style="fq" closed="false">महिमा: </char><char style="ft" closed="false">पाप से मन फिराकर आज्ञाकारिता के जीवन द्वारा उसे सम्मानित करना।</char></note> की।
 <verse eid="REV 16:9"/></para>
-  <para style="s">पाँचवाँ कटोरा
+  <para style="s" vid="REV 16:9">पाँचवाँ कटोरा
 </para>
   <para style="p"><verse number="10" style="v" sid="REV 16:10"/>पाँचवें स्वर्गदूत ने अपना कटोरा उस पशु के सिंहासन पर उण्डेल दिया और उसके राज्य पर अंधेरा छा गया; और लोग पीड़ा के मारे अपनी-अपनी जीभ चबाने लगे, <char style="bdit" closed="true">(मत्ती 13:42) </char>
 <verse eid="REV 16:10"/><verse number="11" style="v" sid="REV 16:11"/>और अपनी पीड़ाओं और फोड़ों के कारण स्वर्ग के परमेश्वर की निन्दा की; पर अपने-अपने कामों से मन न फिराया।
 <verse eid="REV 16:11"/></para>
-  <para style="s">छठा कटोरा
+  <para style="s" vid="REV 16:11">छठा कटोरा
 </para>
   <para style="p"><verse number="12" style="v" sid="REV 16:12"/>छठवें स्वर्गदूत ने अपना कटोरा महानदी फरात पर उण्डेल दिया और उसका पानी सूख गया कि पूर्व दिशा के राजाओं के लिये मार्ग तैयार हो जाए। <char style="bdit" closed="true">(यशा. 44:27) </char>
 <verse eid="REV 16:12"/><verse number="13" style="v" sid="REV 16:13"/>और मैंने उस अजगर के मुँह से, और उस पशु के मुँह से और उस झूठे भविष्यद्वक्ता के मुँह से तीन अशुद्ध आत्माओं को मेंढ़कों के रूप में निकलते देखा।
@@ -620,14 +620,14 @@
 <verse eid="REV 16:14"/><verse number="15" style="v" sid="REV 16:15"/><char style="wj" closed="true">“देख, मैं चोर के समान आता हूँ; धन्य वह है, जो जागता रहता है, और अपने वस्त्र कि सावधानी करता है कि नंगा न फिरे, और लोग उसका नंगापन न देखें।”</char>
 <verse eid="REV 16:15"/><verse number="16" style="v" sid="REV 16:16"/>और उन्होंने राजाओं को उस जगह इकट्ठा किया, जो इब्रानी में हर-मगिदोन कहलाता है।
 <verse eid="REV 16:16"/></para>
-  <para style="s">सातवाँ कटोरा
+  <para style="s" vid="REV 16:16">सातवाँ कटोरा
 </para>
   <para style="p"><verse number="17" style="v" sid="REV 16:17"/>और सातवें स्वर्गदूत ने अपना कटोरा हवा पर उण्डेल दिया, और मन्दिर के सिंहासन से यह बड़ा शब्द हुआ, “हो चुका।”
 <verse eid="REV 16:17"/><verse number="18" style="v" sid="REV 16:18"/>फिर बिजलियाँ, और शब्द, और गर्जन हुए, और एक ऐसा बड़ा भूकम्प हुआ, कि जब से मनुष्य की उत्पत्ति पृथ्वी पर हुई, तब से ऐसा बड़ा भूकम्प कभी न हुआ था। <char style="bdit" closed="true">(मत्ती 24:21) </char>
 <verse eid="REV 16:18"/><verse number="19" style="v" sid="REV 16:19"/>इससे उस बड़े नगर के तीन टुकडे़ हो गए, और जाति-जाति के नगर गिर पड़े, और बड़े बाबेल का स्मरण परमेश्वर के यहाँ हुआ, कि वह अपने क्रोध की जलजलाहट की मदिरा उसे पिलाए।
 <verse eid="REV 16:19"/><verse number="20" style="v" sid="REV 16:20"/>और हर एक टापू अपनी जगह से टल गया, और पहाड़ों का पता न लगा।
 <verse eid="REV 16:20"/><verse number="21" style="v" sid="REV 16:21"/>और आकाश से मनुष्यों पर मन-मन भर के बड़े ओले गिरे, और इसलिए कि यह विपत्ति बहुत ही भारी थी, लोगों ने ओलों की विपत्ति के कारण परमेश्वर की निन्दा की।
-<verse eid="REV 16:21"/><verse eid="REV 16:21"/></para>
+<verse eid="REV 16:21"/></para>
   <chapter eid="REV 16"/>
   <chapter number="17" style="c" sid="REV 17"/>
   <para style="s">स्त्री और लाल रंग का पशु
@@ -639,7 +639,7 @@
 <verse eid="REV 17:4"/><verse number="5" style="v" sid="REV 17:5"/>और उसके माथे पर यह नाम लिखा था, “भेद – बड़ा बाबेल पृथ्वी की वेश्याओं और घृणित वस्तुओं की माता।” <char style="bdit" closed="true">(प्रका. 19:2) </char>
 <verse eid="REV 17:5"/><verse number="6" style="v" sid="REV 17:6"/>और मैंने उस स्त्री को पवित्र लोगों के लहू और यीशु के गवाहों के लहू पीने से मतवाली देखा; और उसे देखकर मैं चकित हो गया।
 <verse eid="REV 17:6"/></para>
-  <para style="s">स्त्री और पशु का अर्थ
+  <para style="s" vid="REV 17:6">स्त्री और पशु का अर्थ
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 17:7"/>उस स्वर्गदूत ने मुझसे कहा, “तू क्यों चकित हुआ? मैं इस स्त्री, और उस पशु का, जिस पर वह सवार है, और जिसके सात सिर और दस सींग हैं, तुझे भेद बताता हूँ।
 <verse eid="REV 17:7"/><verse number="8" style="v" sid="REV 17:8"/>जो पशु तूने देखा है, यह पहले तो था, पर अब नहीं है, और अथाह कुण्ड से निकलकर विनाश में पड़ेगा, और पृथ्वी के रहनेवाले जिनके नाम जगत की उत्पत्ति के समय से जीवन की पुस्तक में लिखे नहीं गए, इस पशु की यह दशा देखकर कि पहले था, और अब नहीं; और फिर आ जाएगा, अचम्भा करेंगे। <char style="bdit" closed="true">(प्रका. 17:11) </char>
@@ -649,14 +649,14 @@
 <verse eid="REV 17:11"/><verse number="12" style="v" sid="REV 17:12"/>जो दस सींग तूने देखे वे दस राजा हैं; जिन्होंने अब तक राज्य नहीं पाया; पर उस पशु के साथ घड़ी भर के लिये राजाओं के समान अधिकार पाएँगे। <char style="bdit" closed="true">(दानि. 7:24) </char>
 <verse eid="REV 17:12"/><verse number="13" style="v" sid="REV 17:13"/>ये सब एक मन होंगे, और वे अपनी-अपनी सामर्थ्य और अधिकार उस पशु को देंगे।
 <verse eid="REV 17:13"/></para>
-  <para style="s">मेम्ने के लिये विजय
+  <para style="s" vid="REV 17:13">मेम्ने के लिये विजय
 </para>
   <para style="p"><verse number="14" style="v" sid="REV 17:14"/>“ये मेम्ने से लड़ेंगे, और मेम्ना उन पर जय पाएगा; क्योंकि <char style="it" closed="true">वह प्रभुओं का प्रभु, और राजाओं का राजा है</char><note style="f" caller="+"> <char style="fr" closed="false">17:14 </char><char style="fq" closed="false">वह प्रभुओं का प्रभु, और राजाओं का राजा है: </char><char style="ft" closed="false">उसे सम्पूर्ण पृथ्वी पर सर्वोच्च अधिकार प्राप्त है और सब राजा तथा प्रभु उसके नियंत्रण में हैं।</char></note>, और जो बुलाए हुए, चुने हुए और विश्वासयोग्य हैं, उसके साथ हैं, वे भी जय पाएँगे।”
 <verse eid="REV 17:14"/><verse number="15" style="v" sid="REV 17:15"/>फिर उसने मुझसे कहा, “जो पानी तूने देखे, जिन पर वेश्या बैठी है, वे लोग, भीड़, जातियाँ, और भाषाएँ हैं।
 <verse eid="REV 17:15"/><verse number="16" style="v" sid="REV 17:16"/>और जो दस सींग तूने देखे, वे और पशु उस वेश्या से बैर रखेंगे, और उसे लाचार और नंगी कर देंगे; और उसका माँस खा जाएँगे, और उसे आग में जला देंगे।
 <verse eid="REV 17:16"/><verse number="17" style="v" sid="REV 17:17"/>क्योंकि परमेश्वर उनके मन में यह डालेगा कि वे उसकी मनसा पूरी करें; और जब तक परमेश्वर के वचन पूरे न हो लें, तब तक एक मन होकर अपना-अपना राज्य पशु को दे दें।
 <verse eid="REV 17:17"/><verse number="18" style="v" sid="REV 17:18"/>और वह स्त्री, जिसे तूने देखा है वह बड़ा नगर है, जो पृथ्वी के राजाओं पर राज्य करता है।”
-<verse eid="REV 17:18"/><verse eid="REV 17:18"/></para>
+<verse eid="REV 17:18"/></para>
   <chapter eid="REV 17"/>
   <chapter number="18" style="c" sid="REV 18"/>
   <para style="s">बाबेल का विनाश
@@ -664,52 +664,52 @@
   <para style="p"><verse number="1" style="v" sid="REV 18:1"/>इसके बाद मैंने एक स्वर्गदूत को स्वर्ग से उतरते देखा, जिसको बड़ा अधिकार प्राप्त था; और पृथ्वी उसके तेज से प्रकाशित हो उठी।
 <verse eid="REV 18:1"/><verse number="2" style="v" sid="REV 18:2"/>उसने ऊँचे शब्द से पुकारकर कहा,
 </para>
-  <para style="q">“गिर गया, बड़ा बाबेल गिर गया है! और दुष्टात्माओं का निवास,
+  <para style="q" vid="REV 18:2">“गिर गया, बड़ा बाबेल गिर गया है! और दुष्टात्माओं का निवास,
 </para>
-  <para style="q">और हर एक अशुद्ध आत्मा का अड्डा, और हर एक अशुद्ध और घृणित पक्षी का अड्डा हो गया। <char style="bdit" closed="true">(यशा. 13:21, यिर्म. 50:39, यिर्म. 51:37) </char>
+  <para style="q" vid="REV 18:2">और हर एक अशुद्ध आत्मा का अड्डा, और हर एक अशुद्ध और घृणित पक्षी का अड्डा हो गया। <char style="bdit" closed="true">(यशा. 13:21, यिर्म. 50:39, यिर्म. 51:37) </char>
 <verse eid="REV 18:2"/></para>
   <para style="q"><verse number="3" style="v" sid="REV 18:3"/>क्योंकि उसके व्यभिचार के भयानक मदिरा के कारण सब जातियाँ गिर गई हैं,
 </para>
-  <para style="q">और पृथ्वी के राजाओं ने उसके साथ व्यभिचार किया है;
+  <para style="q" vid="REV 18:3">और पृथ्वी के राजाओं ने उसके साथ व्यभिचार किया है;
 </para>
-  <para style="q">और पृथ्वी के व्यापारी उसके सुख-विलास की बहुतायत के कारण धनवान हुए हैं।” <char style="bdit" closed="true">(यिर्म. 51:7) </char>
+  <para style="q" vid="REV 18:3">और पृथ्वी के व्यापारी उसके सुख-विलास की बहुतायत के कारण धनवान हुए हैं।” <char style="bdit" closed="true">(यिर्म. 51:7) </char>
 <verse eid="REV 18:3"/></para>
   <para style="q"><verse number="4" style="v" sid="REV 18:4"/>फिर मैंने स्वर्ग से एक और शब्द सुना,
 </para>
-  <para style="q">“हे मेरे लोगों, <char style="it" closed="true">उसमें से निकल आओ</char><note style="f" caller="+"> <char style="fr" closed="false">18:4 </char><char style="fq" closed="false">उसमें से निकल आओ: </char><char style="ft" closed="false">ताकि वे उसके पापों में भाग न ले और उसके आनेवाले विनाश में भागी होने से बच जाएँ।</char></note> कि तुम उसके पापों में भागी न हो,
+  <para style="q" vid="REV 18:4">“हे मेरे लोगों, <char style="it" closed="true">उसमें से निकल आओ</char><note style="f" caller="+"> <char style="fr" closed="false">18:4 </char><char style="fq" closed="false">उसमें से निकल आओ: </char><char style="ft" closed="false">ताकि वे उसके पापों में भाग न ले और उसके आनेवाले विनाश में भागी होने से बच जाएँ।</char></note> कि तुम उसके पापों में भागी न हो,
 </para>
-  <para style="q">और उसकी विपत्तियों में से कोई तुम पर आ न पड़े; <char style="bdit" closed="true">(यशा. 52:11, यिर्म. 50:8, यिर्म. 51:45) </char>
+  <para style="q" vid="REV 18:4">और उसकी विपत्तियों में से कोई तुम पर आ न पड़े; <char style="bdit" closed="true">(यशा. 52:11, यिर्म. 50:8, यिर्म. 51:45) </char>
 <verse eid="REV 18:4"/></para>
   <para style="q"><verse number="5" style="v" sid="REV 18:5"/>क्योंकि उसके पापों का ढेर स्वर्ग तक पहुँच गया है,
 </para>
-  <para style="q">और उसके अधर्म परमेश्वर को स्मरण आए हैं।
+  <para style="q" vid="REV 18:5">और उसके अधर्म परमेश्वर को स्मरण आए हैं।
 <verse eid="REV 18:5"/></para>
   <para style="q"><verse number="6" style="v" sid="REV 18:6"/>जैसा उसने तुम्हें दिया है, वैसा ही उसको दो,
 </para>
-  <para style="q">और उसके कामों के अनुसार उसे <char style="it" closed="true">दो गुणा बदला दो</char><note style="f" caller="+"> <char style="fr" closed="false">18:6 </char><char style="fq" closed="false">दो गुणा बदला दो: </char><char style="ft" closed="false">अर्थात् उसने मनुष्यों को जो कष्ट दिए है उसका दो गुना बदला उसे दिया जाएगा। </char></note>,
+  <para style="q" vid="REV 18:6">और उसके कामों के अनुसार उसे <char style="it" closed="true">दो गुणा बदला दो</char><note style="f" caller="+"> <char style="fr" closed="false">18:6 </char><char style="fq" closed="false">दो गुणा बदला दो: </char><char style="ft" closed="false">अर्थात् उसने मनुष्यों को जो कष्ट दिए है उसका दो गुना बदला उसे दिया जाएगा। </char></note>,
 </para>
-  <para style="q">जिस कटोरे में उसने भर दिया था उसी में उसके लिये दो गुणा भर दो। <char style="bdit" closed="true">(भज. 137:8) </char>
+  <para style="q" vid="REV 18:6">जिस कटोरे में उसने भर दिया था उसी में उसके लिये दो गुणा भर दो। <char style="bdit" closed="true">(भज. 137:8) </char>
 <verse eid="REV 18:6"/></para>
   <para style="q"><verse number="7" style="v" sid="REV 18:7"/>जितनी उसने अपनी बड़ाई की और सुख-विलास किया;
 </para>
-  <para style="q">उतनी उसको पीड़ा, और शोक दो;
+  <para style="q" vid="REV 18:7">उतनी उसको पीड़ा, और शोक दो;
 </para>
-  <para style="q">क्योंकि वह अपने मन में कहती है, ‘मैं रानी हो बैठी हूँ, विधवा नहीं; और शोक में कभी न पड़ूँगी।’
+  <para style="q" vid="REV 18:7">क्योंकि वह अपने मन में कहती है, ‘मैं रानी हो बैठी हूँ, विधवा नहीं; और शोक में कभी न पड़ूँगी।’
 <verse eid="REV 18:7"/></para>
   <para style="q"><verse number="8" style="v" sid="REV 18:8"/>इस कारण एक ही दिन में उस पर विपत्तियाँ आ पड़ेंगी,
 </para>
-  <para style="q">अर्थात् मृत्यु, और शोक, और अकाल; और वह आग में भस्म कर दी जाएगी,
+  <para style="q" vid="REV 18:8">अर्थात् मृत्यु, और शोक, और अकाल; और वह आग में भस्म कर दी जाएगी,
 </para>
-  <para style="q">क्योंकि उसका न्यायी प्रभु परमेश्वर शक्तिमान है। <char style="bdit" closed="true">(यिर्म. 50:31) </char>
+  <para style="q" vid="REV 18:8">क्योंकि उसका न्यायी प्रभु परमेश्वर शक्तिमान है। <char style="bdit" closed="true">(यिर्म. 50:31) </char>
 <verse eid="REV 18:8"/></para>
-  <para style="s">बाबेल के लिये विलाप
+  <para style="s" vid="REV 18:8">बाबेल के लिये विलाप
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 18:9"/>“और पृथ्वी के राजा जिन्होंने उसके साथ व्यभिचार, और सुख-विलास किया, जब उसके जलने का धुआँ देखेंगे, तो उसके लिये रोएँगे, और छाती पीटेंगे। <char style="bdit" closed="true">(यिर्म. 50:46) </char>
 <verse eid="REV 18:9"/><verse number="10" style="v" sid="REV 18:10"/>और उसकी पीड़ा के डर के मारे वे बड़ी दूर खड़े होकर कहेंगे,
 </para>
-  <para style="q">‘हे बड़े नगर, बाबेल! हे दृढ़ नगर, हाय! हाय!
+  <para style="q" vid="REV 18:10">‘हे बड़े नगर, बाबेल! हे दृढ़ नगर, हाय! हाय!
 </para>
-  <para style="q">घड़ी ही भर में तुझे दण्ड मिल गया है।’ <char style="bdit" closed="true">(यिर्म. 51:8-9) </char>
+  <para style="q" vid="REV 18:10">घड़ी ही भर में तुझे दण्ड मिल गया है।’ <char style="bdit" closed="true">(यिर्म. 51:8-9) </char>
 <verse eid="REV 18:10"/></para>
   <para style="p"><verse number="11" style="v" sid="REV 18:11"/>“और पृथ्वी के व्यापारी उसके लिये रोएँगे और विलाप करेंगे, क्योंकि अब कोई उनका माल मोल न लेगा
 <verse eid="REV 18:11"/><verse number="12" style="v" sid="REV 18:12"/>अर्थात् सोना, चाँदी, रत्न, मोती, मलमल, बैंगनी, रेशमी, लाल रंग के कपड़े, हर प्रकार का सुगन्धित काठ, हाथी दाँत की हर प्रकार की वस्तुएँ, बहुमूल्य काठ, पीतल, लोहे और संगमरमर की सब भाँति के पात्र,
@@ -719,95 +719,95 @@
 <verse eid="REV 18:15"/></para>
   <para style="q"><verse number="16" style="v" sid="REV 18:16"/>‘हाय! हाय! यह बड़ा नगर जो मलमल, बैंगनी, लाल रंग के कपड़े पहने था,
 </para>
-  <para style="q">और सोने, रत्नों और मोतियों से सजा था;
+  <para style="q" vid="REV 18:16">और सोने, रत्नों और मोतियों से सजा था;
 <verse eid="REV 18:16"/></para>
   <para style="q"><verse number="17" style="v" sid="REV 18:17"/>घड़ी ही भर में उसका ऐसा भारी धन नाश हो गया।’
 </para>
-  <para style="p">“और हर एक माँझी, और जलयात्री, और मल्लाह, और जितने समुद्र से कमाते हैं, सब दूर खड़े हुए,
+  <para style="p" vid="REV 18:17">“और हर एक माँझी, और जलयात्री, और मल्लाह, और जितने समुद्र से कमाते हैं, सब दूर खड़े हुए,
 <verse eid="REV 18:17"/><verse number="18" style="v" sid="REV 18:18"/>और उसके जलने का धुआँ देखते हुए पुकारकर कहेंगे, ‘कौन सा नगर इस बड़े नगर के समान है?’ <char style="bdit" closed="true">(यिर्म. 51:37) </char>
 <verse eid="REV 18:18"/><verse number="19" style="v" sid="REV 18:19"/>और <char style="it" closed="true">अपने-अपने सिरों पर धूल डालेंगे</char><note style="f" caller="+"> <char style="fr" closed="false">18:19 </char><char style="fq" closed="false">अपने-अपने सिरों पर धूल डालेंगे: </char><char style="ft" closed="false">शोक और विलाप की एक सामान्य अभिव्यक्ति।</char></note>, और रोते हुए और विलाप करते हुए चिल्ला चिल्लाकर कहेंगे,
 </para>
-  <para style="q">‘हाय! हाय! यह बड़ा नगर जिसकी सम्पत्ति के द्वारा समुद्र के सब जहाज वाले धनी हो गए थे,
+  <para style="q" vid="REV 18:19">‘हाय! हाय! यह बड़ा नगर जिसकी सम्पत्ति के द्वारा समुद्र के सब जहाज वाले धनी हो गए थे,
 </para>
-  <para style="q">घड़ी ही भर में उजड़ गया।’ <char style="bdit" closed="true">(यहे. 27:30) </char>
+  <para style="q" vid="REV 18:19">घड़ी ही भर में उजड़ गया।’ <char style="bdit" closed="true">(यहे. 27:30) </char>
 <verse eid="REV 18:19"/></para>
   <para style="q"><verse number="20" style="v" sid="REV 18:20"/>हे स्वर्ग, और हे पवित्र लोगों,
 </para>
-  <para style="q">और प्रेरितों, और भविष्यद्वक्ताओं, उस पर आनन्द करो,
+  <para style="q" vid="REV 18:20">और प्रेरितों, और भविष्यद्वक्ताओं, उस पर आनन्द करो,
 </para>
-  <para style="q">क्योंकि परमेश्वर ने न्याय करके उससे तुम्हारा पलटा लिया है।”
+  <para style="q" vid="REV 18:20">क्योंकि परमेश्वर ने न्याय करके उससे तुम्हारा पलटा लिया है।”
 <verse eid="REV 18:20"/></para>
-  <para style="s">बाबेल के विनाश की अन्तिम स्थिति
+  <para style="s" vid="REV 18:20">बाबेल के विनाश की अन्तिम स्थिति
 </para>
   <para style="p"><verse number="21" style="v" sid="REV 18:21"/>फिर एक बलवन्त स्वर्गदूत ने बड़ी चक्की के पाट के समान एक पत्थर उठाया, और यह कहकर समुद्र में फेंक दिया,
 </para>
-  <para style="q">“बड़ा नगर बाबेल ऐसे ही बड़े बल से गिराया जाएगा,
+  <para style="q" vid="REV 18:21">“बड़ा नगर बाबेल ऐसे ही बड़े बल से गिराया जाएगा,
 </para>
-  <para style="q">और फिर कभी उसका पता न मिलेगा। <char style="bdit" closed="true">(यिर्म. 51:63,64, यहे. 26:21) </char>
+  <para style="q" vid="REV 18:21">और फिर कभी उसका पता न मिलेगा। <char style="bdit" closed="true">(यिर्म. 51:63,64, यहे. 26:21) </char>
 <verse eid="REV 18:21"/></para>
   <para style="q"><verse number="22" style="v" sid="REV 18:22"/>वीणा बजानेवालों, गायकों, बंसी बजानेवालों, और तुरही फूँकनेवालों का शब्द फिर कभी तुझ में सुनाई न देगा,
 </para>
-  <para style="q">और किसी उद्यम का कोई कारीगर भी फिर कभी तुझ में न मिलेगा;
+  <para style="q" vid="REV 18:22">और किसी उद्यम का कोई कारीगर भी फिर कभी तुझ में न मिलेगा;
 </para>
-  <para style="q">और चक्की के चलने का शब्द फिर कभी तुझ में सुनाई न देगा; <char style="bdit" closed="true">(यशा. 24:8, यहे. 26:13) </char>
+  <para style="q" vid="REV 18:22">और चक्की के चलने का शब्द फिर कभी तुझ में सुनाई न देगा; <char style="bdit" closed="true">(यशा. 24:8, यहे. 26:13) </char>
 <verse eid="REV 18:22"/></para>
   <para style="q"><verse number="23" style="v" sid="REV 18:23"/>और दीया का उजाला फिर कभी तुझ में न चमकेगा
 </para>
-  <para style="q">और दूल्हे और दुल्हन का शब्द फिर कभी तुझ में सुनाई न देगा;
+  <para style="q" vid="REV 18:23">और दूल्हे और दुल्हन का शब्द फिर कभी तुझ में सुनाई न देगा;
 </para>
-  <para style="q">क्योंकि तेरे व्यापारी पृथ्वी के प्रधान थे,
+  <para style="q" vid="REV 18:23">क्योंकि तेरे व्यापारी पृथ्वी के प्रधान थे,
 </para>
-  <para style="q">और तेरे टोने से सब जातियाँ भरमाई गईं थीं। <char style="bdit" closed="true">(यिर्म. 7:34, यिर्म. 16:9) </char>
+  <para style="q" vid="REV 18:23">और तेरे टोने से सब जातियाँ भरमाई गईं थीं। <char style="bdit" closed="true">(यिर्म. 7:34, यिर्म. 16:9) </char>
 <verse eid="REV 18:23"/></para>
   <para style="q"><verse number="24" style="v" sid="REV 18:24"/>और भविष्यद्वक्ताओं और पवित्र लोगों,
 </para>
-  <para style="q">और पृथ्वी पर सब मरे हुओं का लहू उसी में पाया गया।” <char style="bdit" closed="true">(यिर्म. 51:49) </char>
-<verse eid="REV 18:24"/><verse eid="REV 18:24"/></para>
+  <para style="q" vid="REV 18:24">और पृथ्वी पर सब मरे हुओं का लहू उसी में पाया गया।” <char style="bdit" closed="true">(यिर्म. 51:49) </char>
+<verse eid="REV 18:24"/></para>
   <chapter eid="REV 18"/>
   <chapter number="19" style="c" sid="REV 19"/>
   <para style="s">स्वर्ग में परमेश्वर की स्तुति
 </para>
   <para style="p"><verse number="1" style="v" sid="REV 19:1"/>इसके बाद मैंने स्वर्ग में मानो <char style="it" closed="true">बड़ी भीड़</char><note style="f" caller="+"> <char style="fr" closed="false">19:1 </char><char style="fq" closed="false">बड़ी भीड़: </char><char style="ft" closed="false">सिंहासन के सामने आराधकों की आवाज। </char></note> को ऊँचे शब्द से यह कहते सुना,
 </para>
-  <para style="q">“हालेलूय्याह! उद्धार, और महिमा, और सामर्थ्य हमारे परमेश्वर ही का है।
+  <para style="q" vid="REV 19:1">“हालेलूय्याह! उद्धार, और महिमा, और सामर्थ्य हमारे परमेश्वर ही का है।
 <verse eid="REV 19:1"/></para>
   <para style="q"><verse number="2" style="v" sid="REV 19:2"/>क्योंकि उसके निर्णय सच्चे और ठीक हैं,
 </para>
-  <para style="q">इसलिए कि उसने उस बड़ी वेश्या का जो अपने व्यभिचार से पृथ्वी को भ्रष्ट करती थी,
+  <para style="q" vid="REV 19:2">इसलिए कि उसने उस बड़ी वेश्या का जो अपने व्यभिचार से पृथ्वी को भ्रष्ट करती थी,
 </para>
-  <para style="q">न्याय किया, और उससे अपने दासों के लहू का पलटा लिया है।” <char style="bdit" closed="true">(व्यव. 32:43) </char>
+  <para style="q" vid="REV 19:2">न्याय किया, और उससे अपने दासों के लहू का पलटा लिया है।” <char style="bdit" closed="true">(व्यव. 32:43) </char>
 <verse eid="REV 19:2"/></para>
   <para style="p"><verse number="3" style="v" sid="REV 19:3"/>फिर दूसरी बार उन्होंने कहा,
 </para>
-  <para style="q">“हालेलूय्याह! उसके जलने का धुआँ युगानुयुग उठता रहेगा।” <char style="bdit" closed="true">(भज. 106:48) </char>
+  <para style="q" vid="REV 19:3">“हालेलूय्याह! उसके जलने का धुआँ युगानुयुग उठता रहेगा।” <char style="bdit" closed="true">(भज. 106:48) </char>
 <verse eid="REV 19:3"/></para>
   <para style="p"><verse number="4" style="v" sid="REV 19:4"/>और चौबीसों प्राचीनों और चारों प्राणियों ने गिरकर परमेश्वर को दण्डवत् किया; जो सिंहासन पर बैठा था, और कहा, “आमीन! हालेलूय्याह!”
 <verse eid="REV 19:4"/><verse number="5" style="v" sid="REV 19:5"/>और सिंहासन में से एक शब्द निकला,
 </para>
-  <para style="q">“हे हमारे परमेश्वर से सब डरनेवाले दासों,
+  <para style="q" vid="REV 19:5">“हे हमारे परमेश्वर से सब डरनेवाले दासों,
 </para>
-  <para style="q">क्या छोटे, क्या बड़े; तुम सब उसकी स्तुति करो।” <char style="bdit" closed="true">(भज. 135:1) </char>
+  <para style="q" vid="REV 19:5">क्या छोटे, क्या बड़े; तुम सब उसकी स्तुति करो।” <char style="bdit" closed="true">(भज. 135:1) </char>
 <verse eid="REV 19:5"/></para>
   <para style="p"><verse number="6" style="v" sid="REV 19:6"/>फिर मैंने बड़ी भीड़ के जैसा और बहुत जल के जैसा शब्द, और गर्जनों के जैसा बड़ा शब्द सुना
 </para>
-  <para style="q">“हालेलूय्याह!
+  <para style="q" vid="REV 19:6">“हालेलूय्याह!
 </para>
-  <para style="q">इसलिए कि प्रभु हमारा परमेश्वर, सर्वशक्तिमान राज्य करता है। <char style="bdit" closed="true">(भज. 99:1, भज. 93:1) </char>
+  <para style="q" vid="REV 19:6">इसलिए कि प्रभु हमारा परमेश्वर, सर्वशक्तिमान राज्य करता है। <char style="bdit" closed="true">(भज. 99:1, भज. 93:1) </char>
 <verse eid="REV 19:6"/></para>
   <para style="q"><verse number="7" style="v" sid="REV 19:7"/>आओ, हम आनन्दित और मगन हों, और उसकी स्तुति करें,
 </para>
-  <para style="q">क्योंकि <char style="it" closed="true">मेम्ने का विवाह</char><note style="f" caller="+"> <char style="fr" closed="false">19:7 </char><char style="fq" closed="false">मेम्ने का विवाह: </char><char style="ft" closed="false">कलीसिया और परमेश्वर का सम्बंध, प्रायः विवाह के रूपक द्वारा दर्शाया जाता है। इसका अर्थ है कि कलीसिया को अब विजयी और मगन होना है जैसे की वह अपने महिमामय सिर एवं प्रभु के साथ हमेशा के लिए एक हो गई हैं।</char></note> आ पहुँचा है,
+  <para style="q" vid="REV 19:7">क्योंकि <char style="it" closed="true">मेम्ने का विवाह</char><note style="f" caller="+"> <char style="fr" closed="false">19:7 </char><char style="fq" closed="false">मेम्ने का विवाह: </char><char style="ft" closed="false">कलीसिया और परमेश्वर का सम्बंध, प्रायः विवाह के रूपक द्वारा दर्शाया जाता है। इसका अर्थ है कि कलीसिया को अब विजयी और मगन होना है जैसे की वह अपने महिमामय सिर एवं प्रभु के साथ हमेशा के लिए एक हो गई हैं।</char></note> आ पहुँचा है,
 </para>
-  <para style="q">और उसकी दुल्हन ने अपने आपको तैयार कर लिया है।
+  <para style="q" vid="REV 19:7">और उसकी दुल्हन ने अपने आपको तैयार कर लिया है।
 <verse eid="REV 19:7"/></para>
   <para style="q"><verse number="8" style="v" sid="REV 19:8"/>उसको शुद्ध और चमकदार महीन मलमल पहनने को दिया गया,”
 </para>
-  <para style="q">क्योंकि उस महीन मलमल का अर्थ पवित्र लोगों के धार्मिक काम है।
+  <para style="q" vid="REV 19:8">क्योंकि उस महीन मलमल का अर्थ पवित्र लोगों के धार्मिक काम है।
 <verse eid="REV 19:8"/></para>
   <para style="p"><verse number="9" style="v" sid="REV 19:9"/>तब स्वर्गदूत ने मुझसे कहा, “यह लिख, कि धन्य वे हैं, जो मेम्ने के विवाह के भोज में बुलाए गए हैं।” फिर उसने मुझसे कहा, “ये वचन परमेश्वर के सत्य वचन हैं।”
 <verse eid="REV 19:9"/><verse number="10" style="v" sid="REV 19:10"/>तब मैं उसको दण्डवत् करने के लिये <char style="it" closed="true">उसके पाँवों पर गिरा</char><note style="f" caller="+"> <char style="fr" closed="false">19:10 </char><char style="fq" closed="false">उसके पाँवों पर गिरा: </char><char style="ft" closed="false">यूहन्ना उस स्वर्गिक दूत की महिमा और उस सत्य से जिसका प्रका. उसने किया था, अभिभूत हो गया था और अपनी उमड़ती हुई भावना के कारण वह उसके पाँवों पर गिर पड़ा।</char></note>। उसने मुझसे कहा, “ऐसा मत कर, मैं तेरा और तेरे भाइयों का संगी दास हूँ, जो यीशु की गवाही देने पर स्थिर हैं। परमेश्वर ही को दण्डवत् कर।” क्योंकि यीशु की गवाही भविष्यद्वाणी की आत्मा है।
 <verse eid="REV 19:10"/></para>
-  <para style="s">सफेद घोड़े पर सवार
+  <para style="s" vid="REV 19:10">सफेद घोड़े पर सवार
 </para>
   <para style="p"><verse number="11" style="v" sid="REV 19:11"/>फिर मैंने स्वर्ग को खुला हुआ देखा, और देखता हूँ कि एक श्वेत घोड़ा है; और उस पर एक सवार है, जो विश्वासयोग्य, और सत्य कहलाता है; और वह धार्मिकता के साथ न्याय और लड़ाई करता है। <char style="bdit" closed="true">(भज. 96:13) </char>
 <verse eid="REV 19:11"/><verse number="12" style="v" sid="REV 19:12"/>उसकी आँखें आग की ज्वाला हैं, और उसके सिर पर बहुत से राजमुकुट हैं। और उसका एक नाम उस पर लिखा हुआ है, जिसे उसको छोड़ और कोई नहीं जानता। <char style="bdit" closed="true">(प्रका. 19:16) </char>
@@ -816,7 +816,7 @@
 <verse eid="REV 19:14"/><verse number="15" style="v" sid="REV 19:15"/>जाति-जाति को मारने के लिये उसके मुँह से एक चोखी तलवार निकलती है, और वह लोहे का राजदण्ड लिए हुए उन पर राज्य करेगा, और वह सर्वशक्तिमान परमेश्वर के भयानक प्रकोप की जलजलाहट की मदिरा के कुण्ड में दाख रौंदेगा। <char style="bdit" closed="true">(प्रका. 2:27) </char>
 <verse eid="REV 19:15"/><verse number="16" style="v" sid="REV 19:16"/>और उसके वस्त्र और जाँघ पर यह नाम लिखा है: “राजाओं का राजा और प्रभुओं का प्रभु।” <char style="bdit" closed="true">(1 तीमु. 6:15) </char>
 <verse eid="REV 19:16"/></para>
-  <para style="s">पशु और उसकी सेना का पराजित होना
+  <para style="s" vid="REV 19:16">पशु और उसकी सेना का पराजित होना
 </para>
   <para style="p"><verse number="17" style="v" sid="REV 19:17"/>फिर मैंने एक स्वर्गदूत को सूर्य पर खड़े हुए देखा, और उसने बड़े शब्द से पुकारकर आकाश के बीच में से उड़नेवाले सब पक्षियों से कहा, “आओ, परमेश्वर के बड़े भोज के लिये इकट्ठे हो जाओ, <char style="bdit" closed="true">(यहे. 39:19,20) </char>
 <verse eid="REV 19:17"/><verse number="18" style="v" sid="REV 19:18"/>जिससे तुम राजाओं का माँस, और सरदारों का माँस, और शक्तिमान पुरुषों का माँस, और घोड़ों का और उनके सवारों का माँस, और क्या स्वतंत्र क्या दास, क्या छोटे क्या बड़े, सब लोगों का माँस खाओ।”
@@ -824,7 +824,7 @@
   <para style="p"><verse number="19" style="v" sid="REV 19:19"/>फिर मैंने उस पशु और पृथ्वी के राजाओं और उनकी सेनाओं को उस घोड़े के सवार, और उसकी सेना से लड़ने के लिये इकट्ठे देखा।
 <verse eid="REV 19:19"/><verse number="20" style="v" sid="REV 19:20"/>और <char style="it" closed="true">वह पशु और उसके साथ वह झूठा भविष्यद्वक्ता पकड़ा गया</char><note style="f" caller="+"> <char style="fr" closed="false">19:20 </char><char style="fq" closed="false">वह पशु और उसके साथ वह झूठा भविष्यद्वक्ता पकड़ा गया: </char><char style="ft" closed="false">अर्थात्, वह आग की झील में फेकने के लिए जीवित पकड़ा गया था।</char></note>, जिसने उसके सामने ऐसे चिन्ह दिखाए थे, जिनके द्वारा उसने उनको भरमाया, जिन पर उस पशु की छाप थी, और जो उसकी मूर्ति की पूजा करते थे। ये दोनों जीते जी उस आग की झील में, जो गन्धक से जलती है, डाले गए। <char style="bdit" closed="true">(प्रका. 20:20) </char>
 <verse eid="REV 19:20"/><verse number="21" style="v" sid="REV 19:21"/>और शेष लोग उस घोड़े के सवार की तलवार से, जो उसके मुँह से निकलती थी, मार डाले गए; और सब पक्षी उनके माँस से तृप्त हो गए।
-<verse eid="REV 19:21"/><verse eid="REV 19:21"/></para>
+<verse eid="REV 19:21"/></para>
   <chapter eid="REV 19"/>
   <chapter number="20" style="c" sid="REV 20"/>
   <para style="s">शैतान को 1000 वर्ष के लिये अथाह कुण्ड में डालना
@@ -833,27 +833,27 @@
 <verse eid="REV 20:1"/><verse number="2" style="v" sid="REV 20:2"/>और उसने उस अजगर, अर्थात् पुराने साँप को, जो शैतान है; पकड़कर हजार वर्ष के लिये बाँध दिया, <char style="bdit" closed="true">(प्रका. 12:9) </char>
 <verse eid="REV 20:2"/><verse number="3" style="v" sid="REV 20:3"/>और उसे अथाह कुण्ड में डालकर बन्द कर दिया और उस पर मुहर कर दी, कि वह हजार वर्ष के पूरे होने तक जाति-जाति के लोगों को फिर न भरमाए। इसके बाद अवश्य है कि थोड़ी देर के लिये फिर खोला जाए।
 <verse eid="REV 20:3"/></para>
-  <para style="s">मसीह के साथ 1,000 वर्ष तक राज्य करना
+  <para style="s" vid="REV 20:3">मसीह के साथ 1,000 वर्ष तक राज्य करना
 </para>
   <para style="p"><verse number="4" style="v" sid="REV 20:4"/>फिर मैंने सिंहासन देखे, और उन पर लोग बैठ गए, और उनको न्याय करने का अधिकार दिया गया। और उनकी आत्माओं को भी देखा, जिनके सिर यीशु की गवाही देने और परमेश्वर के <char style="it" closed="true">वचन के कारण</char><note style="f" caller="+"> <char style="fr" closed="false">20:4 </char><char style="fq" closed="false">वचन के कारण: </char><char style="ft" closed="false">जिन्होंने पशु को दण्डवत् नहीं किया था, जो सच्चे धर्म के सिद्धान्तों के विश्वासयोग्य बने रहें, और उन्हें विश्वास से भटकाने के प्रयासों का उन्होंने विरोध किया था।</char></note> काटे गए थे, और जिन्होंने न उस पशु की, और न उसकी मूर्ति की पूजा की थी, और न उसकी छाप अपने माथे और हाथों पर ली थी। वे जीवित होकर मसीह के साथ हजार वर्ष तक राज्य करते रहे। <char style="bdit" closed="true">(दानि. 7:22) </char>
 <verse eid="REV 20:4"/><verse number="5" style="v" sid="REV 20:5"/>जब तक ये हजार वर्ष पूरे न हुए तब तक शेष मरे हुए न जी उठे। यह तो पहला पुनरुत्थान है।
 <verse eid="REV 20:5"/><verse number="6" style="v" sid="REV 20:6"/>धन्य और पवित्र वह है, जो इस पहले पुनरुत्थान का भागी है, ऐसों पर दूसरी मृत्यु का कुछ भी अधिकार नहीं, पर वे परमेश्वर और मसीह के याजक होंगे, और उसके साथ हजार वर्ष तक राज्य करेंगे।
 <verse eid="REV 20:6"/></para>
-  <para style="s">शैतान का विनाश
+  <para style="s" vid="REV 20:6">शैतान का विनाश
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 20:7"/>जब हजार वर्ष पूरे हो चुकेंगे तो शैतान कैद से छोड़ दिया जाएगा।
 <verse eid="REV 20:7"/><verse number="8" style="v" sid="REV 20:8"/>और उन जातियों को जो पृथ्वी के चारों ओर होंगी, अर्थात् गोग और मागोग को जिनकी गिनती समुद्र की रेत के बराबर होगी, भरमाकर लड़ाई के लिये इकट्ठा करने को निकलेगा।
 <verse eid="REV 20:8"/><verse number="9" style="v" sid="REV 20:9"/>और वे सारी पृथ्वी पर फैल जाएँगी और पवित्र लोगों की छावनी और प्रिय नगर को घेर लेंगी और आग स्वर्ग से उतरकर उन्हें भस्म करेगी। <char style="bdit" closed="true">(यहे. 39:6) </char>
 <verse eid="REV 20:9"/><verse number="10" style="v" sid="REV 20:10"/>और उनका भरमानेवाला शैतान आग और गन्धक की उस झील में, जिसमें वह पशु और झूठा भविष्यद्वक्ता भी होगा, डाल दिया जाएगा; और वे रात-दिन युगानुयुग पीड़ा में तड़पते रहेंगे। <char style="bdit" closed="true">(मत्ती 25:46) </char>
 <verse eid="REV 20:10"/></para>
-  <para style="s">श्वेत महा सिंहासन और अन्तिम न्याय
+  <para style="s" vid="REV 20:10">श्वेत महा सिंहासन और अन्तिम न्याय
 </para>
   <para style="p"><verse number="11" style="v" sid="REV 20:11"/>फिर मैंने एक बड़ा श्वेत सिंहासन और उसको जो उस पर बैठा हुआ है, देखा, जिसके सामने से पृथ्वी और आकाश भाग गए, और उनके लिये जगह न मिली। <char style="bdit" closed="true">(मत्ती 25:31, भज. 47:8) </char>
 <verse eid="REV 20:11"/><verse number="12" style="v" sid="REV 20:12"/>फिर मैंने छोटे बड़े सब मरे हुओं को सिंहासन के सामने खड़े हुए देखा, और पुस्तकें खोली गईं; और फिर एक और पुस्तक खोली गई, अर्थात् <char style="it" closed="true">जीवन की पुस्तक</char><note style="f" caller="+"> <char style="fr" closed="false">20:12 </char><char style="fq" closed="false">जीवन की पुस्तक: </char><char style="ft" closed="false">अध्याय 13:8 की टिप्पणी देखें</char></note>; और जैसे उन पुस्तकों में लिखा हुआ था, उनके कामों के अनुसार मरे हुओं का न्याय किया गया। <char style="bdit" closed="true">(दानि. 7:10) </char>
 <verse eid="REV 20:12"/><verse number="13" style="v" sid="REV 20:13"/>और समुद्र ने उन मरे हुओं को जो उसमें थे दे दिया, और मृत्यु और अधोलोक ने उन मरे हुओं को जो उनमें थे दे दिया; और उनमें से हर एक के कामों के अनुसार उनका न्याय किया गया।
 <verse eid="REV 20:13"/><verse number="14" style="v" sid="REV 20:14"/>और मृत्यु और अधोलोक भी आग की झील में डाले गए। यह आग की झील तो दूसरी मृत्यु है।
 <verse eid="REV 20:14"/><verse number="15" style="v" sid="REV 20:15"/>और जिस किसी का नाम जीवन की पुस्तक में लिखा हुआ न मिला, वह आग की झील में डाला गया। <char style="bdit" closed="true">(यूह. 3:36, 1 यूह. 5:11,12) </char>
-<verse eid="REV 20:15"/><verse eid="REV 20:15"/></para>
+<verse eid="REV 20:15"/></para>
   <chapter eid="REV 20"/>
   <chapter number="21" style="c" sid="REV 21"/>
   <para style="s">नई सृष्टि
@@ -868,11 +868,11 @@
 <verse eid="REV 21:6"/><verse number="7" style="v" sid="REV 21:7"/>जो जय पाए, वही उन वस्तुओं का वारिस होगा; और मैं उसका परमेश्वर होऊँगा, और वह मेरा पुत्र होगा।
 <verse eid="REV 21:7"/><verse number="8" style="v" sid="REV 21:8"/>परन्तु डरपोकों, अविश्वासियों, घिनौनों, हत्यारों, व्यभिचारियों, टोन्हों, मूर्तिपूजकों, और सब झूठों का भाग उस झील में मिलेगा, जो आग और गन्धक से जलती रहती है: यह दूसरी मृत्यु है।” <char style="bdit" closed="true">(इफि. 5:5, 1 कुरि. 6:9,10) </char>
 <verse eid="REV 21:8"/></para>
-  <para style="s">मेम्ने की दुल्हन
+  <para style="s" vid="REV 21:8">मेम्ने की दुल्हन
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 21:9"/>फिर जिन सात स्वर्गदूतों के पास सात अन्तिम विपत्तियों से भरे हुए सात कटोरे थे, उनमें से एक मेरे पास आया, और मेरे साथ बातें करके कहा, “इधर आ, मैं तुझे दुल्हन अर्थात् मेम्ने की पत्नी दिखाऊँगा।”
 <verse eid="REV 21:9"/></para>
-  <para style="s">नया यरूशलेम
+  <para style="s" vid="REV 21:9">नया यरूशलेम
 </para>
   <para style="p"><verse number="10" style="v" sid="REV 21:10"/>और वह मुझे आत्मा में, एक बड़े और ऊँचे पहाड़ पर ले गया, और पवित्र नगर यरूशलेम को स्वर्ग से परमेश्वर के पास से उतरते दिखाया।
 <verse eid="REV 21:10"/><verse number="11" style="v" sid="REV 21:11"/>परमेश्वर की महिमा उसमें थी, और उसकी ज्योति बहुत ही बहुमूल्य पत्थर, अर्थात् बिल्लौर के समान यशब की तरह स्वच्छ थी।
@@ -887,7 +887,7 @@
 <verse eid="REV 21:19"/><verse number="20" style="v" sid="REV 21:20"/>पाँचवी गोमेदक की, छठवीं माणिक्य की, सातवीं पीतमणि की, आठवीं पेरोज की, नौवीं पुखराज की, दसवीं लहसनिए की, ग्यारहवीं धूम्रकान्त की, बारहवीं याकूत की थी।
 <verse eid="REV 21:20"/><verse number="21" style="v" sid="REV 21:21"/>और बारहों फाटक, बारह मोतियों के थे; एक-एक फाटक, एक-एक मोती का बना था। और नगर की सड़क स्वच्छ काँच के समान शुद्ध सोने की थी।
 <verse eid="REV 21:21"/></para>
-  <para style="s">नये यरूशलेम की महिमा
+  <para style="s" vid="REV 21:21">नये यरूशलेम की महिमा
 </para>
   <para style="p"><verse number="22" style="v" sid="REV 21:22"/>मैंने उसमें कोई मन्दिर न देखा, क्योंकि सर्वशक्तिमान प्रभु परमेश्वर, और मेम्ना उसका मन्दिर हैं।
 <verse eid="REV 21:22"/><verse number="23" style="v" sid="REV 21:23"/>और उस नगर में सूर्य और चाँद के उजियाले की आवश्यकता नहीं, क्योंकि परमेश्वर के तेज से उसमें उजियाला हो रहा है, और मेम्ना उसका दीपक है। <char style="bdit" closed="true">(यशा. 60:19) </char>
@@ -895,7 +895,7 @@
 <verse eid="REV 21:24"/><verse number="25" style="v" sid="REV 21:25"/>उसके फाटक दिन को कभी बन्द न होंगे, और रात वहाँ न होगी। <char style="bdit" closed="true">(यशा. 60:11, जक. 14:7) </char>
 <verse eid="REV 21:25"/><verse number="26" style="v" sid="REV 21:26"/>और लोग जाति-जाति के तेज और वैभव का सामान उसमें लाएँगे।
 <verse eid="REV 21:26"/><verse number="27" style="v" sid="REV 21:27"/>और उसमें कोई अपवित्र वस्तु या घृणित काम करनेवाला, या झूठ का गढ़नेवाला, किसी रीति से प्रवेश न करेगा; पर केवल वे लोग जिनके नाम मेम्ने की जीवन की पुस्तक में लिखे हैं। <char style="bdit" closed="true">(यशा. 52:1) </char>
-<verse eid="REV 21:27"/><verse eid="REV 21:27"/></para>
+<verse eid="REV 21:27"/></para>
   <chapter eid="REV 21"/>
   <chapter number="22" style="c" sid="REV 22"/>
   <para style="s">जीवन-जल की नदी
@@ -906,7 +906,7 @@
 <verse eid="REV 22:3"/><verse number="4" style="v" sid="REV 22:4"/><char style="it" closed="true">वे उसका मुँह देखेंगे</char><note style="f" caller="+"> <char style="fr" closed="false">22:4 </char><char style="fq" closed="false">वे उसका मुँह देखेंगे: </char><char style="ft" closed="false">वे उसकी उपस्थिति में लगातार रहेंगे, और उन्हें उसकी महिमा के लगातार दर्शन की अनुमति मिल जाएगी।</char></note>, और उसका नाम उनके माथों पर लिखा हुआ होगा।
 <verse eid="REV 22:4"/><verse number="5" style="v" sid="REV 22:5"/>और फिर रात न होगी, और उन्हें दीपक और सूर्य के उजियाले की आवश्यकता न होगी, क्योंकि प्रभु परमेश्वर उन्हें उजियाला देगा, और वे युगानुयुग राज्य करेंगे। <char style="bdit" closed="true">(यशा. 60:19, दानि. 7:27) </char>
 <verse eid="REV 22:5"/></para>
-  <para style="s">यीशु मसीह का पुनरागमन
+  <para style="s" vid="REV 22:5">यीशु मसीह का पुनरागमन
 </para>
   <para style="p"><verse number="6" style="v" sid="REV 22:6"/>फिर उसने मुझसे कहा, “ये बातें विश्वासयोग्य और सत्य हैं। और प्रभु ने, जो भविष्यद्वक्ताओं की आत्माओं का परमेश्वर है, अपने स्वर्गदूत को इसलिए भेजा कि अपने दासों को वे बातें, जिनका शीघ्र पूरा होना अवश्य है दिखाए।” <char style="bdit" closed="true">(प्रका. 1:1) </char>
 <verse eid="REV 22:6"/></para>
@@ -918,7 +918,7 @@
   <para style="p"><verse number="10" style="v" sid="REV 22:10"/>फिर उसने मुझसे कहा, “इस पुस्तक की भविष्यद्वाणी की बातों को बन्द मत कर; क्योंकि समय निकट है।
 <verse eid="REV 22:10"/><verse number="11" style="v" sid="REV 22:11"/>जो अन्याय करता है, वह अन्याय ही करता रहे; और जो मलिन है, वह मलिन बना रहे; और जो धर्मी है, वह धर्मी बना रहे; और जो पवित्र है, वह पवित्र बना रहे।”
 <verse eid="REV 22:11"/></para>
-  <para style="s">यीशु मसीह कलीसिया के लिये गवाही
+  <para style="s" vid="REV 22:11">यीशु मसीह कलीसिया के लिये गवाही
 </para>
   <para style="p"><verse number="12" style="v" sid="REV 22:12"/><char style="wj" closed="true">“देख, मैं शीघ्र आनेवाला हूँ; और हर एक के काम के अनुसार बदला देने के लिये प्रतिफल मेरे पास है।</char> <char style="bdit" closed="true">(मत्ती 16:27) </char>
 <verse eid="REV 22:12"/><verse number="13" style="v" sid="REV 22:13"/><char style="wj" closed="true">मैं अल्फा और ओमेगा, पहला और अन्तिम, आदि और अन्त हूँ।”</char> <char style="bdit" closed="true">(यशा. 44:6, यशा. 48:12) </char>
@@ -930,7 +930,7 @@
 <verse eid="REV 22:16"/></para>
   <para style="p"><verse number="17" style="v" sid="REV 22:17"/>और आत्मा, और दुल्हन दोनों कहती हैं, “आ!” और सुननेवाला भी कहे, “आ!” और जो प्यासा हो, वह आए और जो कोई चाहे वह जीवन का जल सेंत-मेंत ले। <char style="bdit" closed="true">(यशा. 55:1) </char>
 <verse eid="REV 22:17"/></para>
-  <para style="s">चेतावनी
+  <para style="s" vid="REV 22:17">चेतावनी
 </para>
   <para style="p"><verse number="18" style="v" sid="REV 22:18"/>मैं हर एक को, जो इस पुस्तक की भविष्यद्वाणी की बातें सुनता है, गवाही देता हूँ: यदि कोई मनुष्य इन बातों में कुछ बढ़ाए तो परमेश्वर उन विपत्तियों को जो इस पुस्तक में लिखी हैं, उस पर बढ़ाएगा। <char style="bdit" closed="true">(व्यव. 12:32) </char>
 <verse eid="REV 22:18"/><verse number="19" style="v" sid="REV 22:19"/>और यदि कोई इस भविष्यद्वाणी की पुस्तक की बातों में से कुछ निकाल डाले, तो परमेश्वर उस जीवन के पेड़ और पवित्र नगर में से, जिसका वर्णन इस पुस्तक में है, उसका भाग निकाल देगा। <char style="bdit" closed="true">(भज. 69:28, व्यव. 4:2) </char>

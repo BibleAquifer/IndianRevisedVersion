@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="JDG" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -57,7 +57,7 @@
 <verse eid="JDG 1:9"/><verse number="10" style="v" sid="JDG 1:10"/>और यहूदा ने उन कनानियों पर चढ़ाई की जो हेब्रोन में रहते थे (हेब्रोन का नाम तो पूर्वकाल में किर्यतअर्बा था); और उन्होंने शेशै, अहीमन, और तल्मै को मार डाला।
 <verse eid="JDG 1:10"/><verse number="11" style="v" sid="JDG 1:11"/>वहाँ से उसने जाकर दबीर के निवासियों पर चढ़ाई की। दबीर का नाम तो पूर्वकाल में किर्यत्सेपेर था।
 <verse eid="JDG 1:11"/></para>
-  <para style="s">ओत्नीएल द्वारा दबीर पर विजय
+  <para style="s" vid="JDG 1:11">ओत्नीएल द्वारा दबीर पर विजय
 </para>
   <para style="p"><verse number="12" style="v" sid="JDG 1:12"/>तब कालेब ने कहा, “जो किर्यत्सेपेर को मारकर ले ले उससे मैं अपनी बेटी अकसा का विवाह कर दूँगा।”
 <verse eid="JDG 1:12"/><verse number="13" style="v" sid="JDG 1:13"/>इस पर कालेब के छोटे भाई कनजी ओत्नीएल ने उसे ले लिया; और उसने उससे अपनी बेटी अकसा का विवाह कर दिया।
@@ -90,7 +90,7 @@
   <para style="p"><verse number="34" style="v" sid="JDG 1:34"/>एमोरियों ने दानियों को पहाड़ी देश में भगा दिया, और तराई में आने न दिया;
 <verse eid="JDG 1:34"/><verse number="35" style="v" sid="JDG 1:35"/>इसलिए एमोरी हेरेस नामक पहाड़, अय्यालोन और शाल्बीम में बसे ही रहे, तो भी यूसुफ का घराना यहाँ तक प्रबल हो गया कि वे उनके वश में हो गए।
 <verse eid="JDG 1:35"/><verse number="36" style="v" sid="JDG 1:36"/>और एमोरियों के देश की सीमा अक्रब्बीम नामक पर्वत की चढ़ाई से आरम्भ करके ऊपर की ओर थी।
-<verse eid="JDG 1:36"/><verse eid="JDG 1:36"/></para>
+<verse eid="JDG 1:36"/></para>
   <chapter eid="JDG 1"/>
   <chapter number="2" style="c" sid="JDG 2"/>
   <para style="s">इस्राएलियों की अवज्ञा
@@ -102,14 +102,14 @@
 <verse eid="JDG 2:4"/><verse number="5" style="v" sid="JDG 2:5"/>और उन्होंने उस स्थान का नाम बोकीम रखा। और वहाँ उन्होंने यहोवा के लिये बलि चढ़ाई।
 <verse eid="JDG 2:5"/><verse number="6" style="v" sid="JDG 2:6"/>जब यहोशू ने लोगों को विदा किया था, तब इस्राएली देश को अपने अधिकार में कर लेने के लिये अपने-अपने निज भाग पर गए।
 <verse eid="JDG 2:6"/></para>
-  <para style="s">यहोशू की मृत्यु
+  <para style="s" vid="JDG 2:6">यहोशू की मृत्यु
 </para>
   <para style="p"><verse number="7" style="v" sid="JDG 2:7"/>और यहोशू के जीवन भर, और उन वृद्ध लोगों के जीवन भर जो यहोशू के मरने के बाद जीवित रहे और देख चुके थे कि यहोवा ने इस्राएल के लिये कैसे-कैसे बड़े काम किए हैं, इस्राएली लोग यहोवा की सेवा करते रहे।
 <verse eid="JDG 2:7"/><verse number="8" style="v" sid="JDG 2:8"/>तब यहोवा का दास नून का पुत्र यहोशू एक सौ दस वर्ष का होकर मर गया।
 <verse eid="JDG 2:8"/><verse number="9" style="v" sid="JDG 2:9"/>और उसको तिम्नथेरेस में जो एप्रैम के पहाड़ी देश में गाश नामक पहाड़ के उत्तरी ओर है, उसी के भाग में मिट्टी दी गई।
 <verse eid="JDG 2:9"/><verse number="10" style="v" sid="JDG 2:10"/>और उस पीढ़ी के सब लोग भी अपने-अपने पितरों में मिल गए; तब उसके बाद जो दूसरी पीढ़ी हुई उसके लोग न तो यहोवा को जानते थे और न उस काम को जो उसने इस्राएल के लिये किया था। <char style="bdit" closed="true">(प्रेरि. 13:36) </char>
 <verse eid="JDG 2:10"/></para>
-  <para style="s">इस्राएल की अविश्वसनीयता
+  <para style="s" vid="JDG 2:10">इस्राएल की अविश्वसनीयता
 </para>
   <para style="p"><verse number="11" style="v" sid="JDG 2:11"/>इसलिए इस्राएली वह करने लगे जो यहोवा की दृष्टि में बुरा है, और बाल नामक देवताओं की उपासना करने लगे;
 <verse eid="JDG 2:11"/><verse number="12" style="v" sid="JDG 2:12"/>वे अपने पूर्वजों के परमेश्वर यहोवा को, जो उन्हें मिस्र देश से निकाल लाया था, त्याग कर पराए देवताओं की उपासना करने लगे, और उन्हें दण्डवत् किया; और <char style="it" closed="true">यहोवा को रिस दिलाई<note style="f" caller="+"> <char style="fr" closed="false">2:12 </char><char style="fq" closed="false">यहोवा को रिस दिलाई: </char><char style="ft" closed="false">मूर्तिपूजा के कारण ऐसा कहा गया है। </char></note></char>।
@@ -125,7 +125,7 @@
 <verse eid="JDG 2:20"/><verse number="21" style="v" sid="JDG 2:21"/>इस कारण जिन जातियों को यहोशू मरते समय छोड़ गया है उनमें से मैं अब किसी को उनके सामने से न निकालूँगा;
 <verse eid="JDG 2:21"/><verse number="22" style="v" sid="JDG 2:22"/>जिससे उनके द्वारा मैं इस्राएलियों की परीक्षा करूँ, कि जैसे उनके पूर्वज मेरे मार्ग पर चलते थे वैसे ही ये भी चलेंगे कि नहीं।”
 <verse eid="JDG 2:22"/><verse number="23" style="v" sid="JDG 2:23"/>इसलिए यहोवा ने उन जातियों को एकाएक न निकाला, वरन् रहने दिया, और उसने उन्हें यहोशू के हाथ में भी उनको न सौंपा था।
-<verse eid="JDG 2:23"/><verse eid="JDG 2:23"/></para>
+<verse eid="JDG 2:23"/></para>
   <chapter eid="JDG 2"/>
   <chapter number="3" style="c" sid="JDG 3"/>
   <para style="s">अन्यजातियों का कनान की भूमि में रहना
@@ -137,7 +137,7 @@
 <verse eid="JDG 3:4"/><verse number="5" style="v" sid="JDG 3:5"/>इसलिए इस्राएली कनानियों, हित्तियों, एमोरियों, परिज्जियों, हिब्बियों, और यबूसियों के बीच में बस गए; <char style="bdit" closed="true">(भज. 106:35) </char>
 <verse eid="JDG 3:5"/><verse number="6" style="v" sid="JDG 3:6"/>तब वे उनकी बेटियाँ विवाह में लेने लगे, और अपनी बेटियाँ उनके बेटों को विवाह में देने लगे; और उनके देवताओं की भी उपासना करने लगे।
 <verse eid="JDG 3:6"/></para>
-  <para style="s">ओत्नीएल का चरित्र
+  <para style="s" vid="JDG 3:6">ओत्नीएल का चरित्र
 </para>
   <para style="p"><verse number="7" style="v" sid="JDG 3:7"/>इस प्रकार इस्राएलियों ने यहोवा की दृष्टि में बुरा किया, और अपने परमेश्वर यहोवा को भूलकर बाल नामक देवताओं और अशेरा नामक देवियों की उपासना करने लग गए।
 <verse eid="JDG 3:7"/><verse number="8" style="v" sid="JDG 3:8"/>तब यहोवा का क्रोध इस्राएलियों पर भड़का, और उसने उनको अरम्नहरैम के राजा कूशन रिश्आतइम के अधीन कर दिया; सो इस्राएली आठ वर्ष तक कूशन रिश्आतइम के अधीन में रहे।
@@ -145,7 +145,7 @@
 <verse eid="JDG 3:9"/><verse number="10" style="v" sid="JDG 3:10"/><char style="it" closed="true">उसमें यहोवा का आत्मा समाया<note style="f" caller="+"> <char style="fr" closed="false">3:10 </char><char style="fq" closed="false">उसमें यहोवा का आत्मा समाया: </char><char style="ft" closed="false">यह न्यायियों का विशिष्ट पद है वे पवित्र आत्मा द्वारा बुलाए गए निर्देशित मुक्तिदाता थे। पवित्र आत्मा उन्हें असाधारण बुद्धि, साहस तथा शक्ति देता था कि अपने दिए गए काम को पूरा करें।</char></note></char>, और वह इस्राएलियों का न्यायी बन गया, और लड़ने को निकला, और यहोवा ने अराम के राजा कूशन रिश्आतइम को उसके हाथ में कर दिया; और वह कूशन रिश्आतइम पर जयवन्त हुआ। <char style="bdit" closed="true">(गिन. 27:18) </char>
 <verse eid="JDG 3:10"/><verse number="11" style="v" sid="JDG 3:11"/>तब चालीस वर्ष तक देश में शान्ति बनी रही। तब कनजी का पुत्र ओत्नीएल मर गया।
 <verse eid="JDG 3:11"/></para>
-  <para style="s">एहूद का चरित्र
+  <para style="s" vid="JDG 3:11">एहूद का चरित्र
 </para>
   <para style="p"><verse number="12" style="v" sid="JDG 3:12"/>तब इस्राएलियों ने फिर यहोवा की दृष्टि में बुरा किया; और यहोवा ने मोआब के राजा एग्लोन को इस्राएल पर प्रबल किया, क्योंकि उन्होंने यहोवा की दृष्टि में बुरा किया था।
 <verse eid="JDG 3:12"/><verse number="13" style="v" sid="JDG 3:13"/>इसलिए उसने अम्मोनियों और अमालेकियों को अपने पास इकट्ठा किया, और जाकर इस्राएल को मार लिया; और खजूरवाले नगर को अपने वश में कर लिया।
@@ -170,7 +170,7 @@
 <verse eid="JDG 3:28"/><verse number="29" style="v" sid="JDG 3:29"/>उस समय उन्होंने लगभग दस हजार मोआबियों को मार डाला; वे सब के सब हष्ट-पुष्ट और शूरवीर थे, परन्तु उनमें से एक भी न बचा।
 <verse eid="JDG 3:29"/><verse number="30" style="v" sid="JDG 3:30"/>इस प्रकार उस समय मोआब इस्राएल के हाथ के तले दब गया। तब अस्सी वर्ष तक देश में शान्ति बनी रही। <char style="bdit" closed="true">(न्या. 3:11) </char>
 <verse eid="JDG 3:30"/><verse number="31" style="v" sid="JDG 3:31"/>उसके बाद अनात का पुत्र शमगर हुआ, उसने छः सौ पलिश्ती पुरुषों को बैल के पैने से मार डाला; इस कारण वह भी इस्राएल का छुड़ानेवाला हुआ। <char style="bdit" closed="true">(न्या. 15:15, न्या. 10:17, 1 शमू. 4:1) </char>
-<verse eid="JDG 3:31"/><verse eid="JDG 3:31"/></para>
+<verse eid="JDG 3:31"/></para>
   <chapter eid="JDG 3"/>
   <chapter number="4" style="c" sid="JDG 4"/>
   <para style="s">दबोरा और बाराक का चरित्र
@@ -204,7 +204,7 @@
 <verse eid="JDG 4:22"/></para>
   <para style="p"><verse number="23" style="v" sid="JDG 4:23"/>इस प्रकार परमेश्वर ने उस दिन कनान के राजा याबीन को इस्राएलियों के सामने नीचा दिखाया। <char style="bdit" closed="true">(भज. 18:47) </char>
 <verse eid="JDG 4:23"/><verse number="24" style="v" sid="JDG 4:24"/>और इस्राएली कनान के राजा याबीन पर प्रबल होते गए, यहाँ तक कि उन्होंने कनान के राजा याबीन को नष्ट कर डाला।
-<verse eid="JDG 4:24"/><verse eid="JDG 4:24"/></para>
+<verse eid="JDG 4:24"/></para>
   <chapter eid="JDG 4"/>
   <chapter number="5" style="c" sid="JDG 5"/>
   <para style="s">दबोरा का गीत
@@ -213,188 +213,188 @@
 <verse eid="JDG 5:1"/></para>
   <para style="q"><verse number="2" style="v" sid="JDG 5:2"/>“इस्राएल के अगुओं ने जो अगुआई की और प्रजा जो अपनी ही इच्छा से भरती हुई,
 </para>
-  <para style="q">इसके लिये यहोवा को धन्य कहो!
+  <para style="q" vid="JDG 5:2">इसके लिये यहोवा को धन्य कहो!
 <verse eid="JDG 5:2"/></para>
   <para style="q"><verse number="3" style="v" sid="JDG 5:3"/>“हे राजाओं, सुनो; हे अधिपतियों कान लगाओ,
 </para>
-  <para style="q">मैं आप यहोवा के लिये गीत गाऊँगी;
+  <para style="q" vid="JDG 5:3">मैं आप यहोवा के लिये गीत गाऊँगी;
 </para>
-  <para style="q">इस्राएल के परमेश्वर यहोवा का मैं भजन करूँगी।
+  <para style="q" vid="JDG 5:3">इस्राएल के परमेश्वर यहोवा का मैं भजन करूँगी।
 <verse eid="JDG 5:3"/></para>
   <para style="q"><verse number="4" style="v" sid="JDG 5:4"/>हे यहोवा, जब तू सेईर से निकल चला,
 </para>
-  <para style="q">जब तूने एदोम के देश से प्रस्थान किया,
+  <para style="q" vid="JDG 5:4">जब तूने एदोम के देश से प्रस्थान किया,
 </para>
-  <para style="q">तब पृथ्वी डोल उठी, और आकाश टूट पड़ा,
+  <para style="q" vid="JDG 5:4">तब पृथ्वी डोल उठी, और आकाश टूट पड़ा,
 </para>
-  <para style="q">बादल से भी जल बरसने लगा। <char style="bdit" closed="true">(इब्रा. 12:26) </char>
+  <para style="q" vid="JDG 5:4">बादल से भी जल बरसने लगा। <char style="bdit" closed="true">(इब्रा. 12:26) </char>
 <verse eid="JDG 5:4"/></para>
   <para style="q"><verse number="5" style="v" sid="JDG 5:5"/>यहोवा के प्रताप से पहाड़,
 </para>
-  <para style="q">इस्राएल के परमेश्वर
+  <para style="q" vid="JDG 5:5">इस्राएल के परमेश्वर
 </para>
-  <para style="q">यहोवा के प्रताप से वह सीनै पिघलकर बहने लगा।
+  <para style="q" vid="JDG 5:5">यहोवा के प्रताप से वह सीनै पिघलकर बहने लगा।
 <verse eid="JDG 5:5"/></para>
   <para style="q"><verse number="6" style="v" sid="JDG 5:6"/>“अनात के पुत्र शमगर के दिनों में,
 </para>
-  <para style="q">और याएल के दिनों में सड़कें सूनी पड़ी थीं,
+  <para style="q" vid="JDG 5:6">और याएल के दिनों में सड़कें सूनी पड़ी थीं,
 </para>
-  <para style="q">और बटोही पगडण्डियों से चलते थे।
+  <para style="q" vid="JDG 5:6">और बटोही पगडण्डियों से चलते थे।
 <verse eid="JDG 5:6"/></para>
   <para style="q"><verse number="7" style="v" sid="JDG 5:7"/>जब तक मैं दबोरा न उठी,
 </para>
-  <para style="q">जब तक मैं इस्राएल में माता होकर न उठी,
+  <para style="q" vid="JDG 5:7">जब तक मैं इस्राएल में माता होकर न उठी,
 </para>
-  <para style="q">तब तक गाँव सूने पड़े थे। <char style="bdit" closed="true">(2 शमू. 20:19) </char>
+  <para style="q" vid="JDG 5:7">तब तक गाँव सूने पड़े थे। <char style="bdit" closed="true">(2 शमू. 20:19) </char>
 <verse eid="JDG 5:7"/></para>
   <para style="q"><verse number="8" style="v" sid="JDG 5:8"/>नये-नये देवता माने गए,
 </para>
-  <para style="q">उस समय फाटकों में लड़ाई होती थी।
+  <para style="q" vid="JDG 5:8">उस समय फाटकों में लड़ाई होती थी।
 </para>
-  <para style="q">क्या चालीस हजार इस्राएलियों में भी ढाल
+  <para style="q" vid="JDG 5:8">क्या चालीस हजार इस्राएलियों में भी ढाल
 </para>
-  <para style="q">या बर्छी कहीं देखने में आती थी?
+  <para style="q" vid="JDG 5:8">या बर्छी कहीं देखने में आती थी?
 <verse eid="JDG 5:8"/></para>
   <para style="q"><verse number="9" style="v" sid="JDG 5:9"/>मेरा मन इस्राएल के हाकिमों की ओर लगा है,
 </para>
-  <para style="q">जो प्रजा के बीच में अपनी ही इच्छा से भरती हुए।
+  <para style="q" vid="JDG 5:9">जो प्रजा के बीच में अपनी ही इच्छा से भरती हुए।
 </para>
-  <para style="q">यहोवा को धन्य कहो।
+  <para style="q" vid="JDG 5:9">यहोवा को धन्य कहो।
 <verse eid="JDG 5:9"/></para>
   <para style="q"><verse number="10" style="v" sid="JDG 5:10"/>“हे उजली गदहियों पर चढ़ने‍वालों,
 </para>
-  <para style="q">हे फर्शों पर विराजनेवालो,
+  <para style="q" vid="JDG 5:10">हे फर्शों पर विराजनेवालो,
 </para>
-  <para style="q">हे मार्ग पर पैदल चलनेवालों ध्यान रखो।
+  <para style="q" vid="JDG 5:10">हे मार्ग पर पैदल चलनेवालों ध्यान रखो।
 <verse eid="JDG 5:10"/></para>
   <para style="q"><verse number="11" style="v" sid="JDG 5:11"/>पनघटों के आस-पास धनुर्धारियों की बात के कारण,
 </para>
-  <para style="q">वहाँ वे यहोवा के धर्ममय कामों का,
+  <para style="q" vid="JDG 5:11">वहाँ वे यहोवा के धर्ममय कामों का,
 </para>
-  <para style="q">इस्राएल के लिये उसके धर्ममय कामों का वर्णन करेंगे।
+  <para style="q" vid="JDG 5:11">इस्राएल के लिये उसके धर्ममय कामों का वर्णन करेंगे।
 </para>
-  <para style="q">उस समय यहोवा की प्रजा के लोग फाटकों के पास गए।
+  <para style="q" vid="JDG 5:11">उस समय यहोवा की प्रजा के लोग फाटकों के पास गए।
 <verse eid="JDG 5:11"/></para>
   <para style="q"><verse number="12" style="v" sid="JDG 5:12"/>“जाग, जाग, हे दबोरा!
 </para>
-  <para style="q">जाग, जाग, गीत सुना! हे बाराक, उठ,
+  <para style="q" vid="JDG 5:12">जाग, जाग, गीत सुना! हे बाराक, उठ,
 </para>
-  <para style="q">हे अबीनोअम के पुत्र,
+  <para style="q" vid="JDG 5:12">हे अबीनोअम के पुत्र,
 </para>
-  <para style="q">अपने बन्दियों को बँधुआई में ले चल।
+  <para style="q" vid="JDG 5:12">अपने बन्दियों को बँधुआई में ले चल।
 <verse eid="JDG 5:12"/></para>
   <para style="q"><verse number="13" style="v" sid="JDG 5:13"/>उस समय थोड़े से रईस प्रजा समेत उतर पड़े;
 </para>
-  <para style="q">यहोवा शूरवीरों के विरुद्ध मेरे हित में उतर आया। <char style="bdit" closed="true">(रोम. 8:37, भज. 75:7) </char>
+  <para style="q" vid="JDG 5:13">यहोवा शूरवीरों के विरुद्ध मेरे हित में उतर आया। <char style="bdit" closed="true">(रोम. 8:37, भज. 75:7) </char>
 <verse eid="JDG 5:13"/></para>
   <para style="q"><verse number="14" style="v" sid="JDG 5:14"/>एप्रैम में से वे आए जिसकी जड़ अमालेक में है;
 </para>
-  <para style="q">हे बिन्यामीन, तेरे पीछे तेरे दलों में,
+  <para style="q" vid="JDG 5:14">हे बिन्यामीन, तेरे पीछे तेरे दलों में,
 </para>
-  <para style="q">माकीर में से हाकिम, और जबूलून में से सेनापति का दण्ड लिए हुए उतरे; <char style="bdit" closed="true">(न्या. 2:15) </char>
+  <para style="q" vid="JDG 5:14">माकीर में से हाकिम, और जबूलून में से सेनापति का दण्ड लिए हुए उतरे; <char style="bdit" closed="true">(न्या. 2:15) </char>
 <verse eid="JDG 5:14"/></para>
   <para style="q"><verse number="15" style="v" sid="JDG 5:15"/>और इस्साकार के हाकिम दबोरा के संग हुए,
 </para>
-  <para style="q">जैसा इस्साकार वैसा ही बाराक भी था;
+  <para style="q" vid="JDG 5:15">जैसा इस्साकार वैसा ही बाराक भी था;
 </para>
-  <para style="q">उसके पीछे लगे हुए वे तराई में झपटकर गए।
+  <para style="q" vid="JDG 5:15">उसके पीछे लगे हुए वे तराई में झपटकर गए।
 </para>
-  <para style="q">रूबेन की नदियों के पास बड़े-बड़े काम मन में ठाने गए।
+  <para style="q" vid="JDG 5:15">रूबेन की नदियों के पास बड़े-बड़े काम मन में ठाने गए।
 <verse eid="JDG 5:15"/></para>
   <para style="q"><verse number="16" style="v" sid="JDG 5:16"/>तू चरवाहों का सीटी बजाना सुनने को भेड़शालाओं के बीच क्यों बैठा रहा?
 </para>
-  <para style="q">रूबेन की नदियों के पास <char style="it" closed="true">बड़े-बड़े काम सोचे गए<note style="f" caller="+"> <char style="fr" closed="false">5:16 </char><char style="fq" closed="false">बड़े-बड़े काम सोचे गए: </char><char style="ft" closed="false">दबोरा के कहने का अर्थ था, पहले तो रुबेनवंशियों ने याबीन के विरुद्ध अपने भाइयों की सहायता करने का निर्णय लिया था। परन्तु वे घर में ही रहे और अवसर को हाथ से जाने दिया। </char></note></char>।
+  <para style="q" vid="JDG 5:16">रूबेन की नदियों के पास <char style="it" closed="true">बड़े-बड़े काम सोचे गए<note style="f" caller="+"> <char style="fr" closed="false">5:16 </char><char style="fq" closed="false">बड़े-बड़े काम सोचे गए: </char><char style="ft" closed="false">दबोरा के कहने का अर्थ था, पहले तो रुबेनवंशियों ने याबीन के विरुद्ध अपने भाइयों की सहायता करने का निर्णय लिया था। परन्तु वे घर में ही रहे और अवसर को हाथ से जाने दिया। </char></note></char>।
 <verse eid="JDG 5:16"/></para>
   <para style="q"><verse number="17" style="v" sid="JDG 5:17"/>गिलाद यरदन पार रह गया; और दान क्यों जहाजों में रह गया?
 </para>
-  <para style="q">आशेर समुद्र तट पर बैठा रहा,
+  <para style="q" vid="JDG 5:17">आशेर समुद्र तट पर बैठा रहा,
 </para>
-  <para style="q">और उसकी खाड़ियों के पास रह गया।
+  <para style="q" vid="JDG 5:17">और उसकी खाड़ियों के पास रह गया।
 <verse eid="JDG 5:17"/></para>
   <para style="q"><verse number="18" style="v" sid="JDG 5:18"/>जबूलून अपने प्राण पर खेलनेवाले लोग ठहरे;
 </para>
-  <para style="q">नप्ताली भी देश के ऊँचे-ऊँचे स्थानों पर वैसा ही ठहरा।
+  <para style="q" vid="JDG 5:18">नप्ताली भी देश के ऊँचे-ऊँचे स्थानों पर वैसा ही ठहरा।
 <verse eid="JDG 5:18"/></para>
   <para style="q"><verse number="19" style="v" sid="JDG 5:19"/>“राजा आकर लड़े,
 </para>
-  <para style="q">उस समय कनान के राजा
+  <para style="q" vid="JDG 5:19">उस समय कनान के राजा
 </para>
-  <para style="q">मगिद्दो के सोतों के पास तानाक में लड़े;
+  <para style="q" vid="JDG 5:19">मगिद्दो के सोतों के पास तानाक में लड़े;
 </para>
-  <para style="q">पर <char style="it" closed="true">रुपयों का कुछ लाभ न पाया<note style="f" caller="+"> <char style="fr" closed="false">5:19 </char><char style="fq" closed="false">रुपयों का कुछ लाभ न पाया: </char><char style="ft" closed="false">उन्होंने जीवन और विजय के निमित्त युद्ध किया था, लूट के लिये नहीं। </char></note></char>। <char style="bdit" closed="true">(प्रका. 16:16) </char>
+  <para style="q" vid="JDG 5:19">पर <char style="it" closed="true">रुपयों का कुछ लाभ न पाया<note style="f" caller="+"> <char style="fr" closed="false">5:19 </char><char style="fq" closed="false">रुपयों का कुछ लाभ न पाया: </char><char style="ft" closed="false">उन्होंने जीवन और विजय के निमित्त युद्ध किया था, लूट के लिये नहीं। </char></note></char>। <char style="bdit" closed="true">(प्रका. 16:16) </char>
 <verse eid="JDG 5:19"/></para>
   <para style="q"><verse number="20" style="v" sid="JDG 5:20"/>आकाश की ओर से भी लड़ाई हुई;
 </para>
-  <para style="q">वरन् तारों ने अपने-अपने मण्डल से सीसरा से लड़ाई की।
+  <para style="q" vid="JDG 5:20">वरन् तारों ने अपने-अपने मण्डल से सीसरा से लड़ाई की।
 <verse eid="JDG 5:20"/></para>
   <para style="q"><verse number="21" style="v" sid="JDG 5:21"/>कीशोन नदी ने उनको बहा दिया,
 </para>
-  <para style="q">अर्थात् वही प्राचीन नदी जो कीशोन नदी है।
+  <para style="q" vid="JDG 5:21">अर्थात् वही प्राचीन नदी जो कीशोन नदी है।
 </para>
-  <para style="q">हे मन, हियाव बाँधे आगे बढ़।
+  <para style="q" vid="JDG 5:21">हे मन, हियाव बाँधे आगे बढ़।
 <verse eid="JDG 5:21"/></para>
   <para style="q"><verse number="22" style="v" sid="JDG 5:22"/>“उस समय घोड़े के खुरों से टाप का शब्द होने लगा,
 </para>
-  <para style="q">उनके बलिष्ठ घोड़ों के कूदने से यह हुआ।
+  <para style="q" vid="JDG 5:22">उनके बलिष्ठ घोड़ों के कूदने से यह हुआ।
 <verse eid="JDG 5:22"/></para>
   <para style="q"><verse number="23" style="v" sid="JDG 5:23"/>“यहोवा का दूत कहता है,
 </para>
-  <para style="q">कि <char style="it" closed="true">मेरोज को श्राप दो<note style="f" caller="+"> <char style="fr" closed="false">5:23 </char><char style="fq" closed="false">मेरोज को श्राप दो: </char><char style="ft" closed="false">मेरोज के निवासी पीछे हट गए और युद्ध में सहायता नहीं की जबकि यहोवा ने उन्हें बुलाया था। अत: परमेश्वर के स्वर्गदूत ने उन्हें श्राप दिया। </char></note></char>, उसके निवासियों को भारी श्राप दो,
+  <para style="q" vid="JDG 5:23">कि <char style="it" closed="true">मेरोज को श्राप दो<note style="f" caller="+"> <char style="fr" closed="false">5:23 </char><char style="fq" closed="false">मेरोज को श्राप दो: </char><char style="ft" closed="false">मेरोज के निवासी पीछे हट गए और युद्ध में सहायता नहीं की जबकि यहोवा ने उन्हें बुलाया था। अत: परमेश्वर के स्वर्गदूत ने उन्हें श्राप दिया। </char></note></char>, उसके निवासियों को भारी श्राप दो,
 </para>
-  <para style="q">क्योंकि वे यहोवा की सहायता करने को,
+  <para style="q" vid="JDG 5:23">क्योंकि वे यहोवा की सहायता करने को,
 </para>
-  <para style="q">शूरवीरों के विरुद्ध यहोवा की सहायता करने को न आए।
+  <para style="q" vid="JDG 5:23">शूरवीरों के विरुद्ध यहोवा की सहायता करने को न आए।
 <verse eid="JDG 5:23"/></para>
   <para style="q"><verse number="24" style="v" sid="JDG 5:24"/>“सब स्त्रियों में से केनी हेबेर की स्त्री याएल धन्य ठहरेगी;
 </para>
-  <para style="q">डेरों में रहनेवाली सब स्त्रियों में से वह धन्य ठहरेगी। <char style="bdit" closed="true">(लूका 1:42) </char>
+  <para style="q" vid="JDG 5:24">डेरों में रहनेवाली सब स्त्रियों में से वह धन्य ठहरेगी। <char style="bdit" closed="true">(लूका 1:42) </char>
 <verse eid="JDG 5:24"/></para>
   <para style="q"><verse number="25" style="v" sid="JDG 5:25"/>सीसरा ने पानी माँगा, उसने दूध दिया,
 </para>
-  <para style="q">रईसों के योग्य बर्तन में वह मक्खन ले आई।
+  <para style="q" vid="JDG 5:25">रईसों के योग्य बर्तन में वह मक्खन ले आई।
 <verse eid="JDG 5:25"/></para>
   <para style="q"><verse number="26" style="v" sid="JDG 5:26"/>उसने अपना हाथ खूँटी की ओर,
 </para>
-  <para style="q">अपना दाहिना हाथ बढ़ई के हथौड़े की ओर बढ़ाया;
+  <para style="q" vid="JDG 5:26">अपना दाहिना हाथ बढ़ई के हथौड़े की ओर बढ़ाया;
 </para>
-  <para style="q">और हथौड़े से सीसरा को मारा, उसके सिर को फोड़ डाला,
+  <para style="q" vid="JDG 5:26">और हथौड़े से सीसरा को मारा, उसके सिर को फोड़ डाला,
 </para>
-  <para style="q">और उसकी कनपटी को आर-पार छेद दिया।
+  <para style="q" vid="JDG 5:26">और उसकी कनपटी को आर-पार छेद दिया।
 <verse eid="JDG 5:26"/></para>
   <para style="q"><verse number="27" style="v" sid="JDG 5:27"/>उस स्त्री के पाँवों पर वह झुका, वह गिरा, वह पड़ा रहा;
 </para>
-  <para style="q">उस स्त्री के पाँवों पर वह झुका, वह गिरा;
+  <para style="q" vid="JDG 5:27">उस स्त्री के पाँवों पर वह झुका, वह गिरा;
 </para>
-  <para style="q">जहाँ झुका, वहीं मरा पड़ा रहा।
+  <para style="q" vid="JDG 5:27">जहाँ झुका, वहीं मरा पड़ा रहा।
 <verse eid="JDG 5:27"/></para>
   <para style="q"><verse number="28" style="v" sid="JDG 5:28"/>“खिड़की में से एक स्त्री झाँककर चिल्लाई,
 </para>
-  <para style="q">सीसरा की माता ने झिलमिली की ओट से पुकारा,
+  <para style="q" vid="JDG 5:28">सीसरा की माता ने झिलमिली की ओट से पुकारा,
 </para>
-  <para style="q">‘उसके रथ के आने में इतनी देर क्यों लगी?
+  <para style="q" vid="JDG 5:28">‘उसके रथ के आने में इतनी देर क्यों लगी?
 </para>
-  <para style="q">उसके रथों के पहियों को देर क्यों हुई है?’
+  <para style="q" vid="JDG 5:28">उसके रथों के पहियों को देर क्यों हुई है?’
 <verse eid="JDG 5:28"/></para>
   <para style="q"><verse number="29" style="v" sid="JDG 5:29"/>उसकी बुद्धिमान प्रतिष्ठित स्त्रियों ने उसे उत्तर दिया,
 </para>
-  <para style="q">वरन् उसने अपने आपको इस प्रकार उत्तर दिया,
+  <para style="q" vid="JDG 5:29">वरन् उसने अपने आपको इस प्रकार उत्तर दिया,
 <verse eid="JDG 5:29"/></para>
   <para style="q"><verse number="30" style="v" sid="JDG 5:30"/>‘क्या उन्होंने लूट पाकर बाँट नहीं ली?
 </para>
-  <para style="q">क्या एक-एक पुरुष को एक-एक वरन् दो-दो कुँवारियाँ;
+  <para style="q" vid="JDG 5:30">क्या एक-एक पुरुष को एक-एक वरन् दो-दो कुँवारियाँ;
 </para>
-  <para style="q">और सीसरा को रंगीले वस्त्र की लूट,
+  <para style="q" vid="JDG 5:30">और सीसरा को रंगीले वस्त्र की लूट,
 </para>
-  <para style="q">वरन् बूटे काढ़े हुए रंगीले वस्त्र की लूट,
+  <para style="q" vid="JDG 5:30">वरन् बूटे काढ़े हुए रंगीले वस्त्र की लूट,
 </para>
-  <para style="q">और लूटे हुओं के गले में दोनों ओर बूटे काढ़े हुए रंगीले वस्त्र नहीं मिले?’
+  <para style="q" vid="JDG 5:30">और लूटे हुओं के गले में दोनों ओर बूटे काढ़े हुए रंगीले वस्त्र नहीं मिले?’
 <verse eid="JDG 5:30"/></para>
   <para style="q"><verse number="31" style="v" sid="JDG 5:31"/>“हे यहोवा, “तेरे सब शत्रु ऐसे ही नाश हो जाएँ!
 </para>
-  <para style="q">परन्तु उसके प्रेमी लोग प्रताप के साथ उदय होते हुए सूर्य के समान तेजोमय हों।”
+  <para style="q" vid="JDG 5:31">परन्तु उसके प्रेमी लोग प्रताप के साथ उदय होते हुए सूर्य के समान तेजोमय हों।”
 </para>
-  <para style="q">फिर देश में चालीस वर्ष तक शान्ति रही। <char style="bdit" closed="true">(प्रका. 1:16) </char>
-<verse eid="JDG 5:31"/><verse eid="JDG 5:31"/></para>
+  <para style="q" vid="JDG 5:31">फिर देश में चालीस वर्ष तक शान्ति रही। <char style="bdit" closed="true">(प्रका. 1:16) </char>
+<verse eid="JDG 5:31"/></para>
   <chapter eid="JDG 5"/>
   <chapter number="6" style="c" sid="JDG 6"/>
   <para style="s">गिदोन का चरित्र
@@ -446,7 +446,7 @@
 <verse eid="JDG 6:37"/><verse number="38" style="v" sid="JDG 6:38"/>और ऐसा ही हुआ। इसलिए जब उसने सवेरे उठकर उस ऊन को दबाकर उसमें से ओस निचोड़ी, तब एक कटोरा भर गया।
 <verse eid="JDG 6:38"/><verse number="39" style="v" sid="JDG 6:39"/>फिर गिदोन ने परमेश्वर से कहा, “यदि मैं एक बार फिर कहूँ, तो तेरा क्रोध मुझ पर न भड़के; मैं इस ऊन से एक बार और भी तेरी परीक्षा करूँ, अर्थात् केवल ऊन ही सूखी रहे, और सारी भूमि पर ओस पड़े”
 <verse eid="JDG 6:39"/><verse number="40" style="v" sid="JDG 6:40"/>उस रात को परमेश्वर ने ऐसा ही किया; अर्थात् केवल ऊन ही सूखी रह गई, और सारी भूमि पर ओस पड़ी।
-<verse eid="JDG 6:40"/><verse eid="JDG 6:40"/></para>
+<verse eid="JDG 6:40"/></para>
   <chapter eid="JDG 6"/>
   <chapter number="7" style="c" sid="JDG 7"/>
   <para style="s">गिदोन का मिद्यानियों पर विजय
@@ -481,7 +481,7 @@
 <verse eid="JDG 7:22"/><verse number="23" style="v" sid="JDG 7:23"/>तब इस्राएली पुरुष नप्ताली और आशेर और <char style="it" closed="true">मनश्शे के सारे देश<note style="f" caller="+"> <char style="fr" closed="false">7:23 </char><char style="fq" closed="false">मनश्शे के सारे देश: </char><char style="ft" closed="false">मनश्शे के आधे लोग यरदन नदी के पूर्वी हिस्से में रहते थे और अन्य आधे लोग यरदन नदी के पश्चिमी किनारे पर रहते थे।</char></note></char> से इकट्ठे होकर मिद्यानियों के पीछे पड़े।
 <verse eid="JDG 7:23"/><verse number="24" style="v" sid="JDG 7:24"/>और गिदोन ने एप्रैम के सब पहाड़ी देश में यह कहने को दूत भेज दिए, “मिद्यानियों से मुठभेड़ करने को चले आओ, और यरदन नदी के घाटों को बेतबारा तक उनसे पहले अपने वश में कर लो।” तब सब एप्रैमी पुरुषों ने इकट्ठे होकर यरदन नदी को बेतबारा तक अपने वश में कर लिया।
 <verse eid="JDG 7:24"/><verse number="25" style="v" sid="JDG 7:25"/>और उन्होंने ओरेब और जेब नाम मिद्यान के दो हाकिमों को पकड़ा; और ओरेब को ओरेब नामक चट्टान पर, और जेब को जेब नामक दाखरस के कुण्ड पर घात किया; और वे मिद्यानियों के पीछे पड़े; और ओरेब और जेब के सिर यरदन के पार गिदोन के पास ले गए।
-<verse eid="JDG 7:25"/><verse eid="JDG 7:25"/></para>
+<verse eid="JDG 7:25"/></para>
   <chapter eid="JDG 7"/>
   <chapter number="8" style="c" sid="JDG 8"/>
   <para style="s">मिद्यानियों की पूर्ण पराजय
@@ -528,7 +528,7 @@
   <para style="p"><verse number="33" style="v" sid="JDG 8:33"/>गिदोन के मरते ही इस्राएली फिर गए, और व्यभिचारिणी के समान बाल देवताओं के पीछे हो लिए, और बाल-बरीत को अपना देवता मान लिया।
 <verse eid="JDG 8:33"/><verse number="34" style="v" sid="JDG 8:34"/>और इस्राएलियों ने अपने परमेश्वर यहोवा को, जिसने उनको चारों ओर के सब शत्रुओं के हाथ से छुड़ाया था, स्मरण न रखा;
 <verse eid="JDG 8:34"/><verse number="35" style="v" sid="JDG 8:35"/>और न उन्होंने यरूब्बाल अर्थात् गिदोन की उस सारी भलाई के अनुसार जो उसने इस्राएलियों के साथ की थी उसके घराने को प्रीति दिखाई।
-<verse eid="JDG 8:35"/><verse eid="JDG 8:35"/></para>
+<verse eid="JDG 8:35"/></para>
   <chapter eid="JDG 8"/>
   <chapter number="9" style="c" sid="JDG 9"/>
   <para style="s">अबीमेलेक का चरित्र
@@ -598,7 +598,7 @@
 <verse eid="JDG 9:54"/><verse number="55" style="v" sid="JDG 9:55"/>यह देखकर कि अबीमेलेक मर गया है इस्राएली अपने-अपने स्थान को चले गए।
 <verse eid="JDG 9:55"/><verse number="56" style="v" sid="JDG 9:56"/>इस प्रकार जो दुष्ट काम अबीमेलेक ने अपने सत्तर भाइयों को घात करके अपने पिता के साथ किया था, उसको परमेश्वर ने उसके सिर पर लौटा दिया;
 <verse eid="JDG 9:56"/><verse number="57" style="v" sid="JDG 9:57"/>और शेकेम के पुरुषों के भी सब दुष्ट काम परमेश्वर ने उनके सिर पर लौटा दिए, और यरूब्बाल के पुत्र योताम का श्राप उन पर घट गया।
-<verse eid="JDG 9:57"/><verse eid="JDG 9:57"/></para>
+<verse eid="JDG 9:57"/></para>
   <chapter eid="JDG 9"/>
   <chapter number="10" style="c" sid="JDG 10"/>
   <para style="s">तोला और याईर के चरित्र
@@ -624,7 +624,7 @@
 <verse eid="JDG 10:16"/></para>
   <para style="p"><verse number="17" style="v" sid="JDG 10:17"/>तब अम्मोनियों ने इकट्ठे होकर गिलाद में अपने डेरे डाले; और इस्राएलियों ने भी इकट्ठे होकर <char style="it" closed="true">मिस्पा<note style="f" caller="+"> <char style="fr" closed="false">10:17 </char><char style="fq" closed="false">मिस्पा: </char><char style="ft" closed="false">अर्थात् चौकसी गढ़, या निगरानी, इससे प्रगट होता है कि वह गिलाद पर्वत पर ऊँचाई में स्थित था और एक दृढ़ चौकी थी। </char></note></char> में अपने डेरे डाले।
 <verse eid="JDG 10:17"/><verse number="18" style="v" sid="JDG 10:18"/>तब गिलाद के हाकिम एक दूसरे से कहने लगे, “कौन पुरुष अम्मोनियों से संग्राम आरम्भ करेगा? वही गिलाद के सब निवासियों का प्रधान ठहरेगा।”
-<verse eid="JDG 10:18"/><verse eid="JDG 10:18"/></para>
+<verse eid="JDG 10:18"/></para>
   <chapter eid="JDG 10"/>
   <chapter number="11" style="c" sid="JDG 11"/>
   <para style="s">यिप्तह
@@ -672,7 +672,7 @@
 <verse eid="JDG 11:37"/><verse number="38" style="v" sid="JDG 11:38"/>उसने कहा, “जा।” तब उसने उसे दो महीने की छुट्टी दी; इसलिए वह अपनी सहेलियों सहित चली गई, और पहाड़ों पर अपने कुँवारेपन पर रोती रही।
 <verse eid="JDG 11:38"/><verse number="39" style="v" sid="JDG 11:39"/>दो महीने के बीतने पर वह अपने पिता के पास लौट आई, और उसने उसके विषय में अपनी मानी हुई मन्नत को पूरा किया। और उस कन्या ने पुरुष का मुँह कभी न देखा था। इसलिए इस्राएलियों में यह रीति चली
 <verse eid="JDG 11:39"/><verse number="40" style="v" sid="JDG 11:40"/>कि इस्राएली स्त्रियाँ प्रतिवर्ष यिप्तह गिलादी की बेटी का यश गाने को वर्ष में चार दिन तक जाया करती थीं।
-<verse eid="JDG 11:40"/><verse eid="JDG 11:40"/></para>
+<verse eid="JDG 11:40"/></para>
   <chapter eid="JDG 11"/>
   <chapter number="12" style="c" sid="JDG 12"/>
   <para style="s">यिप्तह और एप्रैम का टकराव
@@ -693,7 +693,7 @@
 <verse eid="JDG 12:12"/><verse number="13" style="v" sid="JDG 12:13"/>उसके बाद पिरातोनी हिल्लेल का पुत्र अब्दोन इस्राएल का न्याय करने लगा।
 <verse eid="JDG 12:13"/><verse number="14" style="v" sid="JDG 12:14"/>और उसके चालीस बेटे और तीस पोते हुए, जो गदहियों के सत्तर बच्चों पर सवार हुआ करते थे। वह आठ वर्ष तक इस्राएल का न्याय करता रहा।
 <verse eid="JDG 12:14"/><verse number="15" style="v" sid="JDG 12:15"/>तब पिरातोनी हिल्लेल का पुत्र अब्दोन मर गया, और उसको एप्रैम के देश के पिरातोन में, जो अमालेकियों के पहाड़ी देश में है, मिट्टी दी गई।
-<verse eid="JDG 12:15"/><verse eid="JDG 12:15"/></para>
+<verse eid="JDG 12:15"/></para>
   <chapter eid="JDG 12"/>
   <chapter number="13" style="c" sid="JDG 13"/>
   <para style="s">शिमशोन का चरित्र
@@ -727,7 +727,7 @@
 <verse eid="JDG 13:22"/><verse number="23" style="v" sid="JDG 13:23"/>उसकी पत्नी ने उससे कहा, “यदि यहोवा हमें मार डालना चाहता, तो हमारे हाथ से होमबलि और अन्नबलि ग्रहण न करता, और न वह ऐसी सब बातें हमको दिखाता, और न वह इस समय हमें ऐसी बातें सुनाता।”
 <verse eid="JDG 13:23"/><verse number="24" style="v" sid="JDG 13:24"/>और उस स्त्री के एक बेटा उत्पन्न हुआ, और उसका नाम शिमशोन रखा; और वह बालक बढ़ता गया, और यहोवा उसको आशीष देता रहा।
 <verse eid="JDG 13:24"/><verse number="25" style="v" sid="JDG 13:25"/>और यहोवा का आत्मा सोरा और एश्ताओल के बीच महनेदान में उसको उभारने लगा।
-<verse eid="JDG 13:25"/><verse eid="JDG 13:25"/></para>
+<verse eid="JDG 13:25"/></para>
   <chapter eid="JDG 13"/>
   <chapter number="14" style="c" sid="JDG 14"/>
   <para style="s">शिमशोन की पलिश्ती स्त्री
@@ -757,7 +757,7 @@
 <verse eid="JDG 14:18"/></para>
   <para style="p"><verse number="19" style="v" sid="JDG 14:19"/>तब यहोवा का आत्मा उस पर बल से उतरा, और उसने अश्कलोन को जाकर वहाँ के तीस पुरुषों को मार डाला, और उनका धन लूटकर तीस जोड़े कपड़ों को पहेली के बतानेवालों को दे दिया। तब उसका क्रोध भड़का, और वह अपने पिता के घर गया।
 <verse eid="JDG 14:19"/><verse number="20" style="v" sid="JDG 14:20"/>और शिमशोन की पत्नी का उसके एक संगी के साथ जिससे उसने मित्र का सा बर्ताव किया था विवाह कर दिया गया।
-<verse eid="JDG 14:20"/><verse eid="JDG 14:20"/></para>
+<verse eid="JDG 14:20"/></para>
   <chapter eid="JDG 14"/>
   <chapter number="15" style="c" sid="JDG 15"/>
   <para style="s">शिमशोन द्वारा पलिश्तियों पर विजय
@@ -780,15 +780,15 @@
 <verse eid="JDG 15:14"/><verse number="15" style="v" sid="JDG 15:15"/>तब उसको गदहे के जबड़े की एक नई हड्डी मिली, और उसने हाथ बढ़ाकर उसे ले लिया और उससे एक हजार पुरुषों को मार डाला।
 <verse eid="JDG 15:15"/><verse number="16" style="v" sid="JDG 15:16"/>तब शिमशोन ने कहा,
 </para>
-  <para style="q">“गदहे के जबड़े की हड्डी से ढेर के ढेर लग गए,
+  <para style="q" vid="JDG 15:16">“गदहे के जबड़े की हड्डी से ढेर के ढेर लग गए,
 </para>
-  <para style="q">गदहे के जबड़े की हड्डी ही से मैंने हजार पुरुषों को मार डाला।”
+  <para style="q" vid="JDG 15:16">गदहे के जबड़े की हड्डी ही से मैंने हजार पुरुषों को मार डाला।”
 <verse eid="JDG 15:16"/></para>
   <para style="p"><verse number="17" style="v" sid="JDG 15:17"/>जब वह ऐसा कह चुका, तब उसने जबड़े की हड्डी फेंक दी और उस स्थान का नाम रामत-लही रखा गया।
 <verse eid="JDG 15:17"/><verse number="18" style="v" sid="JDG 15:18"/>तब उसको बड़ी प्यास लगी, और उसने यहोवा को पुकारके कहा, “तूने अपने दास से यह बड़ा छुटकारा कराया है; फिर क्या मैं अब प्यासा मर के उन खतनाहीन लोगों के हाथ में पड़ूँ?”
 <verse eid="JDG 15:18"/><verse number="19" style="v" sid="JDG 15:19"/>तब परमेश्वर ने लही में ओखली सा गड्ढा कर दिया, और उसमें से पानी निकलने लगा; जब शिमशोन ने पीया, तब उसके जी में जी आया, और वह फिर ताजा दम हो गया। इस कारण उस सोते का नाम एनहक्कोरे रखा गया, वह आज के दिन तक लही में है।
 <verse eid="JDG 15:19"/><verse number="20" style="v" sid="JDG 15:20"/>शिमशोन तो पलिश्तियों के दिनों में बीस वर्ष तक इस्राएल का न्याय करता रहा।
-<verse eid="JDG 15:20"/><verse eid="JDG 15:20"/></para>
+<verse eid="JDG 15:20"/></para>
   <chapter eid="JDG 15"/>
   <chapter number="16" style="c" sid="JDG 16"/>
   <para style="s">शिमशोन और दलीला
@@ -828,7 +828,7 @@
 <verse eid="JDG 16:28"/><verse number="29" style="v" sid="JDG 16:29"/>तब शिमशोन ने उन दोनों बीचवाले खम्भों को जिनसे घर सम्भला हुआ था, पकड़कर एक पर तो दाहिने हाथ से और दूसरे पर बाएँ हाथ से बल लगा दिया।
 <verse eid="JDG 16:29"/><verse number="30" style="v" sid="JDG 16:30"/>और शिमशोन ने कहा, “पलिश्तियों के संग मेरा प्राण भी जाए।” और वह अपना सारा बल लगाकर झुका; तब वह घर सब सरदारों और उसमें के सारे लोगों पर गिर पड़ा। इस प्रकार जिनको उसने मरते समय मार डाला वे उनसे भी अधिक थे जिन्हें उसने अपने जीवन में मार डाला था। <char style="bdit" closed="true">(इब्रा. 11:32) </char>
 <verse eid="JDG 16:30"/><verse number="31" style="v" sid="JDG 16:31"/>तब उसके भाई और उसके पिता के सारे घराने के लोग आए, और उसे उठाकर ले गए, और सोरा और एश्ताओल के मध्य उसके पिता मानोह की कब्र में मिट्टी दी। उसने इस्राएल का न्याय बीस वर्ष तक किया था।
-<verse eid="JDG 16:31"/><verse eid="JDG 16:31"/></para>
+<verse eid="JDG 16:31"/></para>
   <chapter eid="JDG 16"/>
   <chapter number="17" style="c" sid="JDG 17"/>
   <para style="s">मीका का मूर्तिपूजा करना
@@ -847,7 +847,7 @@
 <verse eid="JDG 17:10"/><verse number="11" style="v" sid="JDG 17:11"/>और वह लेवीय उस पुरुष के संग रहने से प्रसन्न हुआ; और वह जवान उसके साथ बेटा सा बना रहा।
 <verse eid="JDG 17:11"/><verse number="12" style="v" sid="JDG 17:12"/>तब मीका ने उस लेवीय का संस्कार किया, और वह जवान उसका पुरोहित होकर मीका के घर में रहने लगा।
 <verse eid="JDG 17:12"/><verse number="13" style="v" sid="JDG 17:13"/>और मीका सोचता था, कि अब मैं जानता हूँ कि यहोवा मेरा भला करेगा, क्योंकि मैंने <char style="it" closed="true">एक लेवीय को अपना पुरोहित रखा है<note style="f" caller="+"> <char style="fr" closed="false">17:13 </char><char style="fq" closed="false">एक लेवीय को अपना पुरोहित रखा है: </char><char style="ft" closed="false">इससे उस युग का अज्ञान और अंधविश्वास प्रगट होता है और समय की निरंकुशता का चित्रण प्रस्तुत करता है। यहाँ लेवीय पुरोहिताई की अपूर्वचिन्तित गवाही है परन्तु शीलो के परिवेश में मूर्तिपूजा हो रही थी। </char></note></char>।
-<verse eid="JDG 17:13"/><verse eid="JDG 17:13"/></para>
+<verse eid="JDG 17:13"/></para>
   <chapter eid="JDG 17"/>
   <chapter number="18" style="c" sid="JDG 18"/>
   <para style="s">दानियों का मीका की मूर्तिपूजा को अपनाना
@@ -888,7 +888,7 @@
 <verse eid="JDG 18:28"/><verse number="29" style="v" sid="JDG 18:29"/>और उन्होंने उस नगर का नाम इस्राएल के एक पुत्र अपने मूलपुरुष दान के नाम पर दान रखा; परन्तु पहले तो उस नगर का नाम लैश था।
 <verse eid="JDG 18:29"/><verse number="30" style="v" sid="JDG 18:30"/>तब दानियों ने उस खुदी हुई मूरत को खड़ा कर लिया; और देश की बँधुआई के समय वह <char style="it" closed="true">योनातान<note style="f" caller="+"> <char style="fr" closed="false">18:30 </char><char style="fq" closed="false">योनातान: </char><char style="ft" closed="false">मूसा का पुत्र गेर्शोम. (निर्ग.2:22), जिसका पुत्र या वंशज योनातान था। योनातान के वंशज दान के गोत्र के पुरोहित थे और बन्धुआई तक रहे (2राजा.15:29, 2 राजा.17:6) और यह खुदी हुई मूर्ति दाऊद के युग तक उनके अधिकार में थी।</char></note></char> जो गेर्शोम का पुत्र और मूसा का पोता था, वह और उसके वंश के लोग दान गोत्र के पुरोहित बने रहे। <char style="bdit" closed="true">(2 राजा. 15:29) </char>
 <verse eid="JDG 18:30"/><verse number="31" style="v" sid="JDG 18:31"/>और जब तक परमेश्वर का भवन शीलो में बना रहा, तब तक वे मीका की खुदवाई हुई मूरत को स्थापित किए रहे। <char style="bdit" closed="true">(व्यव. 12:1-32) </char>
-<verse eid="JDG 18:31"/><verse eid="JDG 18:31"/></para>
+<verse eid="JDG 18:31"/></para>
   <chapter eid="JDG 18"/>
   <chapter number="19" style="c" sid="JDG 19"/>
   <para style="s">लेवी की रखैल
@@ -927,7 +927,7 @@
 <verse eid="JDG 19:27"/><verse number="28" style="v" sid="JDG 19:28"/>उसने उससे कहा, “उठ हम चलें।” जब कोई उत्तर न मिला, तब वह उसको गदहे पर लादकर अपने स्थान को गया।
 <verse eid="JDG 19:28"/><verse number="29" style="v" sid="JDG 19:29"/>जब वह अपने घर पहुँचा, तब छूरी ले रखैल को अंग-अंग करके काटा; और उसे बारह टुकड़े करके इस्राएल के देश में भेज दिया।
 <verse eid="JDG 19:29"/><verse number="30" style="v" sid="JDG 19:30"/>जितनों ने उसे देखा, वे सब आपस में कहने लगे, “इस्राएलियों के मिस्र देश से चले आने के समय से लेकर आज के दिन तक ऐसा कुछ कभी नहीं हुआ, और न देखा गया; अतः इस पर सोचकर सम्मति करो, और बताओ।”
-<verse eid="JDG 19:30"/><verse eid="JDG 19:30"/></para>
+<verse eid="JDG 19:30"/></para>
   <chapter eid="JDG 19"/>
   <chapter number="20" style="c" sid="JDG 20"/>
   <para style="s">इस्राएलियों द्वारा युद्ध की तैयारी
@@ -984,7 +984,7 @@
 <verse eid="JDG 20:45"/><verse number="46" style="v" sid="JDG 20:46"/>तब बिन्यामीनियों में से जो उस दिन मारे गए वे पच्चीस हजार तलवार चलानेवाले पुरुष थे, और ये सब शूरवीर थे।
 <verse eid="JDG 20:46"/><verse number="47" style="v" sid="JDG 20:47"/>परन्तु छः सौ पुरुष घूमकर जंगल की ओर भागे, और रिम्मोन नामक चट्टान में पहुँच गए, और चार महीने वहीं रहे।
 <verse eid="JDG 20:47"/><verse number="48" style="v" sid="JDG 20:48"/>तब इस्राएली पुरुष लौटकर बिन्यामीनियों पर लपके और नगरों में क्या मनुष्य, क्या पशु, जो कुछ मिला, सब को तलवार से नाश कर डाला। और जितने नगर उन्हें मिले उन सभी को आग लगाकर फूँक दिया।
-<verse eid="JDG 20:48"/><verse eid="JDG 20:48"/></para>
+<verse eid="JDG 20:48"/></para>
   <chapter eid="JDG 20"/>
   <chapter number="21" style="c" sid="JDG 21"/>
   <para style="s">बिन्यामीनियों के लिए पत्नियों की व्यवस्था

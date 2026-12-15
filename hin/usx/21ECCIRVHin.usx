@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="ECC" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -59,7 +59,7 @@
 <verse eid="ECC 1:9"/><verse number="10" style="v" sid="ECC 1:10"/>क्या ऐसी कोई बात है जिसके विषय में लोग कह सके कि देख यह नई है? यह तो प्राचीन युगों में बहुत पहले से थी।
 <verse eid="ECC 1:10"/><verse number="11" style="v" sid="ECC 1:11"/>प्राचीनकाल की बातों का कुछ स्मरण नहीं रहा, और होनेवाली बातों का भी स्मरण उनके बाद होनेवालों को न रहेगा।
 <verse eid="ECC 1:11"/></para>
-  <para style="s">ज्ञान का शोक
+  <para style="s" vid="ECC 1:11">ज्ञान का शोक
 </para>
   <para style="p"><verse number="12" style="v" sid="ECC 1:12"/>मैं उपदेशक यरूशलेम में इस्राएल का राजा था।
 <verse eid="ECC 1:12"/><verse number="13" style="v" sid="ECC 1:13"/><char style="it" closed="true">मैंने अपना मन लगाया कि जो कुछ आकाश के नीचे किया जाता है, उसका भेद बुद्धि से सोच सोचकर मालूम करूँ<note style="f" caller="+"> <char style="fr" closed="false">1:13 </char><char style="fq" closed="false">मैंने अपना मन लगाया कि जो कुछ आकाश के नीचे किया जाता है, उसका भेद बुद्धि से सोच सोचकर मालूम करूँ: </char><char style="ft" closed="false">सुलैमान अपना व्यक्तिगत अनुभव सुनाता है, उसका परिणाम “व्यर्थ” है उसे यह बोध हुआ परमेश्वर की और से भले मनुष्य को दिए गए सांसारिक आशीषें इस जीवन में व्यर्थता के अधीन हैं।</char></note></char>; यह बड़े दुःख का काम है जो परमेश्वर ने मनुष्यों के लिये ठहराया है कि वे उसमें लगें।
@@ -71,8 +71,8 @@
 <verse eid="ECC 1:17"/></para>
   <para style="q"><verse number="18" style="v" sid="ECC 1:18"/>क्योंकि बहुत बुद्धि के साथ बहुत खेद भी होता है,
 </para>
-  <para style="q">और जो अपना ज्ञान बढ़ाता है वह अपना दुःख भी बढ़ाता है।
-<verse eid="ECC 1:18"/><verse eid="ECC 1:18"/></para>
+  <para style="q" vid="ECC 1:18">और जो अपना ज्ञान बढ़ाता है वह अपना दुःख भी बढ़ाता है।
+<verse eid="ECC 1:18"/></para>
   <chapter eid="ECC 1"/>
   <chapter number="2" style="c" sid="ECC 2"/>
   <para style="s">सुख की व्यर्थता
@@ -90,7 +90,7 @@
 <verse eid="ECC 2:9"/><verse number="10" style="v" sid="ECC 2:10"/>और जितनी वस्तुओं को देखने की मैंने लालसा की, उन सभी को देखने से मैं न रुका; मैंने अपना मन किसी प्रकार का आनन्द भोगने से न रोका क्योंकि मेरा मन मेरे सब परिश्रम के कारण आनन्दित हुआ; और मेरे सब परिश्रम से मुझे यही भाग मिला।
 <verse eid="ECC 2:10"/><verse number="11" style="v" sid="ECC 2:11"/>तब मैंने फिर से अपने हाथों के सब कामों को, और अपने सब परिश्रम को देखा, तो क्या देखा कि सब कुछ व्यर्थ और वायु को पकड़ना है, और सूर्य के नीचे कोई लाभ नहीं।
 <verse eid="ECC 2:11"/></para>
-  <para style="s">बुद्धिमान और मूर्ख का अन्त
+  <para style="s" vid="ECC 2:11">बुद्धिमान और मूर्ख का अन्त
 </para>
   <para style="p"><verse number="12" style="v" sid="ECC 2:12"/>फिर मैंने अपने मन को फेरा कि बुद्धि और बावलेपन और मूर्खता के कार्यों को देखूँ; क्योंकि जो मनुष्य राजा के पीछे आएगा, वह क्या करेगा? केवल वही जो होता चला आया है।
 <verse eid="ECC 2:12"/><verse number="13" style="v" sid="ECC 2:13"/>तब मैंने देखा कि उजियाला अंधियारे से जितना उत्तम है, उतना बुद्धि भी मूर्खता से उत्तम है।
@@ -109,7 +109,7 @@
   <para style="p"><verse number="24" style="v" sid="ECC 2:24"/>मनुष्य के लिये खाने-पीने और परिश्रम करते हुए अपने जीव को सुखी रखने के सिवाय और कुछ भी अच्छा नहीं। मैंने देखा कि यह भी परमेश्वर की ओर से मिलता है।
 <verse eid="ECC 2:24"/><verse number="25" style="v" sid="ECC 2:25"/>क्योंकि खाने-पीने और सुख भोगने में उससे अधिक समर्थ कौन है?
 <verse eid="ECC 2:25"/><verse number="26" style="v" sid="ECC 2:26"/>जो मनुष्य परमेश्वर की दृष्टि में अच्छा है, उसको वह बुद्धि और ज्ञान और आनन्द देता है; परन्तु पापी को वह दुःख भरा काम ही देता है कि वह उसको देने के लिये संचय करके ढेर लगाए जो परमेश्वर की दृष्टि में अच्छा हो। <char style="it" closed="true">यह भी व्यर्थ और वायु को पकड़ना है<note style="f" caller="+"> <char style="fr" closed="false">2:26 </char><char style="fq" closed="false">यह भी व्यर्थ और वायु को पकड़ना है: </char><char style="ft" closed="false">यहाँ तक कि परमेश्वर के सर्वोत्तम वरदान, बुद्धि, ज्ञान और आनन्द उस उद्देश्य के लिए हमेशा प्रभावशाली नहीं होते जिसके लिए उन्हें दिया जाता है।</char></note></char>।
-<verse eid="ECC 2:26"/><verse eid="ECC 2:26"/></para>
+<verse eid="ECC 2:26"/></para>
   <chapter eid="ECC 2"/>
   <chapter number="3" style="c" sid="ECC 3"/>
   <para style="s">हर बात का अपना समय
@@ -118,33 +118,33 @@
 <verse eid="ECC 3:1"/></para>
   <para style="q"><verse number="2" style="v" sid="ECC 3:2"/>जन्म का समय, और मरण का भी समय;
 </para>
-  <para style="q">बोने का समय; और बोए हुए को उखाड़ने का भी समय है;
+  <para style="q" vid="ECC 3:2">बोने का समय; और बोए हुए को उखाड़ने का भी समय है;
 <verse eid="ECC 3:2"/></para>
   <para style="q"><verse number="3" style="v" sid="ECC 3:3"/>घात करने का समय, और चंगा करने का भी समय;
 </para>
-  <para style="q">ढा देने का समय, और बनाने का भी समय है;
+  <para style="q" vid="ECC 3:3">ढा देने का समय, और बनाने का भी समय है;
 <verse eid="ECC 3:3"/></para>
   <para style="q"><verse number="4" style="v" sid="ECC 3:4"/>रोने का समय, और हँसने का भी समय;
 </para>
-  <para style="q">छाती पीटने का समय, और नाचने का भी समय है;
+  <para style="q" vid="ECC 3:4">छाती पीटने का समय, और नाचने का भी समय है;
 <verse eid="ECC 3:4"/></para>
   <para style="q"><verse number="5" style="v" sid="ECC 3:5"/>पत्थर फेंकने का समय, और पत्थर बटोरने का भी समय;
 </para>
-  <para style="q">गले लगाने का समय, और गले लगाने से रुकने का भी समय है;
+  <para style="q" vid="ECC 3:5">गले लगाने का समय, और गले लगाने से रुकने का भी समय है;
 <verse eid="ECC 3:5"/></para>
   <para style="q"><verse number="6" style="v" sid="ECC 3:6"/>ढूँढ़ने का समय, और खो देने का भी समय;
 </para>
-  <para style="q">बचा रखने का समय, और फेंक देने का भी समय है;
+  <para style="q" vid="ECC 3:6">बचा रखने का समय, और फेंक देने का भी समय है;
 <verse eid="ECC 3:6"/></para>
   <para style="q"><verse number="7" style="v" sid="ECC 3:7"/>फाड़ने का समय, और सीने का भी समय;
 </para>
-  <para style="q">चुप रहने का समय, और बोलने का भी समय है;
+  <para style="q" vid="ECC 3:7">चुप रहने का समय, और बोलने का भी समय है;
 <verse eid="ECC 3:7"/></para>
   <para style="q"><verse number="8" style="v" sid="ECC 3:8"/>प्रेम करने का समय, और बैर करने का भी समय;
 </para>
-  <para style="q">लड़ाई का समय, और मेल का भी समय है।
+  <para style="q" vid="ECC 3:8">लड़ाई का समय, और मेल का भी समय है।
 <verse eid="ECC 3:8"/></para>
-  <para style="s">परमेश्वर द्वारा दिया गया काम
+  <para style="s" vid="ECC 3:8">परमेश्वर द्वारा दिया गया काम
 </para>
   <para style="q"><verse number="9" style="v" sid="ECC 3:9"/>काम करनेवाले को अपने परिश्रम से क्या लाभ होता है?
 <verse eid="ECC 3:9"/></para>
@@ -155,7 +155,7 @@
 <verse eid="ECC 3:13"/><verse number="14" style="v" sid="ECC 3:14"/>मैं जानता हूँ कि जो कुछ परमेश्वर करता है वह सदा स्थिर रहेगा; न तो उसमें कुछ बढ़ाया जा सकता है और न कुछ घटाया जा सकता है; परमेश्वर ऐसा इसलिए करता है कि लोग उसका भय मानें।
 <verse eid="ECC 3:14"/><verse number="15" style="v" sid="ECC 3:15"/><char style="it" closed="true">जो कुछ हुआ वह इससे पहले भी हो चुका<note style="f" caller="+"> <char style="fr" closed="false">3:15 </char><char style="fq" closed="false">जो कुछ हुआ वह इससे पहले भी हो चुका: </char><char style="ft" closed="false">इस पद का अर्थ है कि घटनाओं में, पूर्वकाल, वर्तमानकाल और भविष्य में सम्बंध है और यह सम्बंध परमेश्वर के न्याय में मौजूद है जो सभी को नियंत्रित रखता है।</char></note></char>; जो होनेवाला है, वह हो भी चुका है; और परमेश्वर बीती हुई बात को फिर पूछता है।
 <verse eid="ECC 3:15"/></para>
-  <para style="s">अन्याय का प्रबल होना
+  <para style="s" vid="ECC 3:15">अन्याय का प्रबल होना
 </para>
   <para style="p"><verse number="16" style="v" sid="ECC 3:16"/>फिर मैंने सूर्य के नीचे क्या देखा कि न्याय के स्थान में दुष्टता होती है, और धार्मिकता के स्थान में भी दुष्टता होती है।
 <verse eid="ECC 3:16"/><verse number="17" style="v" sid="ECC 3:17"/>मैंने मन में कहा, “परमेश्वर धर्मी और दुष्ट दोनों का न्याय करेगा,” क्योंकि उसके यहाँ एक-एक विषय और एक-एक काम का समय है।
@@ -164,14 +164,14 @@
 <verse eid="ECC 3:19"/><verse number="20" style="v" sid="ECC 3:20"/>सब एक स्थान में जाते हैं; सब मिट्टी से बने हैं, और सब मिट्टी में फिर मिल जाते हैं।
 <verse eid="ECC 3:20"/><verse number="21" style="v" sid="ECC 3:21"/>क्या मनुष्य का प्राण ऊपर की ओर चढ़ता है और पशुओं का प्राण नीचे की ओर जाकर मिट्टी में मिल जाता है? यह कौन जानता है?
 <verse eid="ECC 3:21"/><verse number="22" style="v" sid="ECC 3:22"/>अतः मैंने यह देखा कि इससे अधिक कुछ अच्छा नहीं कि मनुष्य अपने कामों में आनन्दित रहे, क्योंकि उसका भाग यही है; कौन उसके पीछे होनेवाली बातों को देखने के लिये <char style="it" closed="true">उसको लौटा लाएगा<note style="f" caller="+"> <char style="fr" closed="false">3:22 </char><char style="fq" closed="false">उसको लौटा लाएगा: </char><char style="ft" closed="false">उसके मरणोपरान्त उसके कर्मों के फल का क्या होगा। </char></note></char>?
-<verse eid="ECC 3:22"/><verse eid="ECC 3:22"/></para>
+<verse eid="ECC 3:22"/></para>
   <chapter eid="ECC 3"/>
   <chapter number="4" style="c" sid="ECC 4"/>
   <para style="p"><verse number="1" style="v" sid="ECC 4:1"/><char style="it" closed="true">तब मैंने वह सब अंधेर देखा<note style="f" caller="+"> <char style="fr" closed="false">4:1 </char><char style="fq" closed="false">तब मैंने वह सब अंधेर देखा: </char><char style="ft" closed="false">वह अन्य घटनाओं को देखता है और उनके द्वारा अपने पूर्वकालिक निष्कर्षो को जाँचता है। </char></note></char> जो सूर्य के नीचे होता है। और क्या देखा, कि अंधेर सहनेवालों के आँसू बह रहे हैं, और उनको कोई शान्ति देनेवाला नहीं! अंधेर करनेवालों के हाथ में शक्ति थी, परन्तु उनको कोई शान्ति देनेवाला नहीं था।
 <verse eid="ECC 4:1"/><verse number="2" style="v" sid="ECC 4:2"/>इसलिए मैंने मरे हुओं को जो मर चुके हैं, उन जीवितों से जो अब तक जीवित हैं अधिक धन्य कहा;
 <verse eid="ECC 4:2"/><verse number="3" style="v" sid="ECC 4:3"/>वरन् उन दोनों से अधिक अच्छा वह है जो अब तक हुआ ही नहीं, न यह बुरे काम देखे जो सूर्य के नीचे होते हैं।
 <verse eid="ECC 4:3"/></para>
-  <para style="s">स्वार्थी श्रम की व्यर्थता
+  <para style="s" vid="ECC 4:3">स्वार्थी श्रम की व्यर्थता
 </para>
   <para style="p"><verse number="4" style="v" sid="ECC 4:4"/>तब मैंने सब परिश्रम के काम और सब सफल कामों को देखा जो <char style="it" closed="true">लोग अपने पड़ोसी से जलन के कारण करते हैं<note style="f" caller="+"> <char style="fr" closed="false">4:4 </char><char style="fq" closed="false">लोग अपने पड़ोसी से जलन के कारण करते हैं: </char><char style="ft" closed="false">सफलता कार्य करनेवाले को ईर्ष्या का पात्र बना देती है। यह कार्य पड़ोसी के साथ मनुष्य की प्रतिद्वंद्विता का परिणाम है। </char></note></char>। यह भी व्यर्थ और वायु को पकड़ना है।
 <verse eid="ECC 4:4"/></para>
@@ -182,20 +182,20 @@
   <para style="p"><verse number="7" style="v" sid="ECC 4:7"/>फिर मैंने सूर्य के नीचे यह भी व्यर्थ बात देखी।
 <verse eid="ECC 4:7"/><verse number="8" style="v" sid="ECC 4:8"/>कोई अकेला रहता और उसका कोई नहीं है; न उसके बेटा है, न भाई है, तो भी उसके परिश्रम का अन्त नहीं होता; न उसकी आँखें धन से सन्तुष्ट होती हैं, और न वह कहता है, मैं किसके लिये परिश्रम करता और अपने जीवन को सुखरहित रखता हूँ? यह भी व्यर्थ और निरा दुःख भरा काम है।
 <verse eid="ECC 4:8"/></para>
-  <para style="s">मित्र का मूल्य
+  <para style="s" vid="ECC 4:8">मित्र का मूल्य
 </para>
   <para style="p"><verse number="9" style="v" sid="ECC 4:9"/><char style="it" closed="true">एक से दो अच्छे हैं<note style="f" caller="+"> <char style="fr" closed="false">4:9 </char><char style="fq" closed="false">एक से दो अच्छे हैं: </char><char style="ft" closed="false">साथी के बिना मनुष्य ऐसा है जैसा दाहिने हाथ के बिना बायाँ हाथ। </char></note></char>, क्योंकि उनके परिश्रम का अच्छा फल मिलता है।
 <verse eid="ECC 4:9"/><verse number="10" style="v" sid="ECC 4:10"/>क्योंकि यदि उनमें से एक गिरे, तो दूसरा उसको उठाएगा; परन्तु हाय उस पर जो अकेला होकर गिरे और उसका कोई उठानेवाला न हो।
 <verse eid="ECC 4:10"/><verse number="11" style="v" sid="ECC 4:11"/>फिर यदि दो जन एक संग सोएँ तो वे गर्म रहेंगे, परन्तु कोई अकेला कैसे गर्म हो सकता है?
 <verse eid="ECC 4:11"/><verse number="12" style="v" sid="ECC 4:12"/>यदि कोई अकेले पर प्रबल हो तो हो, परन्तु दो उसका सामना कर सकेंगे। जो डोरी तीन तागे से बटी हो वह जल्दी नहीं टूटती।
 <verse eid="ECC 4:12"/></para>
-  <para style="s">लोकप्रियता निकलता जाना
+  <para style="s" vid="ECC 4:12">लोकप्रियता निकलता जाना
 </para>
   <para style="p"><verse number="13" style="v" sid="ECC 4:13"/>बुद्धिमान लड़का दरिद्र होने पर भी ऐसे बूढ़े और मूर्ख राजा से अधिक उत्तम है जो फिर सम्मति ग्रहण न करे,
 <verse eid="ECC 4:13"/><verse number="14" style="v" sid="ECC 4:14"/>चाहे वह उसके राज्य में धनहीन उत्पन्न हुआ या बन्दीगृह से निकलकर राजा हुआ हो।
 <verse eid="ECC 4:14"/><verse number="15" style="v" sid="ECC 4:15"/>मैंने सब जीवितों को जो सूर्य के नीचे चलते फिरते हैं देखा कि वे उस दूसरे लड़के के संग हो लिये हैं जो उनका स्थान लेने के लिये खड़ा हुआ।
 <verse eid="ECC 4:15"/><verse number="16" style="v" sid="ECC 4:16"/>वे सब लोग अनगिनत थे जिन पर वह प्रधान हुआ था। तो भी भविष्य में होनेवाले लोग उसके कारण आनन्दित न होंगे। निःसन्देह यह भी व्यर्थ और वायु को पकड़ना है।
-<verse eid="ECC 4:16"/><verse eid="ECC 4:16"/></para>
+<verse eid="ECC 4:16"/></para>
   <chapter eid="ECC 4"/>
   <chapter number="5" style="c" sid="ECC 5"/>
   <para style="s">परमेश्वर का भय मानना और प्रतिज्ञा को पूरी करना
@@ -211,7 +211,7 @@
 <verse eid="ECC 5:6"/></para>
   <para style="p"><verse number="7" style="v" sid="ECC 5:7"/>क्योंकि स्वप्नों की अधिकता से व्यर्थ बातों की बहुतायत होती है: परन्तु तू परमेश्वर का भय मानना।
 <verse eid="ECC 5:7"/></para>
-  <para style="s">प्राप्ति और सम्मान की व्यर्थता
+  <para style="s" vid="ECC 5:7">प्राप्ति और सम्मान की व्यर्थता
 </para>
   <para style="p"><verse number="8" style="v" sid="ECC 5:8"/>यदि तू किसी प्रान्त में निर्धनों पर अंधेर और न्याय और धर्म को बिगड़ता देखे, तो इससे चकित न होना; क्योंकि एक अधिकारी से बड़ा दूसरा रहता है जिसे इन बातों की सुधि रहती है, और उनसे भी और अधिक बड़े रहते हैं।
 <verse eid="ECC 5:8"/><verse number="9" style="v" sid="ECC 5:9"/>भूमि की उपज सब के लिये है, वरन् खेती से राजा का भी काम निकलता है।
@@ -231,7 +231,7 @@
   <para style="p"><verse number="18" style="v" sid="ECC 5:18"/>सुन, जो भली बात मैंने देखी है, वरन् जो उचित है, वह यह कि मनुष्य खाए और पीए और अपने परिश्रम से जो वह सूर्य के नीचे करता है, अपनी सारी आयु भर जो परमेश्वर ने उसे दी है, सुखी रहे क्योंकि उसका भाग यही है।
 <verse eid="ECC 5:18"/><verse number="19" style="v" sid="ECC 5:19"/>वरन् हर एक मनुष्य जिसे परमेश्वर ने धन-सम्पत्ति दी हो, और उनसे आनन्द भोगने और उसमें से अपना भाग लेने और परिश्रम करते हुए आनन्द करने को शक्ति भी दी हो <char style="it" closed="true">यह परमेश्वर का वरदान है<note style="f" caller="+"> <char style="fr" closed="false">5:19 </char><char style="fq" closed="false">यह परमेश्वर का वरदान है: </char><char style="ft" closed="false">वह परमेश्वर के ज्ञान में रहे तो उसके दिन शान्ति और सुख से बीत जाएँगे। </char></note></char>।
 <verse eid="ECC 5:19"/><verse number="20" style="v" sid="ECC 5:20"/>इस जीवन के दिन उसे बहुत स्मरण न रहेंगे, क्योंकि परमेश्वर उसकी सुन सुनकर उसके मन को आनन्दमय रखता है।
-<verse eid="ECC 5:20"/><verse eid="ECC 5:20"/></para>
+<verse eid="ECC 5:20"/></para>
   <chapter eid="ECC 5"/>
   <chapter number="6" style="c" sid="ECC 6"/>
   <para style="p"><verse number="1" style="v" sid="ECC 6:1"/>एक बुराई जो मैंने सूर्य के नीचे देखी है, वह मनुष्यों को बहुत भारी लगती है:
@@ -248,7 +248,7 @@
   <para style="p"><verse number="10" style="v" sid="ECC 6:10"/>जो कुछ हुआ है उसका नाम युग के आरम्भ से रखा गया है, और यह प्रगट है कि वह आदमी है, कि वह उससे जो उससे अधिक शक्तिमान है झगड़ा नहीं कर सकता है।
 <verse eid="ECC 6:10"/><verse number="11" style="v" sid="ECC 6:11"/>बहुत सी ऐसी बातें हैं जिनके कारण जीवन और भी व्यर्थ होता है तो फिर मनुष्य को क्या लाभ?
 <verse eid="ECC 6:11"/><verse number="12" style="v" sid="ECC 6:12"/>क्योंकि मनुष्य के क्षणिक व्यर्थ जीवन में जो वह परछाई के समान बिताता है कौन जानता है कि उसके लिये अच्छा क्या है? क्योंकि मनुष्य को कौन बता सकता है कि उसके बाद सूर्य के नीचे क्या होगा?
-<verse eid="ECC 6:12"/><verse eid="ECC 6:12"/></para>
+<verse eid="ECC 6:12"/></para>
   <chapter eid="ECC 6"/>
   <chapter number="7" style="c" sid="ECC 7"/>
   <para style="s">प्रायोगिक ज्ञान का मूल्य
@@ -257,57 +257,57 @@
 <verse eid="ECC 7:1"/></para>
   <para style="q"><verse number="2" style="v" sid="ECC 7:2"/>भोज के घर जाने से शोक ही के घर जाना उत्तम है;
 </para>
-  <para style="q">क्योंकि सब मनुष्यों का अन्त यही है,
+  <para style="q" vid="ECC 7:2">क्योंकि सब मनुष्यों का अन्त यही है,
 </para>
-  <para style="q">और जो जीवित है वह मन लगाकर इस पर सोचेगा।
+  <para style="q" vid="ECC 7:2">और जो जीवित है वह मन लगाकर इस पर सोचेगा।
 <verse eid="ECC 7:2"/></para>
   <para style="q"><verse number="3" style="v" sid="ECC 7:3"/>हँसी से खेद उत्तम है, क्योंकि मुँह पर के शोक से मन सुधरता है।
 <verse eid="ECC 7:3"/></para>
   <para style="q"><verse number="4" style="v" sid="ECC 7:4"/>बुद्धिमानों का मन शोक करनेवालों के घर की ओर लगा रहता है
 </para>
-  <para style="q">परन्तु मूर्खों का मन आनन्द करनेवालों के घर लगा रहता है।
+  <para style="q" vid="ECC 7:4">परन्तु मूर्खों का मन आनन्द करनेवालों के घर लगा रहता है।
 <verse eid="ECC 7:4"/></para>
   <para style="q"><verse number="5" style="v" sid="ECC 7:5"/>मूर्खों के गीत सुनने से बुद्धिमान की घुड़की सुनना उत्तम है।
 <verse eid="ECC 7:5"/></para>
   <para style="q"><verse number="6" style="v" sid="ECC 7:6"/>क्योंकि मूर्ख की हँसी हाण्डी के नीचे जलते हुए <char style="it" closed="true">काँटों ही चरचराहट<note style="f" caller="+"> <char style="fr" closed="false">7:6 </char><char style="fq" closed="false">काँटों ही चरचराहट: </char><char style="ft" closed="false">जब तक वह है आवाज करता है फिर भस्म हो जाता है। </char></note></char> के समान होती है;
 </para>
-  <para style="q">यह भी व्यर्थ है।
+  <para style="q" vid="ECC 7:6">यह भी व्यर्थ है।
 <verse eid="ECC 7:6"/></para>
   <para style="q"><verse number="7" style="v" sid="ECC 7:7"/>निश्चय <char style="it" closed="true">अंधेर से बुद्धिमान बावला हो जाता है<note style="f" caller="+"> <char style="fr" closed="false">7:7 </char><char style="fq" closed="false">अंधेर से बुद्धिमान बावला हो जाता है: </char><char style="ft" closed="false">बुद्धिमान मनुष्य ऊँचे पद पर आसीन होने के बाद यदि अत्याचार करे या अनुचित काम करे तो वह मूर्ख बन जाता है। यह पद अधिकार के उपयोग या धन संग्रह के विरुद्ध चेतावनी देता है। </char></note></char>;
 </para>
-  <para style="q">और घूस से बुद्धि नाश होती है।
+  <para style="q" vid="ECC 7:7">और घूस से बुद्धि नाश होती है।
 <verse eid="ECC 7:7"/></para>
   <para style="q"><verse number="8" style="v" sid="ECC 7:8"/>किसी काम के आरम्भ से उसका अन्त उत्तम है;
 </para>
-  <para style="q">और धीरजवन्त पुरुष अहंकारी से उत्तम है।
+  <para style="q" vid="ECC 7:8">और धीरजवन्त पुरुष अहंकारी से उत्तम है।
 <verse eid="ECC 7:8"/></para>
   <para style="q"><verse number="9" style="v" sid="ECC 7:9"/>अपने मन में उतावली से क्रोधित न हो,
 </para>
-  <para style="q">क्योंकि क्रोध मूर्खों ही के हृदय में रहता है। <char style="bdit" closed="true">(याकू. 1:19) </char>
+  <para style="q" vid="ECC 7:9">क्योंकि क्रोध मूर्खों ही के हृदय में रहता है। <char style="bdit" closed="true">(याकू. 1:19) </char>
 <verse eid="ECC 7:9"/></para>
   <para style="q"><verse number="10" style="v" sid="ECC 7:10"/>यह न कहना, “बीते दिन इनसे क्यों उत्तम थे?”
 </para>
-  <para style="q">क्योंकि यह तू बुद्धिमानी से नहीं पूछता।
+  <para style="q" vid="ECC 7:10">क्योंकि यह तू बुद्धिमानी से नहीं पूछता।
 <verse eid="ECC 7:10"/></para>
   <para style="q"><verse number="11" style="v" sid="ECC 7:11"/>बुद्धि विरासत के साथ अच्छी होती है,
 </para>
-  <para style="q">वरन् जीवित रहनेवालों के लिये लाभकारी है।
+  <para style="q" vid="ECC 7:11">वरन् जीवित रहनेवालों के लिये लाभकारी है।
 <verse eid="ECC 7:11"/></para>
   <para style="q"><verse number="12" style="v" sid="ECC 7:12"/>क्योंकि <char style="it" closed="true">बुद्धि की आड़<note style="f" caller="+"> <char style="fr" closed="false">7:12 </char><char style="fq" closed="false">बुद्धि की आड़: </char><char style="ft" closed="false">अर्थात् जो अपनी बुद्धि के द्वारा बैरी से रक्षा करता है वह उतना ही अच्छा स्थान है जितना कि जो अपने धन से रक्षा करता है।</char></note></char> रुपये की आड़ का काम देता है;
 </para>
-  <para style="q">परन्तु ज्ञान की श्रेष्ठता यह है कि बुद्धि से उसके रखनेवालों के प्राण की रक्षा होती है।
+  <para style="q" vid="ECC 7:12">परन्तु ज्ञान की श्रेष्ठता यह है कि बुद्धि से उसके रखनेवालों के प्राण की रक्षा होती है।
 <verse eid="ECC 7:12"/></para>
   <para style="q"><verse number="13" style="v" sid="ECC 7:13"/>परमेश्वर के काम पर दृष्टि कर; जिस वस्तु को उसने टेढ़ा किया हो उसे कौन सीधा कर सकता है?
 <verse eid="ECC 7:13"/></para>
   <para style="q"><verse number="14" style="v" sid="ECC 7:14"/>सुख के दिन सुख मान, और दुःख के दिन सोच;
 </para>
-  <para style="q">क्योंकि परमेश्वर ने दोनों को एक ही संग रखा है, जिससे मनुष्य अपने बाद होनेवाली किसी बात को न समझ सके।
+  <para style="q" vid="ECC 7:14">क्योंकि परमेश्वर ने दोनों को एक ही संग रखा है, जिससे मनुष्य अपने बाद होनेवाली किसी बात को न समझ सके।
 <verse eid="ECC 7:14"/></para>
   <para style="q"><verse number="15" style="v" sid="ECC 7:15"/>अपने व्यर्थ जीवन में मैंने यह सब कुछ देखा है;
 </para>
-  <para style="q">कोई धर्मी अपने धार्मिकता का काम करते हुए नाश हो जाता है,
+  <para style="q" vid="ECC 7:15">कोई धर्मी अपने धार्मिकता का काम करते हुए नाश हो जाता है,
 </para>
-  <para style="q">और दुष्ट बुराई करते हुए दीर्घायु होता है।
+  <para style="q" vid="ECC 7:15">और दुष्ट बुराई करते हुए दीर्घायु होता है।
 <verse eid="ECC 7:15"/></para>
   <para style="p"><verse number="16" style="v" sid="ECC 7:16"/>अपने को बहुत धर्मी न बना, और न अपने को अधिक बुद्धिमान बना; तू क्यों अपने ही नाश का कारण हो?
 <verse eid="ECC 7:16"/><verse number="17" style="v" sid="ECC 7:17"/>अत्यन्त दुष्ट भी न बन, और न मूर्ख हो; तू क्यों अपने समय से पहले मरे?
@@ -326,12 +326,12 @@
 <verse eid="ECC 7:26"/><verse number="27" style="v" sid="ECC 7:27"/>देख, उपदेशक कहता है, मैंने ज्ञान के लिये अलग-अलग बातें मिलाकर जाँची, और यह बात निकाली,
 <verse eid="ECC 7:27"/><verse number="28" style="v" sid="ECC 7:28"/>जिसे मेरा मन अब तक ढूँढ़ रहा है, परन्तु नहीं पाया। हजार में से मैंने एक पुरुष को पाया, परन्तु उनमें एक भी स्त्री नहीं पाई।
 <verse eid="ECC 7:28"/><verse number="29" style="v" sid="ECC 7:29"/>देखो, मैंने केवल यह बात पाई है, कि परमेश्वर ने मनुष्य को सीधा बनाया, परन्तु उन्होंने बहुत सी युक्तियाँ निकाली हैं।
-<verse eid="ECC 7:29"/><verse eid="ECC 7:29"/></para>
+<verse eid="ECC 7:29"/></para>
   <chapter eid="ECC 7"/>
   <chapter number="8" style="c" sid="ECC 8"/>
   <para style="p"><verse number="1" style="v" sid="ECC 8:1"/>बुद्धिमान के तुल्य कौन है? और किसी बात का अर्थ कौन लगा सकता है? मनुष्य की बुद्धि के कारण उसका मुख चमकता, और उसके मुख की कठोरता दूर हो जाती है।
 <verse eid="ECC 8:1"/></para>
-  <para style="s">राजा की आज्ञा मान
+  <para style="s" vid="ECC 8:1">राजा की आज्ञा मान
 </para>
   <para style="p"><verse number="2" style="v" sid="ECC 8:2"/>मैं तुझे सलाह देता हूँ कि परमेश्वर की शपथ के कारण राजा की आज्ञा मान।
 <verse eid="ECC 8:2"/><verse number="3" style="v" sid="ECC 8:3"/>राजा के सामने से उतावली के साथ न लौटना और न बुरी बात पर हठ करना, क्योंकि वह जो कुछ चाहता है करता है।
@@ -342,7 +342,7 @@
 <verse eid="ECC 8:7"/><verse number="8" style="v" sid="ECC 8:8"/>ऐसा कोई मनुष्य नहीं जिसका वश प्राण पर चले कि वह उसे निकलते समय रोक ले, और न कोई मृत्यु के दिन पर अधिकारी होता है; और न उसे लड़ाई से छुट्टी मिल सकती है, और न <char style="it" closed="true">दुष्ट लोग<note style="f" caller="+"> <char style="fr" closed="false">8:8 </char><char style="fq" closed="false">दुष्ट लोग: </char><char style="ft" closed="false">यद्यपि दुष्टों का जीवन लम्बा हो सकता है, फिर भी दुष्टता के पास उस जीवन को बढ़ाने के लिए कोई अंतर्निहित शक्ति नहीं है। </char></note></char> अपनी दुष्टता के कारण बच सकते हैं।
 <verse eid="ECC 8:8"/><verse number="9" style="v" sid="ECC 8:9"/>जितने काम सूर्य के नीचे किए जाते हैं उन सब को ध्यानपूर्वक देखने में यह सब कुछ मैंने देखा, और यह भी देखा कि एक मनुष्य दूसरे मनुष्य पर अधिकारी होकर अपने ऊपर हानि लाता है।
 <verse eid="ECC 8:9"/></para>
-  <para style="s">दुष्ट और धर्मी
+  <para style="s" vid="ECC 8:9">दुष्ट और धर्मी
 </para>
   <para style="p"><verse number="10" style="v" sid="ECC 8:10"/>फिर मैंने दुष्टों को गाड़े जाते देखा, जो पवित्रस्थान में आया-जाया करते थे और जिस नगर में वे ऐसा करते थे वहाँ उनका स्मरण भी न रहा; यह भी व्यर्थ ही है।
 <verse eid="ECC 8:10"/><verse number="11" style="v" sid="ECC 8:11"/>बुरे काम के दण्ड की आज्ञा फुर्ती से नहीं दी जाती; इस कारण मनुष्यों का मन बुरा काम करने की इच्छा से भरा रहता है।
@@ -354,7 +354,7 @@
 <verse eid="ECC 8:15"/></para>
   <para style="p"><verse number="16" style="v" sid="ECC 8:16"/>जब मैंने बुद्धि प्राप्त करने और सब काम देखने के लिये जो पृथ्वी पर किए जाते हैं अपना मन लगाया, कि कैसे मनुष्य रात-दिन जागते रहते हैं;
 <verse eid="ECC 8:16"/><verse number="17" style="v" sid="ECC 8:17"/>तब मैंने परमेश्वर का सारा काम देखा जो सूर्य के नीचे किया जाता है, उसकी थाह मनुष्य नहीं पा सकता। चाहे मनुष्य उसकी खोज में कितना भी परिश्रम करे, तो भी उसको न जान पाएगा; और यद्यपि बुद्धिमान कहे भी कि मैं उसे समझूँगा, तो भी वह उसे न पा सकेगा।
-<verse eid="ECC 8:17"/><verse eid="ECC 8:17"/></para>
+<verse eid="ECC 8:17"/></para>
   <chapter eid="ECC 8"/>
   <chapter number="9" style="c" sid="ECC 9"/>
   <para style="p"><verse number="1" style="v" sid="ECC 9:1"/>यह सब कुछ मैंने मन लगाकर विचारा कि इन सब बातों का भेद पाऊँ, कि किस प्रकार धर्मी और बुद्धिमान लोग और <char style="it" closed="true">उनके काम परमेश्वर के हाथ में हैं<note style="f" caller="+"> <char style="fr" closed="false">9:1 </char><char style="fq" closed="false">उनके काम परमेश्वर के हाथ में हैं: </char><char style="ft" closed="false">धर्मी होने के कारण उसकी विशेष सुरक्षा में और मनुष्य होने के कारण उसके निर्देशनाधीन हैं।</char></note></char>; मनुष्य के आगे सब प्रकार की बातें हैं परन्तु वह नहीं जानता कि वह प्रेम है या बैर।
@@ -374,7 +374,7 @@
   <para style="p"><verse number="11" style="v" sid="ECC 9:11"/>फिर मैंने सूर्य के नीचे देखा कि न तो दौड़ में वेग दौड़नेवाले और न युद्ध में शूरवीर जीतते; न बुद्धिमान लोग रोटी पाते, न समझवाले धन, और न प्रवीणों पर अनुग्रह होता है, वे सब समय और संयोग के वश में है।
 <verse eid="ECC 9:11"/><verse number="12" style="v" sid="ECC 9:12"/>क्योंकि मनुष्य अपना समय नहीं जानता। जैसे मछलियाँ दुःखदाई जाल में और चिड़ियें फंदे में फँसती हैं, वैसे ही मनुष्य दुःखदाई समय में जो उन पर अचानक आ पड़ता है, फँस जाते हैं।
 <verse eid="ECC 9:12"/></para>
-  <para style="s">मूर्खता से ज्ञान श्रेष्ठ
+  <para style="s" vid="ECC 9:12">मूर्खता से ज्ञान श्रेष्ठ
 </para>
   <para style="p"><verse number="13" style="v" sid="ECC 9:13"/>मैंने सूर्य के नीचे इस प्रकार की बुद्धि की बात भी देखी है, जो मुझे बड़ी जान पड़ी।
 <verse eid="ECC 9:13"/><verse number="14" style="v" sid="ECC 9:14"/>एक छोटा सा नगर था, जिसमें थोड़े ही लोग थे; और किसी बड़े राजा ने उस पर चढ़ाई करके उसे घेर लिया, और उसके विरुद्ध बड़ी मोर्चाबन्दी कर दी।
@@ -383,7 +383,7 @@
 <verse eid="ECC 9:16"/></para>
   <para style="p"><verse number="17" style="v" sid="ECC 9:17"/>बुद्धिमानों के वचन जो धीमे-धीमे कहे जाते हैं वे मूर्खों के बीच प्रभुता करनेवाले के चिल्ला चिल्लाकर कहने से अधिक सुने जाते हैं।
 <verse eid="ECC 9:17"/><verse number="18" style="v" sid="ECC 9:18"/>लड़ाई के हथियारों से बुद्धि उत्तम है, परन्तु एक पापी बहुत सी भलाई का नाश करता है।
-<verse eid="ECC 9:18"/><verse eid="ECC 9:18"/></para>
+<verse eid="ECC 9:18"/></para>
   <chapter eid="ECC 9"/>
   <chapter number="10" style="c" sid="ECC 10"/>
   <para style="p"><verse number="1" style="v" sid="ECC 10:1"/>मरी हुई मक्खियों के कारण गंधी का तेल सड़ने और दुर्गन्ध आने लगता है; और थोड़ी सी मूर्खता बुद्धि और प्रतिष्ठा को घटा देती है।
@@ -412,7 +412,7 @@
   <para style="p"><verse number="18" style="v" sid="ECC 10:18"/>आलस्य के कारण छत की कड़ियाँ दब जाती हैं, और हाथों की सुस्ती से घर चूता है।
 <verse eid="ECC 10:18"/><verse number="19" style="v" sid="ECC 10:19"/>भोज हँसी खुशी के लिये किया जाता है, और दाखमधु से जीवन को आनन्द मिलता है; और <char style="it" closed="true">रुपयों से सब कुछ प्राप्त होता है<note style="f" caller="+"> <char style="fr" closed="false">10:19 </char><char style="fq" closed="false">रुपयों से सब कुछ प्राप्त होता है: </char><char style="ft" closed="false">आनन्द मनाने के लिये वे भोज (रोटी) करते हैं और मदिरा जीवन को सुख प्रदान करती है और पैसा है तो यह सब सम्भव होता है। </char></note></char>।
 <verse eid="ECC 10:19"/><verse number="20" style="v" sid="ECC 10:20"/>राजा को मन में भी श्राप न देना, न धनवान को अपने शयन की कोठरी में श्राप देना; क्योंकि कोई आकाश का पक्षी तेरी वाणी को ले जाएगा, और कोई उड़नेवाला जन्तु उस बात को प्रगट कर देगा।
-<verse eid="ECC 10:20"/><verse eid="ECC 10:20"/></para>
+<verse eid="ECC 10:20"/></para>
   <chapter eid="ECC 10"/>
   <chapter number="11" style="c" sid="ECC 11"/>
   <para style="s">परिश्रम का मूल्य
@@ -429,12 +429,12 @@
 <verse eid="ECC 11:7"/></para>
   <para style="p"><verse number="8" style="v" sid="ECC 11:8"/>यदि मनुष्य बहुत वर्ष जीवित रहे, तो उन सभी में आनन्दित रहे; परन्तु यह स्मरण रखे कि <char style="it" closed="true">अंधियारे के दिन<note style="f" caller="+"> <char style="fr" closed="false">11:8 </char><char style="fq" closed="false">अंधियारे के दिन: </char><char style="ft" closed="false">वृद्धावस्था और सम्भवत: दु:ख का और दुर्भाग्य का समय। </char></note></char> भी बहुत होंगे। जो कुछ होता है वह व्यर्थ है।
 <verse eid="ECC 11:8"/></para>
-  <para style="s">प्रारंभिक जीवन में परमेश्वर की खोज
+  <para style="s" vid="ECC 11:8">प्रारंभिक जीवन में परमेश्वर की खोज
 </para>
   <para style="p"><verse number="9" style="v" sid="ECC 11:9"/>हे जवान, अपनी जवानी में आनन्द कर, और अपनी जवानी के दिनों में मगन रह; अपनी मनमानी कर और अपनी आँखों की दृष्टि के अनुसार चल। परन्तु यह जान रख कि इन सब बातों के विषय में परमेश्वर तेरा न्याय करेगा।
 <verse eid="ECC 11:9"/></para>
   <para style="p"><verse number="10" style="v" sid="ECC 11:10"/>अपने मन से खेद और अपनी देह से दुःख दूर कर, क्योंकि <char style="it" closed="true">लड़कपन और जवानी दोनों व्यर्थ हैं<note style="f" caller="+"> <char style="fr" closed="false">11:10 </char><char style="fq" closed="false">लड़कपन और जवानी दोनों व्यर्थ हैं: </char><char style="ft" closed="false">परमेश्वर के उचित समय के न्याय और युवावस्था की द्रुतगामिता तुम्हारे आचरण पर ऐसा प्रभाव डालें कि तुम ऐसे कामों से बचो जो भविष्य में पछतावा और दुःख दें। </char></note></char>।
-<verse eid="ECC 11:10"/><verse eid="ECC 11:10"/></para>
+<verse eid="ECC 11:10"/></para>
   <chapter eid="ECC 11"/>
   <chapter number="12" style="c" sid="ECC 12"/>
   <para style="p"><verse number="1" style="v" sid="ECC 12:1"/>अपनी जवानी के दिनों में अपने सृजनहार को स्मरण रख, इससे पहले कि विपत्ति के दिन और वे वर्ष आएँ, जिनमें तू कहे कि मेरा मन इनमें नहीं लगता।
@@ -446,7 +446,7 @@
 <verse eid="ECC 12:6"/><verse number="7" style="v" sid="ECC 12:7"/>जब मिट्टी ज्यों की त्यों मिट्टी में मिल जाएगी, और <char style="it" closed="true">आत्मा परमेश्वर के पास जिसने उसे दिया लौट जाएगी<note style="f" caller="+"> <char style="fr" closed="false">12:7 </char><char style="fq" closed="false">आत्मा परमेश्वर के पास जिसने उसे दिया लौट जाएगी: </char><char style="ft" closed="false">जीवन का सोता परमेश्वर के पास लौट जाने का अर्थ है निश्चित रूप से जीना जारी रखना। </char></note></char>।
 <verse eid="ECC 12:7"/><verse number="8" style="v" sid="ECC 12:8"/>उपदेशक कहता है, सब व्यर्थ ही व्यर्थ; सब कुछ व्यर्थ है।
 <verse eid="ECC 12:8"/></para>
-  <para style="s">मनुष्य का पूर्ण कर्तव्य
+  <para style="s" vid="ECC 12:8">मनुष्य का पूर्ण कर्तव्य
 </para>
   <para style="p"><verse number="9" style="v" sid="ECC 12:9"/>उपदेशक जो बुद्धिमान था, वह प्रजा को ज्ञान भी सिखाता रहा, और ध्यान लगाकर और जाँच-परख करके बहुत से नीतिवचन क्रम से रखता था।
 <verse eid="ECC 12:9"/><verse number="10" style="v" sid="ECC 12:10"/>उपदेशक ने मनभावने शब्द खोजे और सिधाई से ये सच्ची बातें लिख दीं।

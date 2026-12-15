@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="EPH" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -49,7 +49,7 @@
 <verse eid="EPH 1:1"/></para>
   <para style="p"><verse number="2" style="v" sid="EPH 1:2"/>हमारे पिता परमेश्वर और प्रभु यीशु मसीह की ओर से तुम्हें अनुग्रह और शान्ति मिलती रहे।
 <verse eid="EPH 1:2"/></para>
-  <para style="s">मसीह में छुटकारा
+  <para style="s" vid="EPH 1:2">मसीह में छुटकारा
 </para>
   <para style="p"><verse number="3" style="v" sid="EPH 1:3"/>हमारे परमेश्वर और प्रभु यीशु मसीह के पिता का धन्यवाद हो कि उसने हमें मसीह में <char style="it" closed="true">स्वर्गीय स्थानों में सब प्रकार की आत्मिक आशीष</char><note style="f" caller="+"> <char style="fr" closed="false">1:3 </char><char style="fq" closed="false">स्वर्गीय स्थानों में सब प्रकार की आत्मिक आशीष: </char><char style="ft" closed="false">परमेश्वर ने स्वर्गीय स्थानों या मामलों के सम्बंध में हमें मसीह में आशीष दी हैं।</char></note> दी है।
 <verse eid="EPH 1:3"/><verse number="4" style="v" sid="EPH 1:4"/>जैसा उसने हमें जगत की उत्पत्ति से पहले उसमें चुन लिया कि हम उसकी दृष्टि में पवित्र और निर्दोष हों।
@@ -65,7 +65,7 @@
 <verse eid="EPH 1:12"/><verse number="13" style="v" sid="EPH 1:13"/>और उसी में तुम पर भी जब तुम ने सत्य का वचन सुना, जो तुम्हारे उद्धार का सुसमाचार है, और जिस पर तुम ने विश्वास किया, प्रतिज्ञा किए हुए पवित्र आत्मा की छाप लगी।
 <verse eid="EPH 1:13"/><verse number="14" style="v" sid="EPH 1:14"/>वह उसके मोल लिए हुओं के छुटकारे के लिये हमारी विरासत का बयाना है, कि उसकी महिमा की स्तुति हो।
 <verse eid="EPH 1:14"/></para>
-  <para style="s">आत्मिक ज्ञान के लिये प्रार्थना
+  <para style="s" vid="EPH 1:14">आत्मिक ज्ञान के लिये प्रार्थना
 </para>
   <para style="p"><verse number="15" style="v" sid="EPH 1:15"/>इस कारण, मैं भी उस विश्वास जो तुम लोगों में प्रभु यीशु पर है और सब पवित्र लोगों के प्रति प्रेम का समाचार सुनकर,
 <verse eid="EPH 1:15"/><verse number="16" style="v" sid="EPH 1:16"/>तुम्हारे लिये परमेश्वर का धन्यवाद करना नहीं छोड़ता, और अपनी प्रार्थनाओं में तुम्हें स्मरण किया करता हूँ।
@@ -76,7 +76,7 @@
 <verse eid="EPH 1:20"/><verse number="21" style="v" sid="EPH 1:21"/>सब प्रकार की प्रधानता, और अधिकार, और सामर्थ्य, और प्रभुता के, और <char style="it" closed="true">हर एक नाम के ऊपर</char><note style="f" caller="+"> <char style="fr" closed="false">1:21 </char><char style="fq" closed="false">हर एक नाम के ऊपर: </char><char style="ft" closed="false">प्रभु यीशु उच्चतम बोधगम्य, गरिमा और सम्मान से अधिक ऊँचा किया गया।</char></note>, जो न केवल इस लोक में, पर आनेवाले लोक में भी लिया जाएगा, बैठाया;
 <verse eid="EPH 1:21"/><verse number="22" style="v" sid="EPH 1:22"/>और सब कुछ उसके पाँवों तले कर दिया और उसे सब वस्तुओं पर शिरोमणि ठहराकर कलीसिया को दे दिया, <char style="bdit" closed="true">(कुलु. 2:10, भज. 8:6) </char>
 <verse eid="EPH 1:22"/><verse number="23" style="v" sid="EPH 1:23"/>यह उसकी देह है, और उसी की परिपूर्णता है, जो सब में सब कुछ पूर्ण करता है।
-<verse eid="EPH 1:23"/><verse eid="EPH 1:23"/></para>
+<verse eid="EPH 1:23"/></para>
   <chapter eid="EPH 1"/>
   <chapter number="2" style="c" sid="EPH 2"/>
   <para style="s">मृत्यु से जीवन की ओर
@@ -92,7 +92,7 @@
 <verse eid="EPH 2:8"/><verse number="9" style="v" sid="EPH 2:9"/>और न कर्मों के कारण, ऐसा न हो कि कोई घमण्ड करे।
 <verse eid="EPH 2:9"/><verse number="10" style="v" sid="EPH 2:10"/>क्योंकि <char style="it" closed="true">हम परमेश्वर की रचना हैं</char><note style="f" caller="+"> <char style="fr" closed="false">2:10 </char><char style="fq" closed="false">हम परमेश्वर की रचना हैं: </char><char style="ft" closed="false">अर्थात्, हम लोग उसके द्वारा “रचे या बनाए” गये हैं।</char></note>; और मसीह यीशु में उन भले कामों के लिये सृजे गए जिन्हें परमेश्वर ने पहले से हमारे करने के लिये तैयार किया।
 <verse eid="EPH 2:10"/></para>
-  <para style="s">मसीह में एक
+  <para style="s" vid="EPH 2:10">मसीह में एक
 </para>
   <para style="p"><verse number="11" style="v" sid="EPH 2:11"/>इस कारण स्मरण करो, कि तुम जो शारीरिक रीति से अन्यजाति हो, और जो लोग शरीर में हाथ के किए हुए खतने से खतनावाले कहलाते हैं, वे तुम को खतनारहित कहते हैं,
 <verse eid="EPH 2:11"/><verse number="12" style="v" sid="EPH 2:12"/>तुम लोग उस समय मसीह से अलग और इस्राएल की प्रजा के पद से अलग किए हुए, और प्रतिज्ञा की वाचाओं के भागी न थे, और आशाहीन और जगत में ईश्वर रहित थे।
@@ -103,13 +103,13 @@
 <verse eid="EPH 2:16"/><verse number="17" style="v" sid="EPH 2:17"/>और उसने आकर तुम्हें जो दूर थे, और उन्हें जो निकट थे, दोनों को मेल-मिलाप का सुसमाचार सुनाया। <char style="bdit" closed="true">(इफि. 2:13, प्रेरि. 2:39) </char>
 <verse eid="EPH 2:17"/><verse number="18" style="v" sid="EPH 2:18"/>क्योंकि उस ही के द्वारा हम दोनों की एक आत्मा में पिता के पास पहुँच होती है।
 <verse eid="EPH 2:18"/></para>
-  <para style="s">मसीह हमारा कोने का पत्थर
+  <para style="s" vid="EPH 2:18">मसीह हमारा कोने का पत्थर
 </para>
   <para style="p"><verse number="19" style="v" sid="EPH 2:19"/>इसलिए तुम अब परदेशी और मुसाफिर नहीं रहे, परन्तु पवित्र लोगों के संगी स्वदेशी और परमेश्वर के घराने के हो गए।
 <verse eid="EPH 2:19"/><verse number="20" style="v" sid="EPH 2:20"/>और प्रेरितों और भविष्यद्वक्ताओं की नींव पर जिसके कोने का पत्थर मसीह यीशु आप ही है, बनाए गए हो। <char style="bdit" closed="true">(यशा. 28:16, 1 कुरि. 12:28) </char>
 <verse eid="EPH 2:20"/><verse number="21" style="v" sid="EPH 2:21"/>जिसमें सारी रचना एक साथ मिलकर प्रभु में एक पवित्र मन्दिर बनती जाती है,
 <verse eid="EPH 2:21"/><verse number="22" style="v" sid="EPH 2:22"/>जिसमें तुम भी आत्मा के द्वारा परमेश्वर का <char style="it" closed="true">निवास-स्थान होने के लिये एक साथ</char><note style="f" caller="+"> <char style="fr" closed="false">2:22 </char><char style="fq" closed="false">निवास-स्थान होने के लिये एक साथ: </char><char style="ft" closed="false">आप केवल इससे जोड़े नहीं गए, परन्तु आप इमारत गठन का एक हिस्सा हो।</char></note> बनाए जाते हो।
-<verse eid="EPH 2:22"/><verse eid="EPH 2:22"/></para>
+<verse eid="EPH 2:22"/></para>
   <chapter eid="EPH 2"/>
   <chapter number="3" style="c" sid="EPH 3"/>
   <para style="s">रहस्य प्रगट हुआ
@@ -123,7 +123,7 @@
 <verse eid="EPH 3:6"/></para>
   <para style="p"><verse number="7" style="v" sid="EPH 3:7"/>और मैं परमेश्वर के अनुग्रह के उस दान के अनुसार, जो सामर्थ्य के प्रभाव के अनुसार मुझे दिया गया, उस सुसमाचार का सेवक बना।
 <verse eid="EPH 3:7"/></para>
-  <para style="s">रहस्य का उद्देश्य
+  <para style="s" vid="EPH 3:7">रहस्य का उद्देश्य
 </para>
   <para style="p"><verse number="8" style="v" sid="EPH 3:8"/>मुझ पर जो सब पवित्र लोगों में से <char style="it" closed="true">छोटे से भी छोटा</char><note style="f" caller="+"> <char style="fr" closed="false">3:8 </char><char style="fq" closed="false">छोटे से भी छोटा: </char><char style="ft" closed="false">यहाँ पर इस शब्द का मतलब हैं, मैं सभी संतों की तुलना में सबसे छोटा हूँ;’ या मैं संतों के बीच में गिनें जाने के योग्य भी नहीं हूँ।</char></note> हूँ, यह अनुग्रह हुआ कि मैं अन्यजातियों को मसीह के अगम्य धन का सुसमाचार सुनाऊँ,
 <verse eid="EPH 3:8"/><verse number="9" style="v" sid="EPH 3:9"/>और सब पर यह बात प्रकाशित करूँ कि उस भेद का प्रबन्ध क्या है, जो सब के सृजनहार परमेश्वर में आदि से गुप्त था।
@@ -132,7 +132,7 @@
 <verse eid="EPH 3:11"/><verse number="12" style="v" sid="EPH 3:12"/>जिसमें हमको उस पर विश्वास रखने से साहस और भरोसे से निकट आने का अधिकार है।
 <verse eid="EPH 3:12"/><verse number="13" style="v" sid="EPH 3:13"/>इसलिए मैं विनती करता हूँ कि जो क्लेश तुम्हारे लिये मुझे हो रहे हैं, उनके कारण साहस न छोड़ो, क्योंकि उनमें तुम्हारी महिमा है।
 <verse eid="EPH 3:13"/></para>
-  <para style="s">इफिसियों के लिये प्रार्थना
+  <para style="s" vid="EPH 3:13">इफिसियों के लिये प्रार्थना
 </para>
   <para style="p"><verse number="14" style="v" sid="EPH 3:14"/>मैं इसी कारण उस पिता के सामने घुटने टेकता हूँ,
 <verse eid="EPH 3:14"/><verse number="15" style="v" sid="EPH 3:15"/>जिससे स्वर्ग और पृथ्वी पर, हर एक घराने का नाम रखा जाता है,
@@ -143,7 +143,7 @@
 <verse eid="EPH 3:19"/></para>
   <para style="p"><verse number="20" style="v" sid="EPH 3:20"/>अब जो ऐसा सामर्थी है, कि हमारी विनती और समझ से कहीं अधिक काम कर सकता है, उस सामर्थ्य के अनुसार जो हम में कार्य करता है,
 <verse eid="EPH 3:20"/><verse number="21" style="v" sid="EPH 3:21"/>कलीसिया में, और मसीह यीशु में, उसकी महिमा पीढ़ी से पीढ़ी तक युगानुयुग होती रहे। आमीन।
-<verse eid="EPH 3:21"/><verse eid="EPH 3:21"/></para>
+<verse eid="EPH 3:21"/></para>
   <chapter eid="EPH 3"/>
   <chapter number="4" style="c" sid="EPH 4"/>
   <para style="s">मसीह की देह में एकता
@@ -155,16 +155,16 @@
 <verse eid="EPH 4:4"/><verse number="5" style="v" sid="EPH 4:5"/>एक ही प्रभु है, एक ही विश्वास, एक ही बपतिस्मा,
 <verse eid="EPH 4:5"/><verse number="6" style="v" sid="EPH 4:6"/>और <char style="it" closed="true">सब का एक ही परमेश्वर और पिता है</char><note style="f" caller="+"> <char style="fr" closed="false">4:6 </char><char style="fq" closed="false">सब का एक ही परमेश्वर और पिता है: </char><char style="ft" closed="false">एक परमेश्वर जो सब का पिता हैं, अर्थात्, वह जो उस पर विश्वास करते है, वह उन सभी का पिता हैं।</char></note>, जो सब के ऊपर और सब के मध्य में, और सब में है।
 <verse eid="EPH 4:6"/></para>
-  <para style="s">आत्मिक वरदान
+  <para style="s" vid="EPH 4:6">आत्मिक वरदान
 </para>
   <para style="p"><verse number="7" style="v" sid="EPH 4:7"/>पर हम में से हर एक को मसीह के दान के परिमाण से अनुग्रह मिला है।
 <verse eid="EPH 4:7"/><verse number="8" style="v" sid="EPH 4:8"/>इसलिए वह कहता है,
 </para>
-  <para style="q">“वह ऊँचे पर चढ़ा,
+  <para style="q" vid="EPH 4:8">“वह ऊँचे पर चढ़ा,
 </para>
-  <para style="q">और बन्दियों को बाँध ले गया,
+  <para style="q" vid="EPH 4:8">और बन्दियों को बाँध ले गया,
 </para>
-  <para style="q">और मनुष्यों को दान दिए।”
+  <para style="q" vid="EPH 4:8">और मनुष्यों को दान दिए।”
 <verse eid="EPH 4:8"/></para>
   <para style="p"><verse number="9" style="v" sid="EPH 4:9"/>(उसके चढ़ने से, और क्या अर्थ पाया जाता है केवल यह कि वह पृथ्वी की निचली जगहों में उतरा भी था। <char style="bdit" closed="true">(इब्रा. 2:9, यूह. 3:13) </char>
 <verse eid="EPH 4:9"/><verse number="10" style="v" sid="EPH 4:10"/>और जो उतर गया यह वही है जो सारे आकाश के ऊपर चढ़ भी गया कि सब कुछ परिपूर्ण करे।)
@@ -175,7 +175,7 @@
 <verse eid="EPH 4:14"/><verse number="15" style="v" sid="EPH 4:15"/>वरन् प्रेम में सच बोलें और सब बातों में उसमें जो सिर है, अर्थात् मसीह में बढ़ते जाएँ,
 <verse eid="EPH 4:15"/><verse number="16" style="v" sid="EPH 4:16"/>जिससे सारी देह हर एक जोड़ की सहायता से एक साथ मिलकर, और एक साथ गठकर, उस प्रभाव के अनुसार जो हर एक अंग के ठीक-ठीक कार्य करने के द्वारा उसमें होता है, अपने आपको बढ़ाती है कि वह प्रेम में उन्नति करती जाए।
 <verse eid="EPH 4:16"/></para>
-  <para style="s">नया व्यक्ति
+  <para style="s" vid="EPH 4:16">नया व्यक्ति
 </para>
   <para style="p"><verse number="17" style="v" sid="EPH 4:17"/>इसलिए मैं यह कहता हूँ और प्रभु में जताए देता हूँ कि जैसे अन्यजातीय लोग अपने मन की अनर्थ की रीति पर चलते हैं, तुम अब से फिर ऐसे न चलो।
 <verse eid="EPH 4:17"/><verse number="18" style="v" sid="EPH 4:18"/>क्योंकि उनकी बुद्धि अंधेरी हो गई है और उस अज्ञानता के कारण जो उनमें है और उनके मन की कठोरता के कारण वे परमेश्वर के जीवन से अलग किए हुए हैं;
@@ -186,7 +186,7 @@
 <verse eid="EPH 4:22"/><verse number="23" style="v" sid="EPH 4:23"/>और अपने मन के आत्मिक स्वभाव में नये बनते जाओ,
 <verse eid="EPH 4:23"/><verse number="24" style="v" sid="EPH 4:24"/>और नये मनुष्यत्व को पहन लो, जो परमेश्वर के अनुसार सत्य की धार्मिकता, और पवित्रता में सृजा गया है। <char style="bdit" closed="true">(कुलु. 3:10, 2 कुरि. 5:17) </char>
 <verse eid="EPH 4:24"/></para>
-  <para style="s">आत्मा को शोकित ना करना
+  <para style="s" vid="EPH 4:24">आत्मा को शोकित ना करना
 </para>
   <para style="p"><verse number="25" style="v" sid="EPH 4:25"/>इस कारण झूठ बोलना छोड़कर, हर एक अपने पड़ोसी से सच बोले, क्योंकि हम आपस में एक दूसरे के अंग हैं। <char style="bdit" closed="true">(कुलु. 3:9, रोम. 12:5, जक. 8:16) </char>
 <verse eid="EPH 4:25"/><verse number="26" style="v" sid="EPH 4:26"/>क्रोध तो करो, पर पाप मत करो; सूर्य अस्त होने तक तुम्हारा क्रोध न रहे। <char style="bdit" closed="true">(भज. 4:4) </char>
@@ -196,7 +196,7 @@
 <verse eid="EPH 4:29"/><verse number="30" style="v" sid="EPH 4:30"/>परमेश्वर के पवित्र आत्मा को शोकित मत करो, जिससे तुम पर छुटकारे के दिन के लिये छाप दी गई है। <char style="bdit" closed="true">(इफि. 1:13,14, यशा. 63:10) </char>
 <verse eid="EPH 4:30"/><verse number="31" style="v" sid="EPH 4:31"/>सब प्रकार की कड़वाहट और प्रकोप और क्रोध, और कलह, और निन्दा सब बैर-भाव समेत तुम से दूर की जाए।
 <verse eid="EPH 4:31"/><verse number="32" style="v" sid="EPH 4:32"/>एक दूसरे पर कृपालु, और करुणामय हो, और जैसे परमेश्वर ने मसीह में तुम्हारे अपराध क्षमा किए, वैसे ही तुम भी एक दूसरे के अपराध क्षमा करो।
-<verse eid="EPH 4:32"/><verse eid="EPH 4:32"/></para>
+<verse eid="EPH 4:32"/></para>
   <chapter eid="EPH 4"/>
   <chapter number="5" style="c" sid="EPH 5"/>
   <para style="s">प्रेम में चलो
@@ -210,7 +210,7 @@
 <verse eid="EPH 5:5"/><verse number="6" style="v" sid="EPH 5:6"/>कोई तुम्हें व्यर्थ बातों से धोखा न दे; क्योंकि इन ही कामों के कारण परमेश्वर का क्रोध आज्ञा न माननेवालों पर भड़कता है।
 <verse eid="EPH 5:6"/><verse number="7" style="v" sid="EPH 5:7"/>इसलिए तुम उनके सहभागी न हो।
 <verse eid="EPH 5:7"/></para>
-  <para style="s">ज्योति में चलो
+  <para style="s" vid="EPH 5:7">ज्योति में चलो
 </para>
   <para style="p"><verse number="8" style="v" sid="EPH 5:8"/>क्योंकि <char style="it" closed="true">तुम तो पहले अंधकार थे</char><note style="f" caller="+"> <char style="fr" closed="false">5:8 </char><char style="fq" closed="false">तुम तो पहले अंधकार थे: </char><char style="ft" closed="false">यहाँ इसका अर्थ है, वे स्वयं ही विगत में अज्ञानता में डूबे हुए थे, और उसी घृणित कामों में अभ्यस्त थे।</char></note> परन्तु अब प्रभु में ज्योति हो, अतः ज्योति की सन्तान के समान चलो।
 <verse eid="EPH 5:8"/><verse number="9" style="v" sid="EPH 5:9"/>(क्योंकि ज्योति का फल सब प्रकार की भलाई, और धार्मिकता, और सत्य है),
@@ -220,13 +220,13 @@
 <verse eid="EPH 5:12"/><verse number="13" style="v" sid="EPH 5:13"/>पर जितने कामों पर उलाहना दिया जाता है वे सब ज्योति से प्रगट होते हैं, क्योंकि जो सब कुछ को प्रगट करता है, वह ज्योति है।
 <verse eid="EPH 5:13"/><verse number="14" style="v" sid="EPH 5:14"/>इस कारण वह कहता है,
 </para>
-  <para style="q">“हे सोनेवाले जाग
+  <para style="q" vid="EPH 5:14">“हे सोनेवाले जाग
 </para>
-  <para style="q">और मुर्दों में से जी उठ;
+  <para style="q" vid="EPH 5:14">और मुर्दों में से जी उठ;
 </para>
-  <para style="q">तो मसीह की ज्योति तुझ पर चमकेगी।” <char style="bdit" closed="true">(रोम. 13:11,12, यशा. 60:1) </char>
+  <para style="q" vid="EPH 5:14">तो मसीह की ज्योति तुझ पर चमकेगी।” <char style="bdit" closed="true">(रोम. 13:11,12, यशा. 60:1) </char>
 <verse eid="EPH 5:14"/></para>
-  <para style="s">बुद्धि में चलो
+  <para style="s" vid="EPH 5:14">बुद्धि में चलो
 </para>
   <para style="p"><verse number="15" style="v" sid="EPH 5:15"/>इसलिए ध्यान से देखो, कि कैसी चाल चलते हो; निर्बुद्धियों के समान नहीं पर बुद्धिमानों के समान चलो।
 <verse eid="EPH 5:15"/><verse number="16" style="v" sid="EPH 5:16"/>और अवसर को बहुमूल्य समझो, क्योंकि दिन बुरे हैं। <char style="bdit" closed="true">(आमो. 5:13, कुलु. 4:5) </char>
@@ -236,7 +236,7 @@
 <verse eid="EPH 5:19"/><verse number="20" style="v" sid="EPH 5:20"/>और सदा सब बातों के लिये हमारे प्रभु यीशु मसीह के नाम से परमेश्वर पिता का धन्यवाद करते रहो।
 <verse eid="EPH 5:20"/><verse number="21" style="v" sid="EPH 5:21"/>और मसीह के भय से <char style="it" closed="true">एक दूसरे के अधीन रहो</char><note style="f" caller="+"> <char style="fr" closed="false">5:21 </char><char style="fq" closed="false">एक दूसरे के अधीन रहो: </char><char style="ft" closed="false">जीवन के विभिन्न सम्बंधों में अधीनता को बनाए रखें।</char></note>।
 <verse eid="EPH 5:21"/></para>
-  <para style="s">पतियों और पत्नियों को आदेश
+  <para style="s" vid="EPH 5:21">पतियों और पत्नियों को आदेश
 </para>
   <para style="p"><verse number="22" style="v" sid="EPH 5:22"/>हे पत्नियों, अपने-अपने पति के ऐसे अधीन रहो, जैसे प्रभु के। <char style="bdit" closed="true">(कुलु. 3:18, 1 पत. 3:1, उत्प. 3:16) </char>
 <verse eid="EPH 5:22"/><verse number="23" style="v" sid="EPH 5:23"/>क्योंकि पति तो पत्नी का सिर है जैसे कि मसीह कलीसिया का सिर है; और आप ही देह का उद्धारकर्ता है।
@@ -251,7 +251,7 @@
 <verse eid="EPH 5:30"/><verse number="31" style="v" sid="EPH 5:31"/>“इस कारण पुरुष माता-पिता को छोड़कर अपनी पत्नी से मिला रहेगा, और वे दोनों एक तन होंगे।” <char style="bdit" closed="true">(उत्प. 2:24) </char>
 <verse eid="EPH 5:31"/><verse number="32" style="v" sid="EPH 5:32"/>यह भेद तो बड़ा है; पर मैं मसीह और कलीसिया के विषय में कहता हूँ।
 <verse eid="EPH 5:32"/><verse number="33" style="v" sid="EPH 5:33"/>पर तुम में से हर एक अपनी पत्नी से अपने समान प्रेम रखे, और पत्नी भी अपने पति का भय माने।
-<verse eid="EPH 5:33"/><verse eid="EPH 5:33"/></para>
+<verse eid="EPH 5:33"/></para>
   <chapter eid="EPH 5"/>
   <chapter number="6" style="c" sid="EPH 6"/>
   <para style="s">माता-पिता और बच्चे
@@ -261,7 +261,7 @@
 <verse eid="EPH 6:2"/><verse number="3" style="v" sid="EPH 6:3"/>कि तेरा भला हो, और तू धरती पर बहुत दिन जीवित रहे।” <char style="bdit" closed="true">(निर्ग. 20:12, व्यव. 5:16) </char>
 <verse eid="EPH 6:3"/><verse number="4" style="v" sid="EPH 6:4"/>और हे पिताओं, अपने बच्चों को रिस न दिलाओ परन्तु प्रभु की शिक्षा, और चेतावनी देते हुए, उनका पालन-पोषण करो। <char style="bdit" closed="true">(व्यव. 6:7, नीति. 3:11,12 नीति. 19:18, नीति. 22:6, कुलु. 3:2) </char>
 <verse eid="EPH 6:4"/></para>
-  <para style="s">स्वामी और दास
+  <para style="s" vid="EPH 6:4">स्वामी और दास
 </para>
   <para style="p"><verse number="5" style="v" sid="EPH 6:5"/>हे दासों, जो लोग संसार के अनुसार तुम्हारे स्वामी हैं, अपने मन की सिधाई से डरते, और काँपते हुए, जैसे मसीह की, वैसे ही उनकी भी आज्ञा मानो।
 <verse eid="EPH 6:5"/><verse number="6" style="v" sid="EPH 6:6"/>और मनुष्यों को प्रसन्न करनेवालों के समान दिखाने के लिये सेवा न करो, पर मसीह के दासों के समान मन से परमेश्वर की इच्छा पर चलो,
@@ -269,7 +269,7 @@
 <verse eid="EPH 6:7"/><verse number="8" style="v" sid="EPH 6:8"/>क्योंकि तुम जानते हो, कि जो कोई जैसा अच्छा काम करेगा, चाहे दास हो, चाहे स्वतंत्र, प्रभु से वैसा ही पाएगा।
 <verse eid="EPH 6:8"/><verse number="9" style="v" sid="EPH 6:9"/>और हे स्वामियों, तुम भी धमकियाँ छोड़कर उनके साथ वैसा ही व्यवहार करो, क्योंकि जानते हो, कि उनका और तुम्हारा दोनों का स्वामी स्वर्ग में है, और वह किसी का पक्ष नहीं करता। <char style="bdit" closed="true">(लूका 6:31, व्यव. 10:17, 2 इति. 19:7) </char>
 <verse eid="EPH 6:9"/></para>
-  <para style="s">आत्मिक युद्ध के हथियार
+  <para style="s" vid="EPH 6:9">आत्मिक युद्ध के हथियार
 </para>
   <para style="p"><verse number="10" style="v" sid="EPH 6:10"/>इसलिए <char style="it" closed="true">प्रभु में और उसकी शक्ति के प्रभाव में बलवन्त बनो</char><note style="f" caller="+"> <char style="fr" closed="false">6:10 </char><char style="fq" closed="false">प्रभु में .... बलवन्त बनो: </char><char style="ft" closed="false">पौलुस गलातियों को यह याद दिलाता हैं कि केवल प्रभु की सामर्थ्य के द्वारा वे विजय की आशा कर सकते हैं।</char></note>।
 <verse eid="EPH 6:10"/><verse number="11" style="v" sid="EPH 6:11"/><char style="it" closed="true">परमेश्वर के सारे हथियार बाँध लो</char><note style="f" caller="+"> <char style="fr" closed="false">6:11 </char><char style="fq" closed="false">परमेश्वर के सारे हथियार बाँध लो: </char><char style="ft" closed="false">यह पूरा विवरण यहाँ पर प्राचीन सैनिक के हथियारों से लिया गया हैं, जिसका मतलब “पूरा कवच” आक्रामक और रक्षात्मक होता हैं।</char></note> कि तुम शैतान की युक्तियों के सामने खड़े रह सको।
@@ -283,7 +283,7 @@
 <verse eid="EPH 6:18"/><verse number="19" style="v" sid="EPH 6:19"/>और मेरे लिये भी कि मुझे बोलने के समय ऐसा प्रबल वचन दिया जाए कि मैं साहस से सुसमाचार का भेद बता सकूँ,
 <verse eid="EPH 6:19"/><verse number="20" style="v" sid="EPH 6:20"/>जिसके लिये मैं जंजीर से जकड़ा हुआ राजदूत हूँ। और यह भी कि मैं उसके विषय में जैसा मुझे चाहिए साहस से बोलूँ।
 <verse eid="EPH 6:20"/></para>
-  <para style="s">अन्तिम नमस्कार
+  <para style="s" vid="EPH 6:20">अन्तिम नमस्कार
 </para>
   <para style="p"><verse number="21" style="v" sid="EPH 6:21"/>तुखिकुस जो प्रिय भाई और प्रभु में विश्वासयोग्य सेवक है, तुम्हें सब बातें बताएगा कि तुम भी मेरी दशा जानो कि मैं कैसा रहता हूँ।
 <verse eid="EPH 6:21"/><verse number="22" style="v" sid="EPH 6:22"/>उसे मैंने तुम्हारे पास इसलिए भेजा है, कि तुम हमारी दशा जानो, और वह तुम्हारे मनों को शान्ति दे।

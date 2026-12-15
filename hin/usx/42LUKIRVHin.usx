@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="LUK" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -54,13 +54,13 @@
 <verse eid="LUK 1:2"/><verse number="3" style="v" sid="LUK 1:3"/>इसलिए हे श्रीमान थियुफिलुस मुझे भी यह उचित मालूम हुआ कि उन सब बातों का सम्पूर्ण हाल आरम्भ से ठीक-ठीक जाँच करके उन्हें तेरे लिये क्रमानुसार लिखूँ,
 <verse eid="LUK 1:3"/><verse number="4" style="v" sid="LUK 1:4"/>कि तू यह जान ले, कि वे बातें जिनकी तूने शिक्षा पाई है, कैसी अटल हैं।
 <verse eid="LUK 1:4"/></para>
-  <para style="s">जकर्याह और एलीशिबा
+  <para style="s" vid="LUK 1:4">जकर्याह और एलीशिबा
 </para>
   <para style="p"><verse number="5" style="v" sid="LUK 1:5"/>यहूदिया के राजा हेरोदेस के समय अबिय्याह के दल में जकर्याह नाम का एक याजक था, और उसकी पत्नी हारून के वंश की थी, जिसका नाम एलीशिबा था।
 <verse eid="LUK 1:5"/><verse number="6" style="v" sid="LUK 1:6"/>और वे दोनों परमेश्वर के सामने धर्मी थे, और प्रभु की सारी आज्ञाओं और विधियों पर निर्दोष चलनेवाले थे।
 <verse eid="LUK 1:6"/><verse number="7" style="v" sid="LUK 1:7"/>उनके कोई सन्तान न थी, क्योंकि एलीशिबा बाँझ थी, और वे दोनों बूढ़े थे।
 <verse eid="LUK 1:7"/></para>
-  <para style="s">स्वर्गदूत द्वारा यूहन्ना के जन्म की भविष्यद्वाणी
+  <para style="s" vid="LUK 1:7">स्वर्गदूत द्वारा यूहन्ना के जन्म की भविष्यद्वाणी
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 1:8"/>जब वह अपने दल की पारी पर परमेश्वर के सामने याजक का काम करता था।
 <verse eid="LUK 1:8"/><verse number="9" style="v" sid="LUK 1:9"/>तो याजकों की रीति के अनुसार उसके नाम पर चिट्ठी निकली, कि प्रभु के मन्दिर में जाकर धूप जलाए। <char style="bdit" closed="true">(निर्ग. 30:7) </char>
@@ -82,7 +82,7 @@
 <verse eid="LUK 1:23"/><verse number="24" style="v" sid="LUK 1:24"/>इन दिनों के बाद उसकी पत्नी एलीशिबा गर्भवती हुई; और पाँच महीने तक अपने आपको यह कह के छिपाए रखा।
 <verse eid="LUK 1:24"/><verse number="25" style="v" sid="LUK 1:25"/>“मनुष्यों में मेरा अपमान दूर करने के लिये प्रभु ने इन दिनों में कृपादृष्टि करके मेरे लिये ऐसा किया है।” <char style="bdit" closed="true">(उत्प. 30:23) </char>
 <verse eid="LUK 1:25"/></para>
-  <para style="s">स्वर्गदूत का मरियम के सामने प्रगट होना
+  <para style="s" vid="LUK 1:25">स्वर्गदूत का मरियम के सामने प्रगट होना
 </para>
   <para style="p"><verse number="26" style="v" sid="LUK 1:26"/>छठवें महीने में परमेश्वर की ओर से गब्रिएल स्वर्गदूत गलील के नासरत नगर में,
 <verse eid="LUK 1:26"/><verse number="27" style="v" sid="LUK 1:27"/>एक कुँवारी के पास भेजा गया। जिसकी मंगनी यूसुफ नाम दाऊद के घराने के एक पुरुष से हुई थी: उस कुँवारी का नाम मरियम था।
@@ -98,7 +98,7 @@
 <verse eid="LUK 1:36"/><verse number="37" style="v" sid="LUK 1:37"/>परमेश्वर के लिए कुछ भी असम्भव नहीं है।” <char style="bdit" closed="true">(मत्ती 19:26, यिर्म. 32:27) </char>
 <verse eid="LUK 1:37"/><verse number="38" style="v" sid="LUK 1:38"/>मरियम ने कहा, “देख, मैं प्रभु की दासी हूँ, तेरे वचन के अनुसार मेरे साथ ऐसा हो।” तब स्वर्गदूत उसके पास से चला गया।
 <verse eid="LUK 1:38"/></para>
-  <para style="s">इलीशिबा के पास मरियम का जाना
+  <para style="s" vid="LUK 1:38">इलीशिबा के पास मरियम का जाना
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 1:39"/>उन दिनों में मरियम उठकर शीघ्र ही पहाड़ी देश में यहूदा के एक नगर को गई।
 <verse eid="LUK 1:39"/><verse number="40" style="v" sid="LUK 1:40"/>और जकर्याह के घर में जाकर एलीशिबा को नमस्कार किया।
@@ -108,62 +108,62 @@
 <verse eid="LUK 1:43"/><verse number="44" style="v" sid="LUK 1:44"/>और देख जैसे ही तेरे नमस्कार का शब्द मेरे कानों में पड़ा वैसे ही बच्चा मेरे पेट में आनन्द से उछल पड़ा।
 <verse eid="LUK 1:44"/><verse number="45" style="v" sid="LUK 1:45"/>और धन्य है, वह जिसने विश्वास किया कि जो बातें प्रभु की ओर से उससे कही गई, वे पूरी होंगी।”
 <verse eid="LUK 1:45"/></para>
-  <para style="s">मरियम द्वारा परमेश्वर की स्तुति
+  <para style="s" vid="LUK 1:45">मरियम द्वारा परमेश्वर की स्तुति
 </para>
   <para style="p"><verse number="46" style="v" sid="LUK 1:46"/>तब मरियम ने कहा,
 </para>
-  <para style="q">“मेरा प्राण प्रभु की बड़ाई करता है।
+  <para style="q" vid="LUK 1:46">“मेरा प्राण प्रभु की बड़ाई करता है।
 <verse eid="LUK 1:46"/></para>
   <para style="q"><verse number="47" style="v" sid="LUK 1:47"/>और मेरी आत्मा मेरे उद्धार करनेवाले
 </para>
-  <para style="q">परमेश्वर से आनन्दित हुई। <char style="bdit" closed="true">(1 शमू. 2:1) </char>
+  <para style="q" vid="LUK 1:47">परमेश्वर से आनन्दित हुई। <char style="bdit" closed="true">(1 शमू. 2:1) </char>
 <verse eid="LUK 1:47"/></para>
   <para style="q"><verse number="48" style="v" sid="LUK 1:48"/>क्योंकि उसने अपनी दासी की दीनता पर
 </para>
-  <para style="q">दृष्टि की है;
+  <para style="q" vid="LUK 1:48">दृष्टि की है;
 </para>
-  <para style="q">इसलिए देखो, अब से सब युग-युग
+  <para style="q" vid="LUK 1:48">इसलिए देखो, अब से सब युग-युग
 </para>
-  <para style="q">के लोग मुझे धन्य कहेंगे। <char style="bdit" closed="true">(1 शमू. 1:11, लूका 1:42, मला. 3:12) </char>
+  <para style="q" vid="LUK 1:48">के लोग मुझे धन्य कहेंगे। <char style="bdit" closed="true">(1 शमू. 1:11, लूका 1:42, मला. 3:12) </char>
 <verse eid="LUK 1:48"/></para>
   <para style="q"><verse number="49" style="v" sid="LUK 1:49"/>क्योंकि उस शक्तिमान ने मेरे लिये बड़े-
 </para>
-  <para style="q">बड़े काम किए हैं, और उसका नाम पवित्र है।
+  <para style="q" vid="LUK 1:49">बड़े काम किए हैं, और उसका नाम पवित्र है।
 <verse eid="LUK 1:49"/></para>
   <para style="q"><verse number="50" style="v" sid="LUK 1:50"/>और उसकी दया उन पर,
 </para>
-  <para style="q">जो उससे डरते हैं,
+  <para style="q" vid="LUK 1:50">जो उससे डरते हैं,
 </para>
-  <para style="q">पीढ़ी से पीढ़ी तक बनी रहती है। <char style="bdit" closed="true">(भज. 103:17) </char>
+  <para style="q" vid="LUK 1:50">पीढ़ी से पीढ़ी तक बनी रहती है। <char style="bdit" closed="true">(भज. 103:17) </char>
 <verse eid="LUK 1:50"/></para>
   <para style="q"><verse number="51" style="v" sid="LUK 1:51"/>उसने अपना भुजबल दिखाया,
 </para>
-  <para style="q">और जो अपने मन में घमण्ड करते थे,
+  <para style="q" vid="LUK 1:51">और जो अपने मन में घमण्ड करते थे,
 </para>
-  <para style="q">उन्हें तितर-बितर किया। <char style="bdit" closed="true">(2 शमू. 22:28, भज. 89:10) </char>
+  <para style="q" vid="LUK 1:51">उन्हें तितर-बितर किया। <char style="bdit" closed="true">(2 शमू. 22:28, भज. 89:10) </char>
 <verse eid="LUK 1:51"/></para>
   <para style="q"><verse number="52" style="v" sid="LUK 1:52"/>उसने शासकों को सिंहासनों से
 </para>
-  <para style="q">गिरा दिया;
+  <para style="q" vid="LUK 1:52">गिरा दिया;
 </para>
-  <para style="q">और दीनों को ऊँचा किया। <char style="bdit" closed="true">(1 शमू. 2:7, अय्यू. 5:11, भज. 113:7,8) </char>
+  <para style="q" vid="LUK 1:52">और दीनों को ऊँचा किया। <char style="bdit" closed="true">(1 शमू. 2:7, अय्यू. 5:11, भज. 113:7,8) </char>
 <verse eid="LUK 1:52"/></para>
   <para style="q"><verse number="53" style="v" sid="LUK 1:53"/>उसने भूखों को अच्छी वस्तुओं से
 </para>
-  <para style="q">तृप्त किया,
+  <para style="q" vid="LUK 1:53">तृप्त किया,
 </para>
-  <para style="q">और धनवानों को खाली हाथ निकाल दिया। <char style="bdit" closed="true">(1 शमू. 2:5, भज. 107:9) </char>
+  <para style="q" vid="LUK 1:53">और धनवानों को खाली हाथ निकाल दिया। <char style="bdit" closed="true">(1 शमू. 2:5, भज. 107:9) </char>
 <verse eid="LUK 1:53"/></para>
   <para style="q"><verse number="54" style="v" sid="LUK 1:54"/>उसने अपने सेवक इस्राएल को सम्भाल
 </para>
-  <para style="q">लिया कि अपनी उस दया को स्मरण करे, <char style="bdit" closed="true">(भज. 98:3, यशा. 41:8,9) </char>
+  <para style="q" vid="LUK 1:54">लिया कि अपनी उस दया को स्मरण करे, <char style="bdit" closed="true">(भज. 98:3, यशा. 41:8,9) </char>
 <verse eid="LUK 1:54"/></para>
   <para style="q"><verse number="55" style="v" sid="LUK 1:55"/>जो अब्राहम और उसके वंश पर सदा रहेगी,
 </para>
-  <para style="q">जैसा उसने हमारे पूर्वजों से कहा था।” <char style="bdit" closed="true">(उत्प. 22:17, मीका 7:20) </char>
+  <para style="q" vid="LUK 1:55">जैसा उसने हमारे पूर्वजों से कहा था।” <char style="bdit" closed="true">(उत्प. 22:17, मीका 7:20) </char>
 <verse eid="LUK 1:55"/><verse number="56" style="v" sid="LUK 1:56"/>मरियम लगभग तीन महीने उसके साथ रहकर अपने घर लौट गई।
 <verse eid="LUK 1:56"/></para>
-  <para style="s">यूहन्ना बपतिस्मा देनेवाले का जन्म
+  <para style="s" vid="LUK 1:56">यूहन्ना बपतिस्मा देनेवाले का जन्म
 </para>
   <para style="p"><verse number="57" style="v" sid="LUK 1:57"/>तब एलीशिबा के जनने का समय पूरा हुआ, और वह पुत्र जनी।
 <verse eid="LUK 1:57"/><verse number="58" style="v" sid="LUK 1:58"/>उसके पड़ोसियों और कुटुम्बियों ने यह सुनकर, कि प्रभु ने उस पर बड़ी दया की है, उसके साथ आनन्दित हुए।
@@ -176,70 +176,70 @@
 <verse eid="LUK 1:64"/><verse number="65" style="v" sid="LUK 1:65"/>और उसके आस-पास के सब रहनेवालों पर भय छा गया; और उन सब बातों की चर्चा यहूदिया के सारे पहाड़ी देश में फैल गई।
 <verse eid="LUK 1:65"/><verse number="66" style="v" sid="LUK 1:66"/>और सब सुननेवालों ने अपने-अपने मन में विचार करके कहा, “यह बालक कैसा होगा?” क्योंकि प्रभु का हाथ उसके साथ था।
 <verse eid="LUK 1:66"/></para>
-  <para style="s">जकर्याह की भविष्यद्वाणी
+  <para style="s" vid="LUK 1:66">जकर्याह की भविष्यद्वाणी
 </para>
   <para style="p"><verse number="67" style="v" sid="LUK 1:67"/>और उसका पिता जकर्याह पवित्र आत्मा से परिपूर्ण हो गया, और भविष्यद्वाणी करने लगा।
 <verse eid="LUK 1:67"/></para>
   <para style="q"><verse number="68" style="v" sid="LUK 1:68"/>“प्रभु इस्राएल का परमेश्वर धन्य हो,
 </para>
-  <para style="q">कि उसने अपने लोगों पर दृष्टि की
+  <para style="q" vid="LUK 1:68">कि उसने अपने लोगों पर दृष्टि की
 </para>
-  <para style="q">और उनका छुटकारा किया है, <char style="bdit" closed="true">(भज. 111:9, भज. 41:13) </char>
+  <para style="q" vid="LUK 1:68">और उनका छुटकारा किया है, <char style="bdit" closed="true">(भज. 111:9, भज. 41:13) </char>
 <verse eid="LUK 1:68"/></para>
   <para style="q"><verse number="69" style="v" sid="LUK 1:69"/>और अपने सेवक दाऊद के घराने में
 </para>
-  <para style="q">हमारे लिये एक उद्धार का <char style="it" closed="true">सींग</char><note style="f" caller="+"> <char style="fr" closed="false">1:69 </char><char style="fq" closed="false">सींग: </char><char style="ft" closed="false">सींग सामर्थ्य, महिमा, और शक्ति का एक प्रतीक है।</char></note>
+  <para style="q" vid="LUK 1:69">हमारे लिये एक उद्धार का <char style="it" closed="true">सींग</char><note style="f" caller="+"> <char style="fr" closed="false">1:69 </char><char style="fq" closed="false">सींग: </char><char style="ft" closed="false">सींग सामर्थ्य, महिमा, और शक्ति का एक प्रतीक है।</char></note>
 </para>
-  <para style="q">निकाला, <char style="bdit" closed="true">(भज. 132:17, यिर्म. 30:9) </char>
+  <para style="q" vid="LUK 1:69">निकाला, <char style="bdit" closed="true">(भज. 132:17, यिर्म. 30:9) </char>
 <verse eid="LUK 1:69"/></para>
   <para style="q"><verse number="70" style="v" sid="LUK 1:70"/>जैसे उसने अपने पवित्र भविष्यद्वक्ताओं
 </para>
-  <para style="q">के द्वारा जो जगत के आदि से होते
+  <para style="q" vid="LUK 1:70">के द्वारा जो जगत के आदि से होते
 </para>
-  <para style="q">आए हैं, कहा था,
+  <para style="q" vid="LUK 1:70">आए हैं, कहा था,
 <verse eid="LUK 1:70"/></para>
   <para style="q"><verse number="71" style="v" sid="LUK 1:71"/>अर्थात् हमारे शत्रुओं से, और हमारे सब
 </para>
-  <para style="q">बैरियों के हाथ से हमारा उद्धार किया है; <char style="bdit" closed="true">(भज. 106:10) </char>
+  <para style="q" vid="LUK 1:71">बैरियों के हाथ से हमारा उद्धार किया है; <char style="bdit" closed="true">(भज. 106:10) </char>
 <verse eid="LUK 1:71"/></para>
   <para style="q"><verse number="72" style="v" sid="LUK 1:72"/>कि हमारे पूर्वजों पर दया करके अपनी
 </para>
-  <para style="q">पवित्र वाचा का स्मरण करे,
+  <para style="q" vid="LUK 1:72">पवित्र वाचा का स्मरण करे,
 <verse eid="LUK 1:72"/></para>
   <para style="q"><verse number="73" style="v" sid="LUK 1:73"/>और वह शपथ जो उसने हमारे पिता
 </para>
-  <para style="q">अब्राहम से खाई थी, <char style="bdit" closed="true">(उत्प. 17:7, भज. 105:8,9) </char>
+  <para style="q" vid="LUK 1:73">अब्राहम से खाई थी, <char style="bdit" closed="true">(उत्प. 17:7, भज. 105:8,9) </char>
 <verse eid="LUK 1:73"/></para>
   <para style="q"><verse number="74" style="v" sid="LUK 1:74"/>कि वह हमें यह देगा, कि हम अपने
 </para>
-  <para style="q">शत्रुओं के हाथ से छूटकर,
+  <para style="q" vid="LUK 1:74">शत्रुओं के हाथ से छूटकर,
 <verse eid="LUK 1:74"/></para>
   <para style="q"><verse number="75" style="v" sid="LUK 1:75"/>उसके सामने पवित्रता और धार्मिकता
 </para>
-  <para style="q">से जीवन भर निडर रहकर उसकी सेवा करते रहें।
+  <para style="q" vid="LUK 1:75">से जीवन भर निडर रहकर उसकी सेवा करते रहें।
 <verse eid="LUK 1:75"/></para>
   <para style="q"><verse number="76" style="v" sid="LUK 1:76"/>और तू हे बालक, <char style="it" closed="true">परमप्रधान का</char>
 </para>
-  <para style="q"><char style="it" closed="true">भविष्यद्वक्ता कहलाएगा</char><note style="f" caller="+"> <char style="fr" closed="false">1:76 </char><char style="fq" closed="false">परमप्रधान का भविष्यद्वक्ता कहलाएगा: </char><char style="ft" closed="false">वह मसीह और सुसमाचार का प्रचारक ही नहीं था, उसने मसीह के आने की भविष्यद्वाणी भी की थी</char></note>,
+  <para style="q" vid="LUK 1:76"><char style="it" closed="true">भविष्यद्वक्ता कहलाएगा</char><note style="f" caller="+"> <char style="fr" closed="false">1:76 </char><char style="fq" closed="false">परमप्रधान का भविष्यद्वक्ता कहलाएगा: </char><char style="ft" closed="false">वह मसीह और सुसमाचार का प्रचारक ही नहीं था, उसने मसीह के आने की भविष्यद्वाणी भी की थी</char></note>,
 </para>
-  <para style="q">क्योंकि तू प्रभु के मार्ग तैयार करने
+  <para style="q" vid="LUK 1:76">क्योंकि तू प्रभु के मार्ग तैयार करने
 </para>
-  <para style="q">के लिये उसके आगे-आगे चलेगा, <char style="bdit" closed="true">(मला. 3:1, यशा. 40:3) </char>
+  <para style="q" vid="LUK 1:76">के लिये उसके आगे-आगे चलेगा, <char style="bdit" closed="true">(मला. 3:1, यशा. 40:3) </char>
 <verse eid="LUK 1:76"/></para>
   <para style="q"><verse number="77" style="v" sid="LUK 1:77"/>कि उसके लोगों को उद्धार का ज्ञान दे,
 </para>
-  <para style="q">जो उनके पापों की क्षमा से प्राप्त होता है।
+  <para style="q" vid="LUK 1:77">जो उनके पापों की क्षमा से प्राप्त होता है।
 <verse eid="LUK 1:77"/></para>
   <para style="q"><verse number="78" style="v" sid="LUK 1:78"/>यह हमारे परमेश्वर की उसी बड़ी करुणा से होगा;
 </para>
-  <para style="q">जिसके कारण ऊपर से हम पर भोर का प्रकाश उदय होगा।
+  <para style="q" vid="LUK 1:78">जिसके कारण ऊपर से हम पर भोर का प्रकाश उदय होगा।
 <verse eid="LUK 1:78"/></para>
   <para style="q"><verse number="79" style="v" sid="LUK 1:79"/>कि अंधकार और मृत्यु की छाया में बैठनेवालों को ज्योति दे,
 </para>
-  <para style="q">और हमारे पाँवों को कुशल के मार्ग में सीधे चलाए।” <char style="bdit" closed="true">(यशा. 58:8, यशा. 60:1,2, यशा. 9:2) </char>
+  <para style="q" vid="LUK 1:79">और हमारे पाँवों को कुशल के मार्ग में सीधे चलाए।” <char style="bdit" closed="true">(यशा. 58:8, यशा. 60:1,2, यशा. 9:2) </char>
 <verse eid="LUK 1:79"/></para>
   <para style="p"><verse number="80" style="v" sid="LUK 1:80"/>और वह बालक यूहन्ना, बढ़ता और आत्मा में बलवन्त होता गया और इस्राएल पर प्रगट होने के दिन तक जंगलों में रहा।
-<verse eid="LUK 1:80"/><verse eid="LUK 1:80"/></para>
+<verse eid="LUK 1:80"/></para>
   <chapter eid="LUK 1"/>
   <chapter number="2" style="c" sid="LUK 2"/>
   <para style="s">बैतलहम में यीशु का जन्म
@@ -252,7 +252,7 @@
 <verse eid="LUK 2:5"/><verse number="6" style="v" sid="LUK 2:6"/>उनके वहाँ रहते हुए उसके जनने के दिन पूरे हुए।
 <verse eid="LUK 2:6"/><verse number="7" style="v" sid="LUK 2:7"/>और वह अपना पहलौठा पुत्र जनी और उसे कपड़े में लपेटकर चरनी में रखा; क्योंकि उनके लिये सराय में जगह न थी।
 <verse eid="LUK 2:7"/></para>
-  <para style="s">चरवाहों को स्वर्गदूत का सन्देश
+  <para style="s" vid="LUK 2:7">चरवाहों को स्वर्गदूत का सन्देश
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 2:8"/>और उस देश में कितने गड़ेरिये थे, जो रात को मैदानों में रहकर अपने झुण्ड का पहरा देते थे।
 <verse eid="LUK 2:8"/><verse number="9" style="v" sid="LUK 2:9"/>और परमेश्वर का एक दूत उनके पास आ खड़ा हुआ; और प्रभु का तेज उनके चारों ओर चमका, और वे बहुत डर गए।
@@ -263,9 +263,9 @@
 <verse eid="LUK 2:13"/></para>
   <para style="q"><verse number="14" style="v" sid="LUK 2:14"/>“आकाश में परमेश्वर की महिमा और
 </para>
-  <para style="q">पृथ्वी पर उन मनुष्यों में जिनसे वह प्रसन्न है शान्ति हो।”
+  <para style="q" vid="LUK 2:14">पृथ्वी पर उन मनुष्यों में जिनसे वह प्रसन्न है शान्ति हो।”
 <verse eid="LUK 2:14"/></para>
-  <para style="s">चरवाहों का बैतलहम को जाना
+  <para style="s" vid="LUK 2:14">चरवाहों का बैतलहम को जाना
 </para>
   <para style="p"><verse number="15" style="v" sid="LUK 2:15"/>जब स्वर्गदूत उनके पास से स्वर्ग को चले गए, तो गड़ेरियों ने आपस में कहा, “आओ, हम बैतलहम जाकर यह बात जो हुई है, और जिसे प्रभु ने हमें बताया है, देखें।”
 <verse eid="LUK 2:15"/><verse number="16" style="v" sid="LUK 2:16"/>और उन्होंने तुरन्त जाकर मरियम और यूसुफ को और चरनी में उस बालक को पड़ा देखा।
@@ -274,7 +274,7 @@
 <verse eid="LUK 2:18"/><verse number="19" style="v" sid="LUK 2:19"/>परन्तु मरियम ये सब बातें अपने मन में रखकर सोचती रही।
 <verse eid="LUK 2:19"/><verse number="20" style="v" sid="LUK 2:20"/>और गड़ेरिये जैसा उनसे कहा गया था, वैसा ही सब सुनकर और देखकर परमेश्वर की महिमा और स्तुति करते हुए लौट गए।
 <verse eid="LUK 2:20"/></para>
-  <para style="s">यीशु का खतना और नामकरण
+  <para style="s" vid="LUK 2:20">यीशु का खतना और नामकरण
 </para>
   <para style="p"><verse number="21" style="v" sid="LUK 2:21"/>जब आठ दिन पूरे हुए, और उसके खतने का समय आया, तो उसका नाम यीशु रखा गया, यह नाम स्वर्गदूत द्वारा, उसके गर्भ में आने से पहले दिया गया था। <char style="bdit" closed="true">(उत्प. 17:12, लैव्य. 12:3) </char>
 <verse eid="LUK 2:21"/></para>
@@ -282,7 +282,7 @@
 <verse eid="LUK 2:22"/><verse number="23" style="v" sid="LUK 2:23"/>जैसा कि प्रभु की व्यवस्था में लिखा है: “हर एक पहलौठा प्रभु के लिये पवित्र ठहरेगा।” <char style="bdit" closed="true">(निर्ग. 13:2,12) </char>
 <verse eid="LUK 2:23"/><verse number="24" style="v" sid="LUK 2:24"/>और प्रभु की व्यवस्था के वचन के अनुसार, “पण्‍डुकों का एक जोड़ा, या कबूतर के दो बच्चे लाकर बलिदान करें।” <char style="bdit" closed="true">(लैव्य. 12:8) </char>
 <verse eid="LUK 2:24"/></para>
-  <para style="s">शमौन की भविष्यद्वाणी
+  <para style="s" vid="LUK 2:24">शमौन की भविष्यद्वाणी
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 2:25"/>उस समय यरूशलेम में शमौन नामक एक मनुष्य था, और वह मनुष्य धर्मी और भक्त था; और इस्राएल की शान्ति की प्रतीक्षा कर रहा था, और पवित्र आत्मा उस पर था।
 <verse eid="LUK 2:25"/><verse number="26" style="v" sid="LUK 2:26"/>और पवित्र आत्मा के द्वारा प्रकट हुआ, कि जब तक तू प्रभु के मसीह को देख न लेगा, तब तक मृत्यु को न देखेगा।
@@ -291,39 +291,39 @@
 <verse eid="LUK 2:28"/></para>
   <para style="q"><verse number="29" style="v" sid="LUK 2:29"/>“हे प्रभु, अब तू अपने दास को अपने
 </para>
-  <para style="q">वचन के अनुसार शान्ति से विदा कर दे;
+  <para style="q" vid="LUK 2:29">वचन के अनुसार शान्ति से विदा कर दे;
 <verse eid="LUK 2:29"/></para>
   <para style="q"><verse number="30" style="v" sid="LUK 2:30"/>क्योंकि मेरी आँखों ने तेरे उद्धार को देख
 </para>
-  <para style="q">लिया है।
+  <para style="q" vid="LUK 2:30">लिया है।
 <verse eid="LUK 2:30"/></para>
   <para style="q"><verse number="31" style="v" sid="LUK 2:31"/>जिसे तूने सब देशों के लोगों के सामने
 </para>
-  <para style="q">तैयार किया है। <char style="bdit" closed="true">(यशा. 40:5) </char>
+  <para style="q" vid="LUK 2:31">तैयार किया है। <char style="bdit" closed="true">(यशा. 40:5) </char>
 <verse eid="LUK 2:31"/></para>
   <para style="q"><verse number="32" style="v" sid="LUK 2:32"/>कि वह अन्यजातियों को सत्य प्रकट करने के
 </para>
-  <para style="q">लिए एक ज्योति होगा,
+  <para style="q" vid="LUK 2:32">लिए एक ज्योति होगा,
 </para>
-  <para style="q">और तेरे निज लोग इस्राएल की महिमा हो।” <char style="bdit" closed="true">(यशा. 42:6, यशा. 49:6) </char>
+  <para style="q" vid="LUK 2:32">और तेरे निज लोग इस्राएल की महिमा हो।” <char style="bdit" closed="true">(यशा. 42:6, यशा. 49:6) </char>
 <verse eid="LUK 2:32"/></para>
   <para style="p"><verse number="33" style="v" sid="LUK 2:33"/>और उसका पिता और उसकी माता इन बातों से जो उसके विषय में कही जाती थीं, आश्चर्य करते थे।
 <verse eid="LUK 2:33"/><verse number="34" style="v" sid="LUK 2:34"/>तब शमौन ने उनको आशीष देकर, उसकी माता मरियम से कहा, “देख, वह तो इस्राएल में बहुतों के गिरने, और उठने के लिये, और एक ऐसा चिन्ह होने के लिये ठहराया गया है, जिसके विरोध में बातें की जाएँगी <char style="bdit" closed="true">(यशा. 8:14-15) </char>
 <verse eid="LUK 2:34"/><verse number="35" style="v" sid="LUK 2:35"/>(वरन् तेरा प्राण भी तलवार से आर-पार छिद जाएगा) इससे बहुत हृदयों के विचार प्रगट होंगे।”
 <verse eid="LUK 2:35"/></para>
-  <para style="s">हन्नाह द्वारा गवाही
+  <para style="s" vid="LUK 2:35">हन्नाह द्वारा गवाही
 </para>
   <para style="p"><verse number="36" style="v" sid="LUK 2:36"/>और आशेर के गोत्र में से हन्नाह नामक फनूएल की बेटी एक <char style="it" closed="true">भविष्यद्वक्तिन</char><note style="f" caller="+"> <char style="fr" closed="false">2:36 </char><char style="fq" closed="false">भविष्यद्वक्तिन: </char><char style="ft" closed="false">स्त्री भविष्यद्वक्ता को दर्शाता हैं।</char></note> थी: वह बहुत बूढ़ी थी, और विवाह होने के बाद सात वर्ष अपने पति के साथ रह पाई थी।
 <verse eid="LUK 2:36"/><verse number="37" style="v" sid="LUK 2:37"/>वह चौरासी वर्ष की विधवा थी: और मन्दिर को नहीं छोड़ती थी पर उपवास और प्रार्थना कर करके रात-दिन उपासना किया करती थी।
 <verse eid="LUK 2:37"/><verse number="38" style="v" sid="LUK 2:38"/>और वह उस घड़ी वहाँ आकर परमेश्वर का धन्यवाद करने लगी, और उन सभी से, जो यरूशलेम के छुटकारे की प्रतीक्षा कर रहे थे, उसके विषय में बातें करने लगी। <char style="bdit" closed="true">(यशा. 52:9) </char>
 <verse eid="LUK 2:38"/></para>
-  <para style="s">यूसुफ और मरियम का घर लौटना
+  <para style="s" vid="LUK 2:38">यूसुफ और मरियम का घर लौटना
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 2:39"/>और जब वे प्रभु की व्यवस्था के अनुसार सब कुछ निपटा चुके तो गलील में अपने नगर नासरत को फिर चले गए।
 <verse eid="LUK 2:39"/></para>
   <para style="p"><verse number="40" style="v" sid="LUK 2:40"/>और बालक बढ़ता, और बलवन्त होता, और बुद्धि से परिपूर्ण होता गया; और परमेश्वर का अनुग्रह उस पर था।
 <verse eid="LUK 2:40"/></para>
-  <para style="s">बालक यीशु मन्दिर में
+  <para style="s" vid="LUK 2:40">बालक यीशु मन्दिर में
 </para>
   <para style="p"><verse number="41" style="v" sid="LUK 2:41"/>उसके माता-पिता प्रतिवर्ष फसह के पर्व में यरूशलेम को जाया करते थे। <char style="bdit" closed="true">(निर्ग. 12:24-27, व्यव. 16:1-8) </char>
 <verse eid="LUK 2:41"/><verse number="42" style="v" sid="LUK 2:42"/>जब वह बारह वर्ष का हुआ, तो वे पर्व की रीति के अनुसार यरूशलेम को गए।
@@ -337,7 +337,7 @@
 <verse eid="LUK 2:49"/><verse number="50" style="v" sid="LUK 2:50"/>परन्तु जो बात उसने उनसे कही, उन्होंने उसे नहीं समझा।
 <verse eid="LUK 2:50"/><verse number="51" style="v" sid="LUK 2:51"/>तब वह उनके साथ गया, और नासरत में आया, और उनके वश में रहा; और उसकी माता ने ये सब बातें अपने मन में रखीं।
 <verse eid="LUK 2:51"/><verse number="52" style="v" sid="LUK 2:52"/>और यीशु बुद्धि और डील-डौल में और परमेश्वर और मनुष्यों के अनुग्रह में बढ़ता गया। <char style="bdit" closed="true">(1 शमू. 2:26, नीति. 3:4) </char>
-<verse eid="LUK 2:52"/><verse eid="LUK 2:52"/></para>
+<verse eid="LUK 2:52"/></para>
   <chapter eid="LUK 2"/>
   <chapter number="3" style="c" sid="LUK 3"/>
   <para style="s">यूहन्ना बपतिस्मा देनेवाले का सन्देश
@@ -347,17 +347,17 @@
 <verse eid="LUK 3:2"/><verse number="3" style="v" sid="LUK 3:3"/>और वह यरदन के आस-पास के सारे प्रदेश में आकर, पापों की क्षमा के लिये मन फिराव के बपतिस्मा का प्रचार करने लगा।
 <verse eid="LUK 3:3"/><verse number="4" style="v" sid="LUK 3:4"/>जैसे यशायाह भविष्यद्वक्ता के कहे हुए वचनों की पुस्तक में लिखा है:
 </para>
-  <para style="q">“जंगल में एक पुकारनेवाले का शब्द हो रहा है कि,
+  <para style="q" vid="LUK 3:4">“जंगल में एक पुकारनेवाले का शब्द हो रहा है कि,
 </para>
-  <para style="q">‘प्रभु का मार्ग तैयार करो, उसकी सड़कें सीधी करो।
+  <para style="q" vid="LUK 3:4">‘प्रभु का मार्ग तैयार करो, उसकी सड़कें सीधी करो।
 <verse eid="LUK 3:4"/></para>
   <para style="q"><verse number="5" style="v" sid="LUK 3:5"/>हर एक घाटी भर दी जाएगी, और हर एक
 </para>
-  <para style="q">पहाड़ और टीला नीचा किया जाएगा;
+  <para style="q" vid="LUK 3:5">पहाड़ और टीला नीचा किया जाएगा;
 </para>
-  <para style="q">और जो टेढ़ा है सीधा, और जो ऊँचा नीचा
+  <para style="q" vid="LUK 3:5">और जो टेढ़ा है सीधा, और जो ऊँचा नीचा
 </para>
-  <para style="q">है वह चौरस मार्ग बनेगा।
+  <para style="q" vid="LUK 3:5">है वह चौरस मार्ग बनेगा।
 <verse eid="LUK 3:5"/></para>
   <para style="q"><verse number="6" style="v" sid="LUK 3:6"/>और हर प्राणी परमेश्वर के उद्धार को देखेगा।’” <char style="bdit" closed="true">(यशा. 40:3-5) </char>
 <verse eid="LUK 3:6"/></para>
@@ -376,17 +376,17 @@
 <verse eid="LUK 3:17"/></para>
   <para style="p"><verse number="18" style="v" sid="LUK 3:18"/>अतः वह बहुत सी शिक्षा दे देकर लोगों को सुसमाचार सुनाता रहा।
 <verse eid="LUK 3:18"/></para>
-  <para style="s">हेरोदेस द्वारा यूहन्ना को बन्दीगृह में डालना
+  <para style="s" vid="LUK 3:18">हेरोदेस द्वारा यूहन्ना को बन्दीगृह में डालना
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 3:19"/>परन्तु उसने चौथाई देश के राजा हेरोदेस को उसके भाई फिलिप्पुस की पत्नी हेरोदियास के विषय, और सब कुकर्मों के विषय में जो उसने किए थे, उलाहना दिया।
 <verse eid="LUK 3:19"/><verse number="20" style="v" sid="LUK 3:20"/>इसलिए हेरोदेस ने उन सबसे बढ़कर यह कुकर्म भी किया, कि यूहन्ना को बन्दीगृह में डाल दिया।
 <verse eid="LUK 3:20"/></para>
-  <para style="s">यूहन्ना द्वारा यीशु का बपतिस्मा
+  <para style="s" vid="LUK 3:20">यूहन्ना द्वारा यीशु का बपतिस्मा
 </para>
   <para style="p"><verse number="21" style="v" sid="LUK 3:21"/>जब सब लोगों ने बपतिस्मा लिया, और यीशु भी बपतिस्मा लेकर प्रार्थना कर रहा था, तो आकाश खुल गया।
 <verse eid="LUK 3:21"/><verse number="22" style="v" sid="LUK 3:22"/>और पवित्र आत्मा <char style="it" closed="true">शारीरिक रूप में</char><note style="f" caller="+"> <char style="fr" closed="false">3:22 </char><char style="fq" closed="false">शारीरिक रूप में: </char><char style="ft" closed="false">यह एक वास्तविक दिखाई देनेवाली उपस्थिति थी, और निःसंदेह लोगों द्वारा देखा गया था।</char></note> कबूतर के समान उस पर उतरा, और यह आकाशवाणी हुई “तू मेरा प्रिय पुत्र है, मैं तुझ से प्रसन्न हूँ।”
 <verse eid="LUK 3:22"/></para>
-  <para style="s">यीशु की वंशावली
+  <para style="s" vid="LUK 3:22">यीशु की वंशावली
 </para>
   <para style="p"><verse number="23" style="v" sid="LUK 3:23"/>जब यीशु आप उपदेश करने लगा, तो लगभग तीस वर्ष की आयु का था और (जैसा समझा जाता था) यूसुफ का पुत्र था; और वह एली का,
 <verse eid="LUK 3:23"/><verse number="24" style="v" sid="LUK 3:24"/>और वह मत्तात का, और वह लेवी का, और वह मलकी का, और वह यन्ना का, और वह यूसुफ का,
@@ -404,7 +404,7 @@
 <verse eid="LUK 3:35"/><verse number="36" style="v" sid="LUK 3:36"/>और वह केनान का, वह अरफक्षद का, और वह शेम का, वह नूह का, वह लेमेक का, <char style="bdit" closed="true">(उत्प. 11:10-26, 1 इति. 1:24-27) </char>
 <verse eid="LUK 3:36"/><verse number="37" style="v" sid="LUK 3:37"/>और वह मथूशिलह का, और वह हनोक का, और वह यिरिद का, और वह महललेल का, और वह केनान का,
 <verse eid="LUK 3:37"/><verse number="38" style="v" sid="LUK 3:38"/>और वह एनोश का, और वह शेत का, और वह आदम का, और वह परमेश्वर का पुत्र था। <char style="bdit" closed="true">(उत्प. 4:25-5:32) </char>
-<verse eid="LUK 3:38"/><verse eid="LUK 3:38"/></para>
+<verse eid="LUK 3:38"/></para>
   <chapter eid="LUK 3"/>
   <chapter number="4" style="c" sid="LUK 4"/>
   <para style="s">यीशु की परीक्षा
@@ -423,27 +423,27 @@
 <verse eid="LUK 4:11"/><verse number="12" style="v" sid="LUK 4:12"/>यीशु ने उसको उत्तर दिया, <char style="wj" closed="true">“यह भी कहा गया है: ‘तू प्रभु अपने परमेश्वर की परीक्षा न करना।’”</char> <char style="bdit" closed="true">(व्यव. 6:16) </char>
 <verse eid="LUK 4:12"/><verse number="13" style="v" sid="LUK 4:13"/>जब शैतान सब परीक्षा कर चुका, <char style="it" closed="true">तब कुछ समय के लिये उसके पास से चला गया</char><note style="f" caller="+"> <char style="fr" closed="false">4:13 </char><char style="fq" closed="false">तब कुछ समय के लिये उसके पास से चला गया: </char><char style="ft" closed="false">एक बार के लिए। इससे यह प्रतीत होता है कि यीशु को “उसके बाद” शैतान के द्वारा प्रलोभन दिया गया।</char></note>।
 <verse eid="LUK 4:13"/></para>
-  <para style="s">गलील में सेवाकार्य
+  <para style="s" vid="LUK 4:13">गलील में सेवाकार्य
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 4:14"/>फिर यीशु पवित्र आत्मा की सामर्थ्य से भरा हुआ, गलील को लौटा, और उसकी चर्चा आस-पास के सारे देश में फैल गई।
 <verse eid="LUK 4:14"/><verse number="15" style="v" sid="LUK 4:15"/>और वह उन ही आराधनालयों में उपदेश करता रहा, और सब उसकी बड़ाई करते थे।
 <verse eid="LUK 4:15"/></para>
-  <para style="s">नासरत में यीशु अस्वीकृत
+  <para style="s" vid="LUK 4:15">नासरत में यीशु अस्वीकृत
 </para>
   <para style="p"><verse number="16" style="v" sid="LUK 4:16"/>और वह नासरत में आया; जहाँ उसका पालन-पोषण हुआ था; और अपनी रीति के अनुसार सब्त के दिन आराधनालय में जाकर पढ़ने के लिये खड़ा हुआ।
 <verse eid="LUK 4:16"/><verse number="17" style="v" sid="LUK 4:17"/><char style="it" closed="true">यशायाह भविष्यद्वक्ता की पुस्तक</char><note style="f" caller="+"> <char style="fr" closed="false">4:17 </char><char style="fq" closed="false">यशायाह भविष्यद्वक्ता की पुस्तक: </char><char style="ft" closed="false">यशायाह के भाग सम्मिलित थे।</char></note> उसे दी गई, और उसने पुस्तक खोलकर, वह जगह निकाली जहाँ यह लिखा था:
 <verse eid="LUK 4:17"/></para>
   <para style="q"><verse number="18" style="v" sid="LUK 4:18"/><char style="wj" closed="true">“प्रभु का आत्मा मुझ पर है,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">इसलिए कि उसने कंगालों को सुसमाचार</char>
+  <para style="q" vid="LUK 4:18"><char style="wj" closed="true">इसलिए कि उसने कंगालों को सुसमाचार</char>
 </para>
-  <para style="q"><char style="wj" closed="true">सुनाने के लिये मेरा अभिषेक किया है,</char>
+  <para style="q" vid="LUK 4:18"><char style="wj" closed="true">सुनाने के लिये मेरा अभिषेक किया है,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">और मुझे इसलिए भेजा है, कि बन्दियों को छुटकारे का</char>
+  <para style="q" vid="LUK 4:18"><char style="wj" closed="true">और मुझे इसलिए भेजा है, कि बन्दियों को छुटकारे का</char>
 </para>
-  <para style="q"><char style="wj" closed="true">और अंधों को दृष्टि पाने का सुसमाचार प्रचार करूँ और</char>
+  <para style="q" vid="LUK 4:18"><char style="wj" closed="true">और अंधों को दृष्टि पाने का सुसमाचार प्रचार करूँ और</char>
 </para>
-  <para style="q"><char style="wj" closed="true">कुचले हुओं को छुड़ाऊँ,</char> <char style="bdit" closed="true">(यशा. 58:6, यशा. 61:1,2) </char>
+  <para style="q" vid="LUK 4:18"><char style="wj" closed="true">कुचले हुओं को छुड़ाऊँ,</char> <char style="bdit" closed="true">(यशा. 58:6, यशा. 61:1,2) </char>
 <verse eid="LUK 4:18"/></para>
   <para style="q"><verse number="19" style="v" sid="LUK 4:19"/><char style="wj" closed="true">और</char> <char style="it" closed="true"><char style="wj" closed="true">प्रभु के प्रसन्न रहने के वर्ष<note style="f" caller="+"> <char style="fr" closed="false">4:19 </char><char style="fq" closed="false">प्रभु के प्रसन्न रहने के वर्ष: </char><char style="ft" closed="false">बन्दी दास और दासी की; भूमि और सम्पत्ति की; ऋण और दायित्वों से सामान्य छुटकारे का वर्ष; (लैव्य 25: 8)।</char></note></char></char> <char style="wj" closed="true">का प्रचार करूँ।”</char>
 <verse eid="LUK 4:19"/></para>
@@ -459,7 +459,7 @@
 <verse eid="LUK 4:28"/><verse number="29" style="v" sid="LUK 4:29"/>और उठकर उसे नगर से बाहर निकाला, और जिस पहाड़ पर उनका नगर बसा हुआ था, उसकी चोटी पर ले चले, कि उसे वहाँ से नीचे गिरा दें।
 <verse eid="LUK 4:29"/><verse number="30" style="v" sid="LUK 4:30"/>पर वह उनके बीच में से निकलकर चला गया।
 <verse eid="LUK 4:30"/></para>
-  <para style="s">अशुद्ध आत्मा को बाहर निकालना
+  <para style="s" vid="LUK 4:30">अशुद्ध आत्मा को बाहर निकालना
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 4:31"/>फिर वह गलील के कफरनहूम नगर में गया, और सब्त के दिन लोगों को उपदेश दे रहा था।
 <verse eid="LUK 4:31"/><verse number="32" style="v" sid="LUK 4:32"/>वे उसके उपदेश से चकित हो गए क्योंकि उसका वचन अधिकार सहित था।
@@ -469,7 +469,7 @@
 <verse eid="LUK 4:35"/><verse number="36" style="v" sid="LUK 4:36"/>इस पर सब को अचम्भा हुआ, और वे आपस में बातें करके कहने लगे, “यह कैसा वचन है? कि वह अधिकार और सामर्थ्य के साथ अशुद्ध आत्माओं को आज्ञा देता है, और वे निकल जाती हैं।”
 <verse eid="LUK 4:36"/><verse number="37" style="v" sid="LUK 4:37"/>अतः चारों ओर हर जगह उसकी चर्चा होने लगी।
 <verse eid="LUK 4:37"/></para>
-  <para style="s">पतरस की सास और अन्य लोगों को चंगा करना
+  <para style="s" vid="LUK 4:37">पतरस की सास और अन्य लोगों को चंगा करना
 </para>
   <para style="p"><verse number="38" style="v" sid="LUK 4:38"/>वह आराधनालय में से उठकर शमौन के घर में गया और शमौन की सास को तेज बुखार था, और उन्होंने उसके लिये उससे विनती की।
 <verse eid="LUK 4:38"/><verse number="39" style="v" sid="LUK 4:39"/>उसने उसके निकट खड़े होकर ज्वर को डाँटा और ज्वर उतर गया और वह तुरन्त उठकर उनकी सेवा-टहल करने लगी।
@@ -477,13 +477,13 @@
   <para style="p"><verse number="40" style="v" sid="LUK 4:40"/>सूरज डूबते समय जिन-जिनके यहाँ लोग नाना प्रकार की बीमारियों में पड़े हुए थे, वे सब उन्हें उसके पास ले आएँ, और उसने एक-एक पर हाथ रखकर उन्हें चंगा किया।
 <verse eid="LUK 4:40"/><verse number="41" style="v" sid="LUK 4:41"/>और दुष्टात्मा चिल्लाती और यह कहती हुई, “तू परमेश्वर का पुत्र है,” बहुतों में से निकल गई पर वह उन्हें डाँटता और बोलने नहीं देता था, क्योंकि वे जानती थी, कि यह मसीह है।
 <verse eid="LUK 4:41"/></para>
-  <para style="s">गलील में प्रचार
+  <para style="s" vid="LUK 4:41">गलील में प्रचार
 </para>
   <para style="p"><verse number="42" style="v" sid="LUK 4:42"/>जब दिन हुआ तो वह निकलकर एक एकांत स्थान में गया, और बड़ी भीड़ उसे ढूँढ़ती हुई उसके पास आई, और उसे रोकने लगी, कि हमारे पास से न जा।
 <verse eid="LUK 4:42"/><verse number="43" style="v" sid="LUK 4:43"/>परन्तु उसने उनसे कहा, <char style="wj" closed="true">“मुझे और नगरों में भी परमेश्वर के राज्य का सुसमाचार सुनाना अवश्य है, क्योंकि मैं इसलिए भेजा गया हूँ।”</char>
 <verse eid="LUK 4:43"/></para>
   <para style="p"><verse number="44" style="v" sid="LUK 4:44"/>और वह गलील के आराधनालयों में प्रचार करता रहा।
-<verse eid="LUK 4:44"/><verse eid="LUK 4:44"/></para>
+<verse eid="LUK 4:44"/></para>
   <chapter eid="LUK 4"/>
   <chapter number="5" style="c" sid="LUK 5"/>
   <para style="s">यीशु का प्रथम चेला
@@ -500,7 +500,7 @@
 <verse eid="LUK 5:9"/><verse number="10" style="v" sid="LUK 5:10"/>और वैसे ही जब्दी के पुत्र याकूब और यूहन्ना को भी, जो शमौन के सहभागी थे, अचम्भा हुआ तब यीशु ने शमौन से कहा, <char style="wj" closed="true">“मत डर, अब से तू मनुष्यों को जीविता पकड़ा करेगा।”</char>
 <verse eid="LUK 5:10"/><verse number="11" style="v" sid="LUK 5:11"/>और वे नावों को किनारे पर ले आए और सब कुछ छोड़कर उसके पीछे हो लिए।
 <verse eid="LUK 5:11"/></para>
-  <para style="s">कोढ़ी का शुद्ध किया जाना
+  <para style="s" vid="LUK 5:11">कोढ़ी का शुद्ध किया जाना
 </para>
   <para style="p"><verse number="12" style="v" sid="LUK 5:12"/>जब वह किसी नगर में था, तो वहाँ कोढ़ से भरा हुआ एक मनुष्य आया, और वह यीशु को देखकर मुँह के बल गिरा, और विनती की, “हे प्रभु यदि तू चाहे तो मुझे शुद्ध कर सकता है।”
 <verse eid="LUK 5:12"/><verse number="13" style="v" sid="LUK 5:13"/>उसने हाथ बढ़ाकर उसे छुआ और कहा, <char style="wj" closed="true">“मैं चाहता हूँ, तू शुद्ध हो जा।”</char> और उसका कोढ़ तुरन्त जाता रहा।
@@ -508,7 +508,7 @@
 <verse eid="LUK 5:14"/><verse number="15" style="v" sid="LUK 5:15"/>परन्तु उसकी चर्चा और भी फैलती गई, और बड़ी भीड़ उसकी सुनने के लिये और अपनी बीमारियों से चंगे होने के लिये इकट्ठी हुई।
 <verse eid="LUK 5:15"/><verse number="16" style="v" sid="LUK 5:16"/>परन्तु वह निर्जन स्थानों में अलग जाकर प्रार्थना किया करता था।
 <verse eid="LUK 5:16"/></para>
-  <para style="s">यीशु द्वारा लकवा के रोगी को चंगा करना
+  <para style="s" vid="LUK 5:16">यीशु द्वारा लकवा के रोगी को चंगा करना
 </para>
   <para style="p"><verse number="17" style="v" sid="LUK 5:17"/>और एक दिन ऐसा हुआ कि वह उपदेश दे रहा था, और फरीसी और व्यवस्थापक वहाँ बैठे हुए थे, जो गलील और यहूदिया के हर एक गाँव से, और यरूशलेम से आए थे; और चंगा करने के लिये प्रभु की सामर्थ्य उसके साथ थी।
 <verse eid="LUK 5:17"/><verse number="18" style="v" sid="LUK 5:18"/>और देखो कई लोग एक मनुष्य को जो लकवे का रोगी था, खाट पर लाए, और वे उसे भीतर ले जाने और यीशु के सामने रखने का उपाय ढूँढ़ रहे थे।
@@ -521,17 +521,17 @@
 <verse eid="LUK 5:24"/><verse number="25" style="v" sid="LUK 5:25"/>वह तुरन्त उनके सामने उठा, और जिस पर वह पड़ा था उसे उठाकर, परमेश्वर की बड़ाई करता हुआ अपने घर चला गया।
 <verse eid="LUK 5:25"/><verse number="26" style="v" sid="LUK 5:26"/>तब सब चकित हुए और परमेश्वर की बड़ाई करने लगे, और बहुत डरकर कहने लगे, “आज हमने अनोखी बातें देखी हैं।”
 <verse eid="LUK 5:26"/></para>
-  <para style="s">मत्ती का बुलाया जाना
+  <para style="s" vid="LUK 5:26">मत्ती का बुलाया जाना
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 5:27"/>और इसके बाद वह बाहर गया, और लेवी नाम एक चुंगी लेनेवाले को चुंगी की चौकी पर बैठे देखा, और उससे कहा, <char style="wj" closed="true">“मेरे पीछे हो ले।”</char>
 <verse eid="LUK 5:27"/><verse number="28" style="v" sid="LUK 5:28"/>तब वह सब कुछ छोड़कर उठा, और उसके पीछे हो लिया।
 <verse eid="LUK 5:28"/></para>
-  <para style="s">पापियों के साथ खाना
+  <para style="s" vid="LUK 5:28">पापियों के साथ खाना
 </para>
   <para style="p"><verse number="29" style="v" sid="LUK 5:29"/>और लेवी ने अपने घर में उसके लिये एक <char style="it" closed="true">बड़ा भोज</char><note style="f" caller="+"> <char style="fr" closed="false">5:29 </char><char style="fq" closed="false">बड़ा भोज: </char><char style="ft" closed="false">स्पष्ट रूप से यह भोज यीशु के लिए किया गया था और बहुत से कर वसूल करनेवालों के द्वारा भाग लिया गया था, मत्ती उन्हें प्रभु के साथ मिलाने और उन्हें अच्छा करने के उद्देश्य से एक साथ लाया था।</char></note> दिया; और चुंगी लेनेवालों की और अन्य लोगों की जो उसके साथ भोजन करने बैठे थे एक बड़ी भीड़ थी।
 <verse eid="LUK 5:29"/><verse number="30" style="v" sid="LUK 5:30"/>और फरीसी और उनके शास्त्री उसके चेलों से यह कहकर कुड़कुड़ाने लगे, “तुम चुंगी लेनेवालों और पापियों के साथ क्यों खाते-पीते हो?”
 <verse eid="LUK 5:30"/></para>
-  <para style="s">उपवास पर यीशु का मत
+  <para style="s" vid="LUK 5:30">उपवास पर यीशु का मत
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 5:31"/>यीशु ने उनको उत्तर दिया, <char style="wj" closed="true">“वैद्य भले चंगों के लिये नहीं, परन्तु बीमारों के लिये अवश्य है।</char>
 <verse eid="LUK 5:31"/><verse number="32" style="v" sid="LUK 5:32"/><char style="wj" closed="true">मैं धर्मियों को नहीं, परन्तु पापियों को मन फिराने के लिये बुलाने आया हूँ।”</char>
@@ -543,7 +543,7 @@
 <verse eid="LUK 5:36"/><verse number="37" style="v" sid="LUK 5:37"/><char style="wj" closed="true">और कोई नया दाखरस पुरानी मशकों में नहीं भरता, नहीं तो नया दाखरस मशकों को फाड़कर बह जाएगा, और मशकें भी नाश हो जाएँगी।</char>
 <verse eid="LUK 5:37"/><verse number="38" style="v" sid="LUK 5:38"/><char style="wj" closed="true">परन्तु नया दाखरस नई मशकों में भरना चाहिये।</char>
 <verse eid="LUK 5:38"/><verse number="39" style="v" sid="LUK 5:39"/><char style="wj" closed="true">कोई मनुष्य पुराना दाखरस पीकर नया नहीं चाहता क्योंकि वह कहता है, कि पुराना ही अच्छा है।”</char>
-<verse eid="LUK 5:39"/><verse eid="LUK 5:39"/></para>
+<verse eid="LUK 5:39"/></para>
   <chapter eid="LUK 5"/>
   <chapter number="6" style="c" sid="LUK 6"/>
   <para style="s">यीशु सब्त का प्रभु
@@ -554,7 +554,7 @@
 <verse eid="LUK 6:3"/><verse number="4" style="v" sid="LUK 6:4"/><char style="wj" closed="true">वह कैसे परमेश्वर के घर में गया, और भेंट की रोटियाँ लेकर खाई, जिन्हें खाना याजकों को छोड़ और किसी को उचित नहीं, और अपने साथियों को भी दी?”</char> <char style="bdit" closed="true">(लैव्य. 24:5-9, 1 शमू. 21:6) </char>
 <verse eid="LUK 6:4"/><verse number="5" style="v" sid="LUK 6:5"/>और उसने उनसे कहा, <char style="wj" closed="true">“मनुष्य का पुत्र सब्त के दिन का भी प्रभु है।”</char>
 <verse eid="LUK 6:5"/></para>
-  <para style="s">सब्त के दिन रोगी का अच्छा किया जाना
+  <para style="s" vid="LUK 6:5">सब्त के दिन रोगी का अच्छा किया जाना
 </para>
   <para style="p"><verse number="6" style="v" sid="LUK 6:6"/>और ऐसा हुआ कि किसी और सब्त के दिन को वह आराधनालय में जाकर उपदेश करने लगा; और वहाँ एक मनुष्य था, जिसका दाहिना हाथ सूखा था।
 <verse eid="LUK 6:6"/><verse number="7" style="v" sid="LUK 6:7"/>शास्त्री और फरीसी उस पर दोष लगाने का अवसर पाने के लिये उसकी ताक में थे, कि देखें कि वह सब्त के दिन चंगा करता है कि नहीं।
@@ -563,7 +563,7 @@
 <verse eid="LUK 6:9"/><verse number="10" style="v" sid="LUK 6:10"/>और उसने चारों ओर उन सभी को देखकर उस मनुष्य से कहा, <char style="wj" closed="true">“अपना हाथ बढ़ा।”</char> उसने ऐसा ही किया, और उसका हाथ फिर चंगा हो गया।
 <verse eid="LUK 6:10"/><verse number="11" style="v" sid="LUK 6:11"/>परन्तु वे आपे से बाहर होकर आपस में विवाद करने लगे कि हम यीशु के साथ क्या करें?
 <verse eid="LUK 6:11"/></para>
-  <para style="s">बारह प्रेरित
+  <para style="s" vid="LUK 6:11">बारह प्रेरित
 </para>
   <para style="p"><verse number="12" style="v" sid="LUK 6:12"/>और उन दिनों में वह पहाड़ पर प्रार्थना करने को निकला, और परमेश्वर से प्रार्थना करने में सारी रात बिताई।
 <verse eid="LUK 6:12"/><verse number="13" style="v" sid="LUK 6:13"/>जब दिन हुआ, तो उसने अपने चेलों को बुलाकर उनमें से बारह चुन लिए, और उनको प्रेरित कहा।
@@ -571,57 +571,57 @@
 <verse eid="LUK 6:14"/><verse number="15" style="v" sid="LUK 6:15"/>और मत्ती, और थोमा, और हलफईस का पुत्र याकूब, और शमौन जो जेलोतेस कहलाता है,
 <verse eid="LUK 6:15"/><verse number="16" style="v" sid="LUK 6:16"/>और याकूब का बेटा यहूदा, और यहूदा इस्करियोती, जो उसका पकड़वानेवाला बना।
 <verse eid="LUK 6:16"/></para>
-  <para style="s">यीशु का लोगों को उपदेश देना और चंगा करना
+  <para style="s" vid="LUK 6:16">यीशु का लोगों को उपदेश देना और चंगा करना
 </para>
   <para style="p"><verse number="17" style="v" sid="LUK 6:17"/>तब वह उनके साथ उतरकर चौरस जगह में खड़ा हुआ, और उसके चेलों की बड़ी भीड़, और सारे यहूदिया, और यरूशलेम, और सोर और सीदोन के समुद्र के किनारे से बहुत लोग,
 <verse eid="LUK 6:17"/><verse number="18" style="v" sid="LUK 6:18"/>जो उसकी सुनने और अपनी बीमारियों से चंगा होने के लिये उसके पास आए थे, वहाँ थे। और अशुद्ध आत्माओं के सताए हुए लोग भी अच्छे किए जाते थे।
 <verse eid="LUK 6:18"/><verse number="19" style="v" sid="LUK 6:19"/>और सब उसे छूना चाहते थे, क्योंकि उसमें से सामर्थ्य निकलकर सब को चंगा करती थी।
 <verse eid="LUK 6:19"/></para>
-  <para style="s">आशीष के वचन
+  <para style="s" vid="LUK 6:19">आशीष के वचन
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 6:20"/>तब उसने अपने चेलों की ओर देखकर कहा,
 </para>
-  <para style="q"><char style="wj" closed="true">“धन्य हो तुम, जो दीन हो,</char>
+  <para style="q" vid="LUK 6:20"><char style="wj" closed="true">“धन्य हो तुम, जो दीन हो,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि परमेश्वर का राज्य तुम्हारा है।</char>
+  <para style="q" vid="LUK 6:20"><char style="wj" closed="true">क्योंकि परमेश्वर का राज्य तुम्हारा है।</char>
 <verse eid="LUK 6:20"/></para>
   <para style="q"><verse number="21" style="v" sid="LUK 6:21"/><char style="wj" closed="true">“धन्य हो तुम, जो अब भूखे हो;</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि तृप्त किए जाओगे।</char>
+  <para style="q" vid="LUK 6:21"><char style="wj" closed="true">क्योंकि तृप्त किए जाओगे।</char>
 </para>
-  <para style="q"><char style="wj" closed="true">“धन्य हो तुम, जो अब रोते हो,</char>
+  <para style="q" vid="LUK 6:21"><char style="wj" closed="true">“धन्य हो तुम, जो अब रोते हो,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि हँसोगे।</char> <char style="bdit" closed="true">(मत्ती 5:4,5, भज. 126:5,6) </char>
+  <para style="q" vid="LUK 6:21"><char style="wj" closed="true">क्योंकि हँसोगे।</char> <char style="bdit" closed="true">(मत्ती 5:4,5, भज. 126:5,6) </char>
 <verse eid="LUK 6:21"/></para>
   <para style="q"><verse number="22" style="v" sid="LUK 6:22"/><char style="wj" closed="true">“धन्य हो तुम, जब मनुष्य के पुत्र के </char>
 </para>
-  <para style="q"><char style="wj" closed="true">कारण लोग तुम से बैर करेंगे,</char>
+  <para style="q" vid="LUK 6:22"><char style="wj" closed="true">कारण लोग तुम से बैर करेंगे,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">और तुम्हें निकाल देंगे, और तुम्हारी निन्दा करेंगे,</char>
+  <para style="q" vid="LUK 6:22"><char style="wj" closed="true">और तुम्हें निकाल देंगे, और तुम्हारी निन्दा करेंगे,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">और तुम्हारा नाम बुरा जानकर काट देंगे।</char>
+  <para style="q" vid="LUK 6:22"><char style="wj" closed="true">और तुम्हारा नाम बुरा जानकर काट देंगे।</char>
 <verse eid="LUK 6:22"/></para>
   <para style="p"><verse number="23" style="v" sid="LUK 6:23"/><char style="wj" closed="true">“उस दिन आनन्दित होकर उछलना, क्योंकि देखो, तुम्हारे लिये स्वर्ग में बड़ा प्रतिफल है। उनके पूर्वज भविष्यद्वक्ताओं के साथ भी वैसा ही किया करते थे।</char>
 <verse eid="LUK 6:23"/></para>
-  <para style="s">शोक वचन
+  <para style="s" vid="LUK 6:23">शोक वचन
 </para>
   <para style="q"><verse number="24" style="v" sid="LUK 6:24"/><char style="wj" closed="true">“परन्तु हाय तुम पर जो धनवान हो,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि तुम अपनी शान्ति पा चुके।</char>
+  <para style="q" vid="LUK 6:24"><char style="wj" closed="true">क्योंकि तुम अपनी शान्ति पा चुके।</char>
 <verse eid="LUK 6:24"/></para>
   <para style="q"><verse number="25" style="v" sid="LUK 6:25"/><char style="wj" closed="true">“हाय तुम पर जो अब तृप्त हो,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि भूखे होंगे।</char>
+  <para style="q" vid="LUK 6:25"><char style="wj" closed="true">क्योंकि भूखे होंगे।</char>
 </para>
-  <para style="q"><char style="wj" closed="true">“हाय, तुम पर; जो अब हँसते हो,</char>
+  <para style="q" vid="LUK 6:25"><char style="wj" closed="true">“हाय, तुम पर; जो अब हँसते हो,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि शोक करोगे और रोओगे।</char>
+  <para style="q" vid="LUK 6:25"><char style="wj" closed="true">क्योंकि शोक करोगे और रोओगे।</char>
 <verse eid="LUK 6:25"/></para>
   <para style="q"><verse number="26" style="v" sid="LUK 6:26"/><char style="wj" closed="true">“हाय, तुम पर जब सब मनुष्य तुम्हें भला कहें,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि उनके पूर्वज झूठे भविष्यद्वक्ताओं के साथ भी ऐसा ही किया करते थे।</char>
+  <para style="q" vid="LUK 6:26"><char style="wj" closed="true">क्योंकि उनके पूर्वज झूठे भविष्यद्वक्ताओं के साथ भी ऐसा ही किया करते थे।</char>
 <verse eid="LUK 6:26"/></para>
-  <para style="s">शत्रु से भी प्रेम करना
+  <para style="s" vid="LUK 6:26">शत्रु से भी प्रेम करना
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 6:27"/><char style="wj" closed="true">“परन्तु मैं तुम सुननेवालों से कहता हूँ, कि</char> <char style="it" closed="true"><char style="wj" closed="true">अपने शत्रुओं से प्रेम रखो; जो तुम से बैर करें, उनका भला करो<note style="f" caller="+"> <char style="fr" closed="false">6:27 </char><char style="fq" closed="false">अपने शत्रुओं से प्रेम रखो; .... उनका भला करो: </char><char style="ft" closed="false">जो लोग तुम से नफरत करते है, उनसे नफरत नहीं लेकिन इसके विपरीत हमें उनसे सब प्रकार की भलाई करनी चाहिए।</char></note></char></char><char style="wj" closed="true">।</char>
 <verse eid="LUK 6:27"/><verse number="28" style="v" sid="LUK 6:28"/><char style="wj" closed="true">जो तुम्हें श्राप दें, उनको आशीष दो; जो तुम्हारा अपमान करें, उनके लिये प्रार्थना करो।</char>
@@ -635,7 +635,7 @@
 <verse eid="LUK 6:34"/><verse number="35" style="v" sid="LUK 6:35"/><char style="wj" closed="true">वरन् अपने शत्रुओं से प्रेम रखो, और भलाई करो, और फिर पाने की आस न रखकर उधार दो; और तुम्हारे लिये बड़ा फल होगा; और तुम परमप्रधान के सन्तान ठहरोगे, क्योंकि वह उन पर जो धन्यवाद नहीं करते और बुरों पर भी कृपालु है।</char> <char style="bdit" closed="true">(लैव्य. 25:35,36, मत्ती 5:44,45) </char>
 <verse eid="LUK 6:35"/><verse number="36" style="v" sid="LUK 6:36"/><char style="wj" closed="true">जैसा तुम्हारा पिता दयावन्त है, वैसे ही तुम भी दयावन्त बनो।</char>
 <verse eid="LUK 6:36"/></para>
-  <para style="s">दोष मत लगाओ
+  <para style="s" vid="LUK 6:36">दोष मत लगाओ
 </para>
   <para style="p"><verse number="37" style="v" sid="LUK 6:37"/><char style="wj" closed="true">“दोष मत लगाओ; तो तुम पर भी दोष नहीं लगाया जाएगा: दोषी न ठहराओ, तो तुम भी दोषी नहीं ठहराए जाओगे: क्षमा करो, तो तुम्हें भी क्षमा किया जाएगा।</char>
 <verse eid="LUK 6:37"/><verse number="38" style="v" sid="LUK 6:38"/><char style="wj" closed="true">दिया करो, तो तुम्हें भी दिया जाएगा: लोग पूरा नाप दबा-दबाकर और हिला-हिलाकर और उभरता हुआ तुम्हारी गोद में डालेंगे, क्योंकि जिस नाप से तुम नापते हो, उसी से तुम्हारे लिये भी नापा जाएगा।”</char>
@@ -645,19 +645,19 @@
 <verse eid="LUK 6:40"/><verse number="41" style="v" sid="LUK 6:41"/><char style="wj" closed="true">तू अपने भाई की आँख के तिनके को क्यों देखता है, और अपनी ही आँख का लट्ठा तुझे नहीं सूझता?</char>
 <verse eid="LUK 6:41"/><verse number="42" style="v" sid="LUK 6:42"/><char style="wj" closed="true">और जब तू अपनी ही आँख का लट्ठा नहीं देखता, तो अपने भाई से कैसे कह सकता है, ‘हे भाई, ठहर जा तेरी आँख से तिनके को निकाल दूँ?’ हे</char> <char style="it" closed="true"><char style="wj" closed="true">कपटी,<note style="f" caller="+"> <char style="fr" closed="false">6:42 </char><char style="fq" closed="false">कपटी: </char><char style="ft" closed="false">मत्ती 6:2 की टिप्पणी देखें</char></note></char></char> <char style="wj" closed="true">पहले अपनी आँख से लट्ठा निकाल, तब जो तिनका तेरे भाई की आँख में है, भली भाँति देखकर निकाल सकेगा।</char>
 <verse eid="LUK 6:42"/></para>
-  <para style="s">पेड़ की पहचान फल से
+  <para style="s" vid="LUK 6:42">पेड़ की पहचान फल से
 </para>
   <para style="p"><verse number="43" style="v" sid="LUK 6:43"/><char style="wj" closed="true">“कोई अच्छा पेड़ नहीं, जो निकम्मा फल लाए, और न तो कोई निकम्मा पेड़ है, जो अच्छा फल लाए।</char>
 <verse eid="LUK 6:43"/><verse number="44" style="v" sid="LUK 6:44"/><char style="wj" closed="true">हर एक पेड़ अपने फल से पहचाना जाता है; क्योंकि लोग झाड़ियों से अंजीर नहीं तोड़ते, और न झड़बेरी से अंगूर।</char>
 <verse eid="LUK 6:44"/><verse number="45" style="v" sid="LUK 6:45"/><char style="wj" closed="true">भला मनुष्य अपने मन के भले भण्डार से भली बातें निकालता है; और बुरा मनुष्य अपने मन के बुरे भण्डार से बुरी बातें निकालता है; क्योंकि जो मन में भरा है वही उसके मुँह पर आता है।</char>
 <verse eid="LUK 6:45"/></para>
-  <para style="s">घर बनानेवाले दो प्रकार के मनुष्य
+  <para style="s" vid="LUK 6:45">घर बनानेवाले दो प्रकार के मनुष्य
 </para>
   <para style="p"><verse number="46" style="v" sid="LUK 6:46"/><char style="wj" closed="true">“जब तुम मेरा कहना नहीं मानते, तो क्यों मुझे ‘हे प्रभु, हे प्रभु,’ कहते हो?</char> <char style="bdit" closed="true">(मला. 1:6) </char>
 <verse eid="LUK 6:46"/><verse number="47" style="v" sid="LUK 6:47"/><char style="wj" closed="true">जो कोई मेरे पास आता है, और मेरी बातें सुनकर उन्हें मानता है, मैं तुम्हें बताता हूँ कि वह किसके समान है?</char>
 <verse eid="LUK 6:47"/><verse number="48" style="v" sid="LUK 6:48"/><char style="wj" closed="true">वह उस मनुष्य के समान है, जिसने घर बनाते समय भूमि गहरी खोदकर चट्टान में नींव डाली, और जब बाढ़ आई तो धारा उस घर पर लगी, परन्तु उसे हिला न सकी; क्योंकि वह पक्का बना था।</char>
 <verse eid="LUK 6:48"/><verse number="49" style="v" sid="LUK 6:49"/><char style="wj" closed="true">परन्तु जो सुनकर नहीं मानता, वह उस मनुष्य के समान है, जिसने मिट्टी पर बिना नींव का घर बनाया। जब उस पर धारा लगी, तो वह तुरन्त गिर पड़ा, और वह गिरकर सत्यानाश हो गया।”</char>
-<verse eid="LUK 6:49"/><verse eid="LUK 6:49"/></para>
+<verse eid="LUK 6:49"/></para>
   <chapter eid="LUK 6"/>
   <chapter number="7" style="c" sid="LUK 7"/>
   <para style="s">सूबेदार के विश्वास पर यीशु का अचम्भित होना
@@ -673,7 +673,7 @@
 <verse eid="LUK 7:8"/><verse number="9" style="v" sid="LUK 7:9"/>यह सुनकर यीशु ने अचम्भा किया, और उसने मुँह फेरकर उस भीड़ से जो उसके पीछे आ रही थी कहा, <char style="wj" closed="true">“मैं तुम से कहता हूँ, कि मैंने इस्राएल में भी ऐसा विश्वास नहीं पाया।”</char>
 <verse eid="LUK 7:9"/><verse number="10" style="v" sid="LUK 7:10"/>और भेजे हुए लोगों ने घर लौटकर, उस दास को चंगा पाया।
 <verse eid="LUK 7:10"/></para>
-  <para style="s">मृतक को जीवन-दान
+  <para style="s" vid="LUK 7:10">मृतक को जीवन-दान
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 7:11"/>थोड़े दिन के बाद वह <char style="it" closed="true">नाईन</char><note style="f" caller="+"> <char style="fr" closed="false">7:11 </char><char style="fq" closed="false">नाईन: </char><char style="ft" closed="false">यह नगर गलील में था, यह ताबोर पहाड़ी की दक्षिण से लगभग दो मील की दूरी पर, और कफरनहूम से ज्यादा दूर नहीं था।</char></note> नाम के एक नगर को गया, और उसके चेले, और बड़ी भीड़ उसके साथ जा रही थी।
 <verse eid="LUK 7:11"/><verse number="12" style="v" sid="LUK 7:12"/>जब वह नगर के फाटक के पास पहुँचा, तो देखो, लोग एक मुर्दे को बाहर लिए जा रहे थे; जो अपनी माँ का एकलौता पुत्र था, और वह विधवा थी: और नगर के बहुत से लोग उसके साथ थे।
@@ -683,7 +683,7 @@
 <verse eid="LUK 7:15"/><verse number="16" style="v" sid="LUK 7:16"/><char style="it" closed="true">इससे सब पर भय छा गया</char><note style="f" caller="+"> <char style="fr" closed="false">7:16 </char><char style="fq" closed="false">इससे सब पर भय छा गया: </char><char style="ft" closed="false">एक “भय” या गंभीरता उसकी उपस्थिति से जिसे मरे हुओं को जीवित करने की सामर्थ्य थी।</char></note>; और वे परमेश्वर की बड़ाई करके कहने लगे, “हमारे बीच में एक बड़ा भविष्यद्वक्ता उठा है, और परमेश्वर ने अपने लोगों पर कृपादृष्टि की है।”
 <verse eid="LUK 7:16"/><verse number="17" style="v" sid="LUK 7:17"/>और उसके विषय में यह बात सारे यहूदिया और आस-पास के सारे देश में फैल गई।
 <verse eid="LUK 7:17"/></para>
-  <para style="s">यूहन्ना बपतिस्मा देनेवाले का प्रश्न
+  <para style="s" vid="LUK 7:17">यूहन्ना बपतिस्मा देनेवाले का प्रश्न
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 7:18"/>और यूहन्ना को उसके चेलों ने इन सब बातों का समाचार दिया।
 <verse eid="LUK 7:18"/><verse number="19" style="v" sid="LUK 7:19"/>तब यूहन्ना ने अपने चेलों में से दो को बुलाकर प्रभु के पास यह पूछने के लिये भेजा, “क्या आनेवाला तू ही है, या हम किसी और दूसरे की प्रतीक्षा करे?”
@@ -697,9 +697,9 @@
 <verse eid="LUK 7:25"/><verse number="26" style="v" sid="LUK 7:26"/><char style="wj" closed="true">तो फिर क्या देखने गए थे? क्या किसी भविष्यद्वक्ता को? हाँ, मैं तुम से कहता हूँ, वरन् भविष्यद्वक्ता से भी बड़े को।</char>
 <verse eid="LUK 7:26"/><verse number="27" style="v" sid="LUK 7:27"/><char style="wj" closed="true">यह वही है, जिसके विषय में लिखा है:</char>
 </para>
-  <para style="q"><char style="wj" closed="true">‘देख, मैं अपने दूत को तेरे आगे-आगे भेजता हूँ,</char>
+  <para style="q" vid="LUK 7:27"><char style="wj" closed="true">‘देख, मैं अपने दूत को तेरे आगे-आगे भेजता हूँ,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">जो तेरे आगे मार्ग सीधा करेगा।’</char> <char style="bdit" closed="true">(मला. 3:1, यशा. 40:3) </char>
+  <para style="q" vid="LUK 7:27"><char style="wj" closed="true">जो तेरे आगे मार्ग सीधा करेगा।’</char> <char style="bdit" closed="true">(मला. 3:1, यशा. 40:3) </char>
 <verse eid="LUK 7:27"/></para>
   <para style="p"><verse number="28" style="v" sid="LUK 7:28"/><char style="wj" closed="true">“मैं तुम से कहता हूँ, कि जो स्त्रियों से जन्मे हैं, उनमें से यूहन्ना से बड़ा कोई नहीं पर जो परमेश्वर के राज्य में छोटे से छोटा है, वह उससे भी बड़ा है।”</char>
 <verse eid="LUK 7:28"/><verse number="29" style="v" sid="LUK 7:29"/>और सब साधारण लोगों ने सुनकर और चुंगी लेनेवालों ने भी यूहन्ना का बपतिस्मा लेकर परमेश्वर को सच्चा मान लिया।
@@ -711,7 +711,7 @@
 <verse eid="LUK 7:33"/><verse number="34" style="v" sid="LUK 7:34"/><char style="wj" closed="true">मनुष्य का पुत्र खाता-पीता आया है; और तुम कहते हो, ‘देखो, पेटू और पियक्कड़ मनुष्य, चुंगी लेनेवालों का और पापियों का मित्र।’</char>
 <verse eid="LUK 7:34"/><verse number="35" style="v" sid="LUK 7:35"/><char style="wj" closed="true">पर ज्ञान अपनी सब सन्तानों से सच्चा ठहराया गया है।”</char>
 <verse eid="LUK 7:35"/></para>
-  <para style="s">शमौन फरीसी के घर पापिन स्त्री को क्षमादान
+  <para style="s" vid="LUK 7:35">शमौन फरीसी के घर पापिन स्त्री को क्षमादान
 </para>
   <para style="p"><verse number="36" style="v" sid="LUK 7:36"/>फिर किसी फरीसी ने उससे विनती की, कि मेरे साथ भोजन कर; अतः वह उस फरीसी के घर में जाकर भोजन करने बैठा।
 <verse eid="LUK 7:36"/><verse number="37" style="v" sid="LUK 7:37"/>वहाँ उस नगर की एक पापिनी स्त्री यह जानकर कि वह फरीसी के घर में भोजन करने बैठा है, संगमरमर के पात्र में इत्र लाई।
@@ -728,7 +728,7 @@
 <verse eid="LUK 7:47"/><verse number="48" style="v" sid="LUK 7:48"/>और उसने स्त्री से कहा, <char style="wj" closed="true">“तेरे पाप क्षमा हुए।”</char>
 <verse eid="LUK 7:48"/><verse number="49" style="v" sid="LUK 7:49"/>तब जो लोग उसके साथ भोजन करने बैठे थे, वे अपने-अपने मन में सोचने लगे, “यह कौन है जो पापों को भी क्षमा करता है?”
 <verse eid="LUK 7:49"/><verse number="50" style="v" sid="LUK 7:50"/>पर उसने स्त्री से कहा, <char style="wj" closed="true">“तेरे विश्वास ने तुझे बचा लिया है, कुशल से चली जा।”</char>
-<verse eid="LUK 7:50"/><verse eid="LUK 7:50"/></para>
+<verse eid="LUK 7:50"/></para>
   <chapter eid="LUK 7"/>
   <chapter number="8" style="c" sid="LUK 8"/>
   <para style="s">यीशु की शिष्याएँ
@@ -737,7 +737,7 @@
 <verse eid="LUK 8:1"/><verse number="2" style="v" sid="LUK 8:2"/>और कुछ स्त्रियाँ भी जो दुष्टात्माओं से और बीमारियों से छुड़ाई गई थीं, और वे यह हैं <char style="it" closed="true">मरियम जो मगदलीनी कहलाती थी</char><note style="f" caller="+"> <char style="fr" closed="false">8:2 </char><char style="fq" closed="false">मरियम जो मगदलीनी कहलाती थी: </char><char style="ft" closed="false">उसके निवास के स्थान “मगदुला” के कारण ऐसे बुलाया जाता था। यह दक्षिण कफरनहूम के, गलील की झील पर स्थित था।</char></note>, जिसमें से सात दुष्टात्माएँ निकली थीं,
 <verse eid="LUK 8:2"/><verse number="3" style="v" sid="LUK 8:3"/>और हेरोदेस के भण्डारी खुज़ा की पत्नी योअन्ना और सूसन्नाह और बहुत सी और स्त्रियाँ, ये तो अपनी सम्पत्ति से उसकी सेवा करती थीं।
 <verse eid="LUK 8:3"/></para>
-  <para style="s">बीज बोनेवाले का दृष्टान्त
+  <para style="s" vid="LUK 8:3">बीज बोनेवाले का दृष्टान्त
 </para>
   <para style="p"><verse number="4" style="v" sid="LUK 8:4"/>जब बड़ी भीड़ इकट्ठी हुई, और नगर-नगर के लोग उसके पास चले आते थे, तो उसने दृष्टान्त में कहा:
 <verse eid="LUK 8:4"/><verse number="5" style="v" sid="LUK 8:5"/><char style="wj" closed="true">“एक बोनेवाला बीज बोने निकला: बोते हुए कुछ मार्ग के किनारे गिरा, और रौंदा गया, और आकाश के पक्षियों ने उसे चुग लिया।</char>
@@ -745,16 +745,16 @@
 <verse eid="LUK 8:6"/><verse number="7" style="v" sid="LUK 8:7"/><char style="wj" closed="true">कुछ झाड़ियों के बीच में गिरा, और झाड़ियों ने साथ-साथ बढ़कर उसे दबा लिया।</char>
 <verse eid="LUK 8:7"/><verse number="8" style="v" sid="LUK 8:8"/><char style="wj" closed="true">और कुछ अच्छी भूमि पर गिरा, और उगकर सौ गुणा फल लाया।”</char> यह कहकर उसने ऊँचे शब्द से कहा, <char style="wj" closed="true">“जिसके सुनने के कान हों वह सुन लें।”</char>
 <verse eid="LUK 8:8"/></para>
-  <para style="s">दृष्टान्तों का उद्देश्य
+  <para style="s" vid="LUK 8:8">दृष्टान्तों का उद्देश्य
 </para>
   <para style="p"><verse number="9" style="v" sid="LUK 8:9"/>उसके चेलों ने उससे पूछा, “इस दृष्टान्त का अर्थ क्या है?”
 <verse eid="LUK 8:9"/><verse number="10" style="v" sid="LUK 8:10"/>उसने कहा, <char style="wj" closed="true">“तुम को परमेश्वर के राज्य के भेदों की समझ दी गई है, पर औरों को दृष्टान्तों में सुनाया जाता है, इसलिए कि</char>
 </para>
-  <para style="q"><char style="wj" closed="true">‘वे देखते हुए भी न देखें, </char>
+  <para style="q" vid="LUK 8:10"><char style="wj" closed="true">‘वे देखते हुए भी न देखें, </char>
 </para>
-  <para style="q"><char style="wj" closed="true">और सुनते हुए भी न समझें।’</char> <char style="bdit" closed="true">(मत्ती 4:11, यशा. 6:9,10) </char>
+  <para style="q" vid="LUK 8:10"><char style="wj" closed="true">और सुनते हुए भी न समझें।’</char> <char style="bdit" closed="true">(मत्ती 4:11, यशा. 6:9,10) </char>
 <verse eid="LUK 8:10"/></para>
-  <para style="s">बीज बोनेवाले दृष्टान्त का अर्थ
+  <para style="s" vid="LUK 8:10">बीज बोनेवाले दृष्टान्त का अर्थ
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 8:11"/><char style="wj" closed="true">“दृष्टान्त का अर्थ यह है: बीज तो परमेश्वर का वचन है।</char>
 <verse eid="LUK 8:11"/><verse number="12" style="v" sid="LUK 8:12"/><char style="wj" closed="true">मार्ग के किनारे के वे हैं, जिन्होंने सुना; तब शैतान आकर उनके मन में से वचन उठा ले जाता है, कि कहीं ऐसा न हो कि वे विश्वास करके उद्धार पाएँ।</char>
@@ -762,26 +762,26 @@
 <verse eid="LUK 8:13"/><verse number="14" style="v" sid="LUK 8:14"/><char style="wj" closed="true">जो झाड़ियों में गिरा, यह वे हैं, जो सुनते हैं, पर आगे चलकर चिन्ता और धन और जीवन के सुख-विलास में फँस जाते हैं, और उनका फल नहीं पकता।</char>
 <verse eid="LUK 8:14"/><verse number="15" style="v" sid="LUK 8:15"/><char style="wj" closed="true">पर अच्छी भूमि में के वे हैं, जो वचन सुनकर भले और उत्तम मन में सम्भाले रहते हैं, और धीरज से फल लाते हैं।</char>
 <verse eid="LUK 8:15"/></para>
-  <para style="s">दीपक का दृष्टान्त
+  <para style="s" vid="LUK 8:15">दीपक का दृष्टान्त
 </para>
   <para style="p"><verse number="16" style="v" sid="LUK 8:16"/><char style="wj" closed="true">“कोई</char> <char style="it" closed="true"><char style="wj" closed="true">दिया जलाकर<note style="f" caller="+"> <char style="fr" closed="false">8:16 </char><char style="fq" closed="false">दिया जलाकर: </char><char style="ft" closed="false">यीशु ने लोगों को यह समझाने के लिए बताया; मेरा दृष्टान्त सच्चाई को छिपाने के लिए नहीं है, लेकिन यह और सही से प्रकट करने के लिए है।</char></note></char></char> <char style="wj" closed="true">बर्तन से नहीं ढाँकता, और न खाट के नीचे रखता है, परन्तु दीवट पर रखता है, कि भीतर आनेवाले प्रकाश पाएँ।</char>
 <verse eid="LUK 8:16"/><verse number="17" style="v" sid="LUK 8:17"/><char style="wj" closed="true">कुछ छिपा नहीं, जो प्रगट न हो; और न कुछ गुप्त है, जो जाना न जाए, और प्रगट न हो।</char>
 <verse eid="LUK 8:17"/><verse number="18" style="v" sid="LUK 8:18"/><char style="wj" closed="true">इसलिए सावधान रहो, कि तुम किस रीति से सुनते हो? क्योंकि जिसके पास है, उसे दिया जाएगा; और जिसके पास नहीं है, उससे वह भी ले लिया जाएगा, जिसे वह अपना समझता है।”</char>
 <verse eid="LUK 8:18"/></para>
-  <para style="s">यीशु का सच्चा परिवार
+  <para style="s" vid="LUK 8:18">यीशु का सच्चा परिवार
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 8:19"/>उसकी माता और उसके भाई पास आए, पर भीड़ के कारण उससे भेंट न कर सके।
 <verse eid="LUK 8:19"/><verse number="20" style="v" sid="LUK 8:20"/>और उससे कहा गया, “तेरी माता और तेरे भाई बाहर खड़े हुए तुझ से मिलना चाहते हैं।”
 <verse eid="LUK 8:20"/><verse number="21" style="v" sid="LUK 8:21"/>उसने उसके उत्तर में उनसे कहा, <char style="wj" closed="true">“मेरी माता और मेरे भाई ये ही है, जो परमेश्वर का वचन सुनते और मानते हैं।”</char>
 <verse eid="LUK 8:21"/></para>
-  <para style="s">आँधी और तूफान को शान्त करना
+  <para style="s" vid="LUK 8:21">आँधी और तूफान को शान्त करना
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 8:22"/>फिर एक दिन वह और उसके चेले नाव पर चढ़े, और उसने उनसे कहा, <char style="wj" closed="true">“आओ, झील के पार चलें।”</char> अतः उन्होंने नाव खोल दी।
 <verse eid="LUK 8:22"/><verse number="23" style="v" sid="LUK 8:23"/>पर जब नाव चल रही थी, तो वह सो गया: और झील पर आँधी आई, और नाव पानी से भरने लगी और वे जोखिम में थे।
 <verse eid="LUK 8:23"/><verse number="24" style="v" sid="LUK 8:24"/>तब उन्होंने पास आकर उसे जगाया, और कहा, “स्वामी! स्वामी! हम नाश हुए जाते हैं।” तब उसने उठकर आँधी को और पानी की लहरों को डाँटा और वे थम गए, और शान्त हो गया।
 <verse eid="LUK 8:24"/><verse number="25" style="v" sid="LUK 8:25"/>और उसने उनसे कहा, <char style="wj" closed="true">“तुम्हारा विश्वास कहाँ था?”</char> पर वे डर गए, और अचम्भित होकर आपस में कहने लगे, “यह कौन है, जो आँधी और पानी को भी आज्ञा देता है, और वे उसकी मानते हैं?”
 <verse eid="LUK 8:25"/></para>
-  <para style="s">दुष्टात्माओं का बाहर निकाला जाना
+  <para style="s" vid="LUK 8:25">दुष्टात्माओं का बाहर निकाला जाना
 </para>
   <para style="p"><verse number="26" style="v" sid="LUK 8:26"/>फिर वे गिरासेनियों के देश में पहुँचे, जो उस पार गलील के सामने है।
 <verse eid="LUK 8:26"/><verse number="27" style="v" sid="LUK 8:27"/>जब वह किनारे पर उतरा, तो उस नगर का एक मनुष्य उसे मिला, जिसमें दुष्टात्माएँ थीं। और बहुत दिनों से न कपड़े पहनता था और न घर में रहता था वरन् कब्रों में रहा करता था।
@@ -799,7 +799,7 @@
 <verse eid="LUK 8:37"/><verse number="38" style="v" sid="LUK 8:38"/>जिस मनुष्य से दुष्टात्माएँ निकली थीं वह उससे विनती करने लगा, कि मुझे अपने साथ रहने दे, परन्तु यीशु ने उसे विदा करके कहा।
 <verse eid="LUK 8:38"/><verse number="39" style="v" sid="LUK 8:39"/><char style="wj" closed="true">“अपने घर में लौट जा और लोगों से कह दे, कि परमेश्वर ने तेरे लिये कैसे बड़े-बड़े काम किए हैं।”</char> वह जाकर सारे नगर में प्रचार करने लगा, कि यीशु ने मेरे लिये कैसे बड़े-बड़े काम किए।
 <verse eid="LUK 8:39"/></para>
-  <para style="s">रोगी स्त्री और मृत लड़की को जीवनदान
+  <para style="s" vid="LUK 8:39">रोगी स्त्री और मृत लड़की को जीवनदान
 </para>
   <para style="p"><verse number="40" style="v" sid="LUK 8:40"/>जब यीशु लौट रहा था, तो लोग उससे आनन्द के साथ मिले; क्योंकि वे सब उसकी प्रतीक्षा कर रहे थे।
 <verse eid="LUK 8:40"/><verse number="41" style="v" sid="LUK 8:41"/>और देखो, याईर नाम एक मनुष्य जो आराधनालय का सरदार था, आया, और यीशु के पाँवों पर गिरकर उससे विनती करने लगा, “मेरे घर चल।”
@@ -820,7 +820,7 @@
 <verse eid="LUK 8:53"/><verse number="54" style="v" sid="LUK 8:54"/>परन्तु उसने उसका हाथ पकड़ा, और पुकारकर कहा, <char style="wj" closed="true">“हे लड़की उठ!”</char>
 <verse eid="LUK 8:54"/><verse number="55" style="v" sid="LUK 8:55"/>तब उसके प्राण लौट आए और वह तुरन्त उठी; फिर उसने आज्ञा दी, कि उसे कुछ खाने को दिया जाए।
 <verse eid="LUK 8:55"/><verse number="56" style="v" sid="LUK 8:56"/>उसके माता-पिता चकित हुए, परन्तु उसने उन्हें चेतावनी दी, कि यह जो हुआ है, किसी से न कहना।
-<verse eid="LUK 8:56"/><verse eid="LUK 8:56"/></para>
+<verse eid="LUK 8:56"/></para>
   <chapter eid="LUK 8"/>
   <chapter number="9" style="c" sid="LUK 9"/>
   <para style="s">बारह शिष्यों को भेजा जाना
@@ -832,13 +832,13 @@
 <verse eid="LUK 9:4"/><verse number="5" style="v" sid="LUK 9:5"/><char style="wj" closed="true">जो कोई तुम्हें ग्रहण न करेगा उस नगर से निकलते हुए अपने पाँवों की धूल झाड़ डालो, कि उन पर गवाही हो।”</char>
 <verse eid="LUK 9:5"/><verse number="6" style="v" sid="LUK 9:6"/>अतः वे निकलकर गाँव-गाँव सुसमाचार सुनाते, और हर कहीं लोगों को चंगा करते हुए फिरते रहे।
 <verse eid="LUK 9:6"/></para>
-  <para style="s">हेरोदेस का घबराना
+  <para style="s" vid="LUK 9:6">हेरोदेस का घबराना
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 9:7"/>और देश की चौथाई का राजा हेरोदेस यह सब सुनकर घबरा गया, क्योंकि कितनों ने कहा, कि यूहन्ना मरे हुओं में से जी उठा है।
 <verse eid="LUK 9:7"/><verse number="8" style="v" sid="LUK 9:8"/>और कितनों ने यह, कि एलिय्याह दिखाई दिया है: औरों ने यह, कि पुराने भविष्यद्वक्ताओं में से कोई जी उठा है।
 <verse eid="LUK 9:8"/><verse number="9" style="v" sid="LUK 9:9"/>परन्तु हेरोदेस ने कहा, “यूहन्ना का तो मैंने सिर कटवाया अब यह कौन है, जिसके विषय में ऐसी बातें सुनता हूँ?” और उसने उसे देखने की इच्छा की।
 <verse eid="LUK 9:9"/></para>
-  <para style="s">पाँच हजार लोगों को खिलाना
+  <para style="s" vid="LUK 9:9">पाँच हजार लोगों को खिलाना
 </para>
   <para style="p"><verse number="10" style="v" sid="LUK 9:10"/>फिर प्रेरितों ने लौटकर जो कुछ उन्होंने किया था, उसको बता दिया, और वह उन्हें अलग करके <char style="it" closed="true">बैतसैदा</char><note style="f" caller="+"> <char style="fr" closed="false">9:10 </char><char style="fq" closed="false">बैतसैदा: </char><char style="ft" closed="false">यरदन नदी के पूर्वी तट पर एक नगर, जहाँ से नदी तिबिरियास के झील में प्रवेश करती है।</char></note> नामक एक नगर को ले गया।
 <verse eid="LUK 9:10"/><verse number="11" style="v" sid="LUK 9:11"/>यह जानकर भीड़ उसके पीछे हो ली, और वह आनन्द के साथ उनसे मिला, और उनसे परमेश्वर के राज्य की बातें करने लगा, और जो चंगे होना चाहते थे, उन्हें चंगा किया।
@@ -850,18 +850,18 @@
 <verse eid="LUK 9:15"/><verse number="16" style="v" sid="LUK 9:16"/>तब उसने वे पाँच रोटियाँ और दो मछलियाँ लीं, और स्वर्ग की और देखकर धन्यवाद किया, और तोड़-तोड़कर चेलों को देता गया कि लोगों को परोसें।
 <verse eid="LUK 9:16"/><verse number="17" style="v" sid="LUK 9:17"/>अतः सब खाकर तृप्त हुए, और बचे हुए टुकड़ों से बारह टोकरियाँ भरकर उठाई। <char style="bdit" closed="true">(2 राजा. 4:44) </char>
 <verse eid="LUK 9:17"/></para>
-  <para style="s">पतरस का यीशु को मसीह स्वीकारना
+  <para style="s" vid="LUK 9:17">पतरस का यीशु को मसीह स्वीकारना
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 9:18"/>जब वह एकान्त में प्रार्थना कर रहा था, और चेले उसके साथ थे, तो उसने उनसे पूछा, <char style="wj" closed="true">“लोग मुझे क्या कहते हैं?”</char>
 <verse eid="LUK 9:18"/><verse number="19" style="v" sid="LUK 9:19"/>उन्होंने उत्तर दिया, “यूहन्ना बपतिस्मा देनेवाला, और कोई-कोई एलिय्याह, और कोई यह कि पुराने भविष्यद्वक्ताओं में से कोई जी उठा है।”
 <verse eid="LUK 9:19"/><verse number="20" style="v" sid="LUK 9:20"/>उसने उनसे पूछा, <char style="wj" closed="true">“परन्तु तुम मुझे क्या कहते हो?”</char> पतरस ने उत्तर दिया, “<char style="it" closed="true">परमेश्वर का मसीह</char><note style="f" caller="+"> <char style="fr" closed="false">9:20 </char><char style="fq" closed="false">परमेश्वर का मसी: </char><char style="ft" closed="false">परमेश्वर का “अभिषिक्त”। परमेश्वर की ओर से नियुक्त “मसीह”।</char></note>।”
 <verse eid="LUK 9:20"/><verse number="21" style="v" sid="LUK 9:21"/>तब उसने उन्हें चेतावनी देकर कहा, <char style="wj" closed="true">“यह किसी से न कहना।”</char>
 <verse eid="LUK 9:21"/></para>
-  <para style="s">यीशु द्वारा अपनी मृत्यु की भविष्यद्वाणी
+  <para style="s" vid="LUK 9:21">यीशु द्वारा अपनी मृत्यु की भविष्यद्वाणी
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 9:22"/>और उसने कहा, <char style="wj" closed="true">“मनुष्य के पुत्र के लिये अवश्य है, कि वह बहुत दुःख उठाए, और पुरनिए और प्रधान याजक और शास्त्री उसे तुच्छ समझकर मार डालें, और वह तीसरे दिन जी उठे।”</char>
 <verse eid="LUK 9:22"/></para>
-  <para style="s">यीशु के पीछे चलने का मतलब
+  <para style="s" vid="LUK 9:22">यीशु के पीछे चलने का मतलब
 </para>
   <para style="p"><verse number="23" style="v" sid="LUK 9:23"/>उसने सबसे कहा, <char style="wj" closed="true">“यदि कोई मेरे पीछे आना चाहे, तो अपने आप से इन्कार करे और प्रतिदिन अपना क्रूस उठाए हुए मेरे पीछे हो ले।</char>
 <verse eid="LUK 9:23"/><verse number="24" style="v" sid="LUK 9:24"/><char style="wj" closed="true">क्योंकि जो कोई अपना प्राण बचाना चाहेगा वह उसे खोएगा, परन्तु जो कोई मेरे लिये अपना प्राण खोएगा वही उसे बचाएगा।</char>
@@ -869,7 +869,7 @@
 <verse eid="LUK 9:25"/><verse number="26" style="v" sid="LUK 9:26"/><char style="wj" closed="true">जो कोई मुझसे और मेरी बातों से लजाएगा; मनुष्य का पुत्र भी जब अपनी, और अपने पिता की, और पवित्र स्वर्गदूतों की, महिमा सहित आएगा, तो उससे लजाएगा।</char>
 <verse eid="LUK 9:26"/><verse number="27" style="v" sid="LUK 9:27"/><char style="wj" closed="true">मैं तुम से सच कहता हूँ, कि जो यहाँ खड़े हैं, उनमें से कोई-कोई ऐसे हैं कि जब तक परमेश्वर का राज्य न देख लें, तब तक मृत्यु का स्वाद न चखेंगे।”</char>
 <verse eid="LUK 9:27"/></para>
-  <para style="s">मूसा और एलिय्याह के साथ यीशु
+  <para style="s" vid="LUK 9:27">मूसा और एलिय्याह के साथ यीशु
 </para>
   <para style="p"><verse number="28" style="v" sid="LUK 9:28"/>इन बातों के कोई आठ दिन बाद वह पतरस, और यूहन्ना, और याकूब को साथ लेकर प्रार्थना करने के लिये पहाड़ पर गया।
 <verse eid="LUK 9:28"/><verse number="29" style="v" sid="LUK 9:29"/>जब वह प्रार्थना कर ही रहा था, तो उसके चेहरे का रूप बदल गया, और उसका वस्त्र श्वेत होकर चमकने लगा।
@@ -881,7 +881,7 @@
 <verse eid="LUK 9:34"/><verse number="35" style="v" sid="LUK 9:35"/>और उस बादल में से यह शब्द निकला, “यह मेरा पुत्र और मेरा चुना हुआ है, इसकी सुनो।” <char style="bdit" closed="true">(यशा. 42:1) </char>
 <verse eid="LUK 9:35"/><verse number="36" style="v" sid="LUK 9:36"/>यह शब्द होते ही यीशु अकेला पाया गया; और वे चुप रहे, और जो कुछ देखा था, उसकी कोई बात उन दिनों में किसी से न कही।
 <verse eid="LUK 9:36"/></para>
-  <para style="s">लड़के को दुष्टात्मा से छुटकारा
+  <para style="s" vid="LUK 9:36">लड़के को दुष्टात्मा से छुटकारा
 </para>
   <para style="p"><verse number="37" style="v" sid="LUK 9:37"/>और दूसरे दिन जब वे पहाड़ से उतरे, तो एक बड़ी भीड़ उससे आ मिली।
 <verse eid="LUK 9:37"/><verse number="38" style="v" sid="LUK 9:38"/>तब, भीड़ में से एक मनुष्य ने चिल्लाकर कहा, “हे गुरु, मैं तुझ से विनती करता हूँ, कि मेरे पुत्र पर कृपादृष्टि कर; क्योंकि वह मेरा एकलौता है।
@@ -893,18 +893,18 @@
 <verse eid="LUK 9:43"/><verse number="44" style="v" sid="LUK 9:44"/><char style="wj" closed="true">“ये बातें तुम्हारे कानों में पड़ी रहें, क्योंकि मनुष्य का पुत्र मनुष्यों के हाथ में पकड़वाया जाने को है।”</char>
 <verse eid="LUK 9:44"/><verse number="45" style="v" sid="LUK 9:45"/><char style="wj" closed="true">परन्तु वे इस बात को न समझते थे, और यह उनसे छिपी रही; कि वे उसे जानने न पाएँ, और वे इस बात के विषय में उससे पूछने से डरते थे।</char>
 <verse eid="LUK 9:45"/></para>
-  <para style="s">सबसे बड़ा कौन?
+  <para style="s" vid="LUK 9:45">सबसे बड़ा कौन?
 </para>
   <para style="p"><verse number="46" style="v" sid="LUK 9:46"/>फिर उनमें यह विवाद होने लगा, कि हम में से बड़ा कौन है?
 <verse eid="LUK 9:46"/><verse number="47" style="v" sid="LUK 9:47"/>पर यीशु ने उनके मन का विचार जान लिया, और एक बालक को लेकर अपने पास खड़ा किया,
 <verse eid="LUK 9:47"/><verse number="48" style="v" sid="LUK 9:48"/>और उनसे कहा, <char style="wj" closed="true">“जो कोई मेरे नाम से इस बालक को ग्रहण करता है, वह मुझे ग्रहण करता है; और जो कोई मुझे ग्रहण करता है, वह मेरे भेजनेवाले को ग्रहण करता है, क्योंकि जो तुम में सबसे छोटे से छोटा है, वही बड़ा है।”</char>
 <verse eid="LUK 9:48"/></para>
-  <para style="s">जो विरोध में नहीं, वह पक्ष में है
+  <para style="s" vid="LUK 9:48">जो विरोध में नहीं, वह पक्ष में है
 </para>
   <para style="p"><verse number="49" style="v" sid="LUK 9:49"/>तब यूहन्ना ने कहा, “हे स्वामी, हमने एक मनुष्य को तेरे नाम से दुष्टात्माओं को निकालते देखा, और हमने उसे मना किया, क्योंकि वह हमारे साथ होकर तेरे पीछे नहीं हो लेता।”
 <verse eid="LUK 9:49"/><verse number="50" style="v" sid="LUK 9:50"/>यीशु ने उससे कहा, <char style="wj" closed="true">“उसे मना मत करो; क्योंकि जो तुम्हारे विरोध में नहीं, वह तुम्हारी ओर है।”</char>
 <verse eid="LUK 9:50"/></para>
-  <para style="s">यरूशलेम की यात्रा
+  <para style="s" vid="LUK 9:50">यरूशलेम की यात्रा
 </para>
   <para style="p"><verse number="51" style="v" sid="LUK 9:51"/>जब उसके ऊपर उठाए जाने के दिन पूरे होने पर थे, तो उसने यरूशलेम को जाने का विचार दृढ़ किया।
 <verse eid="LUK 9:51"/><verse number="52" style="v" sid="LUK 9:52"/>और उसने अपने आगे दूत भेजे: वे सामरियों के एक गाँव में गए, कि उसके लिये जगह तैयार करें।
@@ -913,7 +913,7 @@
 <verse eid="LUK 9:54"/><verse number="55" style="v" sid="LUK 9:55"/>परन्तु उसने फिरकर उन्हें डाँटा [और कहा, “तुम नहीं जानते कि तुम कैसी आत्मा के हो। क्योंकि मनुष्य का पुत्र लोगों के प्राणों को नाश करने नहीं वरन् बचाने के लिये आया है।”]
 <verse eid="LUK 9:55"/><verse number="56" style="v" sid="LUK 9:56"/>और वे किसी और गाँव में चले गए।
 <verse eid="LUK 9:56"/></para>
-  <para style="s">यीशु के पीछे चलने का मतलब
+  <para style="s" vid="LUK 9:56">यीशु के पीछे चलने का मतलब
 </para>
   <para style="p"><verse number="57" style="v" sid="LUK 9:57"/>जब वे मार्ग में चले जाते थे, तो किसी ने उससे कहा, “जहाँ-जहाँ तू जाएगा, मैं तेरे पीछे हो लूँगा।”
 <verse eid="LUK 9:57"/><verse number="58" style="v" sid="LUK 9:58"/>यीशु ने उससे कहा, <char style="wj" closed="true">“लोमड़ियों के भट और आकाश के पक्षियों के बसेरे होते हैं, पर मनुष्य के पुत्र को सिर रखने की भी जगह नहीं।”</char>
@@ -921,7 +921,7 @@
 <verse eid="LUK 9:59"/><verse number="60" style="v" sid="LUK 9:60"/>उसने उससे कहा, <char style="wj" closed="true">“मरे हुओं को अपने मुर्दे गाड़ने दे, पर तू जाकर परमेश्वर के राज्य की कथा सुना।”</char>
 <verse eid="LUK 9:60"/><verse number="61" style="v" sid="LUK 9:61"/>एक और ने भी कहा, “हे प्रभु, मैं तेरे पीछे हो लूँगा; पर पहले मुझे जाने दे कि अपने घर के लोगों से विदा हो आऊँ।” <char style="bdit" closed="true">(1 राजा. 19:20) </char>
 <verse eid="LUK 9:61"/><verse number="62" style="v" sid="LUK 9:62"/>यीशु ने उससे कहा, <char style="wj" closed="true">“जो कोई अपना हाथ हल पर रखकर पीछे देखता है, वह परमेश्वर के राज्य के योग्य नहीं।”</char>
-<verse eid="LUK 9:62"/><verse eid="LUK 9:62"/></para>
+<verse eid="LUK 9:62"/></para>
   <chapter eid="LUK 9"/>
   <chapter number="10" style="c" sid="LUK 10"/>
   <para style="s">सत्तर चेलों का भेजा जाना
@@ -939,7 +939,7 @@
 <verse eid="LUK 10:10"/><verse number="11" style="v" sid="LUK 10:11"/><char style="wj" closed="true">‘तुम्हारे नगर की धूल भी, जो हमारे पाँवों में लगी है, हम तुम्हारे सामने झाड़ देते हैं, फिर भी यह जान लो, कि परमेश्वर का राज्य तुम्हारे निकट आ पहुँचा है।’</char>
 <verse eid="LUK 10:11"/><verse number="12" style="v" sid="LUK 10:12"/><char style="wj" closed="true">मैं तुम से कहता हूँ, कि उस दिन उस नगर की दशा से सदोम की दशा अधिक सहने योग्य होगी।</char> <char style="bdit" closed="true">(उत्प. 19:24,25) </char>
 <verse eid="LUK 10:12"/></para>
-  <para style="s">मन नहीं फिराने वालों पर हाय
+  <para style="s" vid="LUK 10:12">मन नहीं फिराने वालों पर हाय
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 10:13"/><char style="wj" closed="true">“हाय खुराजीन! हाय बैतसैदा! जो सामर्थ्य के काम तुम में किए गए, यदि वे सोर और सीदोन में किए जाते, तो टाट ओढ़कर और राख में बैठकर वे कब के मन फिराते।</char>
 <verse eid="LUK 10:13"/><verse number="14" style="v" sid="LUK 10:14"/><char style="wj" closed="true">परन्तु न्याय के दिन तुम्हारी दशा से सोर और सीदोन की दशा अधिक सहने योग्य होगी।</char> <char style="bdit" closed="true">(योए. 3:4-8, जक. 9:2-4) </char>
@@ -947,14 +947,14 @@
 <verse eid="LUK 10:15"/></para>
   <para style="p"><verse number="16" style="v" sid="LUK 10:16"/><char style="wj" closed="true">“जो तुम्हारी सुनता है, वह मेरी सुनता है, और जो तुम्हें तुच्छ जानता है, वह मुझे तुच्छ जानता है; और जो मुझे तुच्छ जानता है, वह मेरे भेजनेवाले को तुच्छ जानता है।”</char>
 <verse eid="LUK 10:16"/></para>
-  <para style="s">सत्तर चेलों का वापस आना
+  <para style="s" vid="LUK 10:16">सत्तर चेलों का वापस आना
 </para>
   <para style="p"><verse number="17" style="v" sid="LUK 10:17"/>वे सत्तर आनन्द से फिर आकर कहने लगे, “हे प्रभु, तेरे नाम से दुष्टात्मा भी हमारे वश में है।”
 <verse eid="LUK 10:17"/><verse number="18" style="v" sid="LUK 10:18"/>उसने उनसे कहा, <char style="wj" closed="true">“मैं शैतान को बिजली के समान स्वर्ग से गिरा हुआ देख रहा था।</char> <char style="bdit" closed="true">(प्रका. 12:7-9, यशा. 14:12) </char>
 <verse eid="LUK 10:18"/><verse number="19" style="v" sid="LUK 10:19"/><char style="wj" closed="true">मैंने तुम्हें</char> <char style="it" closed="true"><char style="wj" closed="true">साँपों और बिच्छुओं को रौंदने<note style="f" caller="+"> <char style="fr" closed="false">10:19 </char><char style="fq" closed="false">साँपों और बिच्छुओं को रौंदने: </char><char style="ft" closed="false">खतरे से परिरक्षण। यदि हम जहरीले साँपों पर पाँव रखते है कि हम घायल हो जाए, तो परमेश्वर हमें खतरे से बचाने का वादा करता है।</char></note></char></char> <char style="wj" closed="true">का, और शत्रु की सारी सामर्थ्य पर अधिकार दिया है; और किसी वस्तु से तुम्हें कुछ हानि न होगी।</char> <char style="bdit" closed="true">(भज. 91:13) </char>
 <verse eid="LUK 10:19"/><verse number="20" style="v" sid="LUK 10:20"/><char style="wj" closed="true">तो भी इससे आनन्दित मत हो, कि आत्मा तुम्हारे वश में हैं, परन्तु इससे आनन्दित हो कि तुम्हारे नाम स्वर्ग पर लिखे हैं।”</char>
 <verse eid="LUK 10:20"/></para>
-  <para style="s">पुत्र द्वारा पिता को प्रगट करना
+  <para style="s" vid="LUK 10:20">पुत्र द्वारा पिता को प्रगट करना
 </para>
   <para style="p"><verse number="21" style="v" sid="LUK 10:21"/>उसी घड़ी वह पवित्र आत्मा में होकर आनन्द से भर गया, और कहा, <char style="wj" closed="true">“हे पिता, स्वर्ग और पृथ्वी के प्रभु, मैं तेरा धन्यवाद करता हूँ, कि तूने इन बातों को ज्ञानियों और समझदारों से छिपा रखा, और बालकों पर प्रगट किया, हाँ, हे पिता, क्योंकि तुझे यही अच्छा लगा।</char>
 <verse eid="LUK 10:21"/><verse number="22" style="v" sid="LUK 10:22"/><char style="wj" closed="true">मेरे पिता ने मुझे सब कुछ सौंप दिया है; और कोई नहीं जानता कि पुत्र कौन है, केवल पिता और पिता कौन है यह भी कोई नहीं जानता, केवल पुत्र के और वह जिस पर पुत्र उसे प्रकट करना चाहे।”</char>
@@ -962,7 +962,7 @@
   <para style="p"><verse number="23" style="v" sid="LUK 10:23"/>और चेलों की ओर मुड़कर अकेले में कहा, <char style="wj" closed="true">“धन्य हैं वे आँखें, जो ये बातें जो तुम देखते हो देखती हैं,</char>
 <verse eid="LUK 10:23"/><verse number="24" style="v" sid="LUK 10:24"/><char style="wj" closed="true">क्योंकि मैं तुम से कहता हूँ, कि बहुत से भविष्यद्वक्ताओं और राजाओं ने चाहा, कि जो बातें तुम देखते हो देखें; पर न देखीं और जो बातें तुम सुनते हो सुनें, पर न सुनीं।”</char>
 <verse eid="LUK 10:24"/></para>
-  <para style="s">एक अच्छे सामरी का दृष्टान्त
+  <para style="s" vid="LUK 10:24">एक अच्छे सामरी का दृष्टान्त
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 10:25"/>तब एक व्यवस्थापक उठा; और यह कहकर, उसकी परीक्षा करने लगा, “हे गुरु, अनन्त जीवन का वारिस होने के लिये मैं क्या करूँ?”
 <verse eid="LUK 10:25"/><verse number="26" style="v" sid="LUK 10:26"/>उसने उससे कहा, <char style="wj" closed="true">“व्यवस्था में क्या लिखा है? तू कैसे पढ़ता है?”</char>
@@ -978,14 +978,14 @@
 <verse eid="LUK 10:35"/><verse number="36" style="v" sid="LUK 10:36"/><char style="wj" closed="true">अब तेरी समझ में जो डाकुओं में घिर गया था, इन तीनों में से उसका पड़ोसी कौन ठहरा?”</char>
 <verse eid="LUK 10:36"/><verse number="37" style="v" sid="LUK 10:37"/>उसने कहा, “वही जिसने उस पर तरस खाया।” यीशु ने उससे कहा, <char style="wj" closed="true">“जा, तू भी ऐसा ही कर।”</char>
 <verse eid="LUK 10:37"/></para>
-  <para style="s">मार्था और मरियम
+  <para style="s" vid="LUK 10:37">मार्था और मरियम
 </para>
   <para style="p"><verse number="38" style="v" sid="LUK 10:38"/>फिर जब वे जा रहे थे, तो वह एक गाँव में गया, और मार्था नाम एक स्त्री ने उसे अपने घर में स्वागत किया।
 <verse eid="LUK 10:38"/><verse number="39" style="v" sid="LUK 10:39"/>और मरियम नामक उसकी एक बहन थी; वह प्रभु के पाँवों के पास बैठकर उसका वचन सुनती थी।
 <verse eid="LUK 10:39"/><verse number="40" style="v" sid="LUK 10:40"/>परन्तु मार्था सेवा करते-करते घबरा गई और उसके पास आकर कहने लगी, “हे प्रभु, क्या तुझे कुछ भी चिन्ता नहीं कि मेरी बहन ने मुझे सेवा करने के लिये अकेली ही छोड़ दिया है? इसलिए उससे कह, मेरी सहायता करे।”
 <verse eid="LUK 10:40"/><verse number="41" style="v" sid="LUK 10:41"/>प्रभु ने उसे उत्तर दिया, <char style="wj" closed="true">“मार्था, हे मार्था; तू बहुत बातों के लिये चिन्ता करती और घबराती है।</char>
 <verse eid="LUK 10:41"/><verse number="42" style="v" sid="LUK 10:42"/><char style="wj" closed="true">परन्तु एक बात अवश्य है, और उस उत्तम भाग को मरियम ने चुन लिया है: जो उससे छीना न जाएगा।”</char>
-<verse eid="LUK 10:42"/><verse eid="LUK 10:42"/></para>
+<verse eid="LUK 10:42"/></para>
   <chapter eid="LUK 10"/>
   <chapter number="11" style="c" sid="LUK 11"/>
   <para style="s">प्रार्थना की शिक्षा
@@ -994,19 +994,19 @@
 <verse eid="LUK 11:1"/></para>
   <para style="p"><verse number="2" style="v" sid="LUK 11:2"/>उसने उनसे कहा, <char style="wj" closed="true">“जब तुम प्रार्थना करो, तो कहो:</char>
 </para>
-  <para style="q"><char style="wj" closed="true">‘हे पिता,</char>
+  <para style="q" vid="LUK 11:2"><char style="wj" closed="true">‘हे पिता,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">तेरा नाम पवित्र माना जाए, तेरा राज्य आए।</char>
+  <para style="q" vid="LUK 11:2"><char style="wj" closed="true">तेरा नाम पवित्र माना जाए, तेरा राज्य आए।</char>
 <verse eid="LUK 11:2"/></para>
   <para style="q"><verse number="3" style="v" sid="LUK 11:3"/><char style="wj" closed="true">‘हमारी दिन भर की रोटी हर दिन हमें दिया कर।</char>
 <verse eid="LUK 11:3"/></para>
   <para style="q"><verse number="4" style="v" sid="LUK 11:4"/><char style="wj" closed="true">‘और हमारे पापों को क्षमा कर,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">क्योंकि</char> <char style="it" closed="true"><char style="wj" closed="true">हम भी अपने हर एक अपराधी को क्षमा करते हैं<note style="f" caller="+"> <char style="fr" closed="false">11:4 </char><char style="fq" closed="false">हम भी .... क्षमा करते हैं: </char><char style="ft" closed="false">जब तक हम दूसरों को क्षमा नहीं करेंगे, तब तक परमेश्वर हमें भी क्षमा नहीं करेगा।</char></note></char></char><char style="wj" closed="true">,</char>
+  <para style="q" vid="LUK 11:4"><char style="wj" closed="true">क्योंकि</char> <char style="it" closed="true"><char style="wj" closed="true">हम भी अपने हर एक अपराधी को क्षमा करते हैं<note style="f" caller="+"> <char style="fr" closed="false">11:4 </char><char style="fq" closed="false">हम भी .... क्षमा करते हैं: </char><char style="ft" closed="false">जब तक हम दूसरों को क्षमा नहीं करेंगे, तब तक परमेश्वर हमें भी क्षमा नहीं करेगा।</char></note></char></char><char style="wj" closed="true">,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">और हमें परीक्षा में न ला।’”</char>
+  <para style="q" vid="LUK 11:4"><char style="wj" closed="true">और हमें परीक्षा में न ला।’”</char>
 <verse eid="LUK 11:4"/></para>
-  <para style="s">माँगते रहो
+  <para style="s" vid="LUK 11:4">माँगते रहो
 </para>
   <para style="p"><verse number="5" style="v" sid="LUK 11:5"/>और उसने उनसे कहा, <char style="wj" closed="true">“तुम में से कौन है कि उसका एक मित्र हो, और वह आधी रात को उसके पास जाकर उससे कहे, ‘हे मित्र; मुझे तीन रोटियाँ दे।</char>
 <verse eid="LUK 11:5"/><verse number="6" style="v" sid="LUK 11:6"/><char style="wj" closed="true">क्योंकि एक यात्री मित्र मेरे पास आया है, और उसके आगे रखने के लिये मेरे पास कुछ नहीं है।’</char>
@@ -1018,7 +1018,7 @@
 <verse eid="LUK 11:11"/><verse number="12" style="v" sid="LUK 11:12"/><char style="wj" closed="true">या अण्डा माँगे तो उसे बिच्छू दे?</char>
 <verse eid="LUK 11:12"/><verse number="13" style="v" sid="LUK 11:13"/><char style="wj" closed="true">अतः जब तुम बुरे होकर अपने बच्चों को अच्छी वस्तुएँ देना जानते हो, तो तुम्हारा स्वर्गीय पिता अपने माँगनेवालों को पवित्र आत्मा क्यों न देगा।”</char>
 <verse eid="LUK 11:13"/></para>
-  <para style="s">यीशु और दुष्टात्माओं के शासक
+  <para style="s" vid="LUK 11:13">यीशु और दुष्टात्माओं के शासक
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 11:14"/>फिर उसने एक गूँगी दुष्टात्मा को निकाला; जब दुष्टात्मा निकल गई, तो गूँगा बोलने लगा; और लोगों ने अचम्भा किया।
 <verse eid="LUK 11:14"/><verse number="15" style="v" sid="LUK 11:15"/>परन्तु उनमें से कितनों ने कहा, “यह तो दुष्टात्माओं के प्रधान शैतान की सहायता से दुष्टात्माओं को निकालता है।”
@@ -1031,7 +1031,7 @@
 <verse eid="LUK 11:21"/><verse number="22" style="v" sid="LUK 11:22"/><char style="wj" closed="true">पर जब उससे बढ़कर कोई और बलवन्त चढ़ाई करके उसे जीत लेता है, तो उसके वे हथियार जिन पर उसका भरोसा था, छीन लेता है और उसकी सम्पत्ति लूटकर बाँट देता है।</char>
 <verse eid="LUK 11:22"/><verse number="23" style="v" sid="LUK 11:23"/><char style="wj" closed="true">जो मेरे साथ नहीं वह मेरे विरोध में है, और जो मेरे साथ नहीं बटोरता वह बिखेरता है।</char>
 <verse eid="LUK 11:23"/></para>
-  <para style="s">अशुद्ध आत्मा को घर की तलाश
+  <para style="s" vid="LUK 11:23">अशुद्ध आत्मा को घर की तलाश
 </para>
   <para style="p"><verse number="24" style="v" sid="LUK 11:24"/><char style="wj" closed="true">“जब अशुद्ध आत्मा मनुष्य में से निकल जाती है तो सूखी जगहों में विश्राम ढूँढ़ती फिरती है, और जब नहीं पाती तो कहती है, कि मैं अपने उसी घर में जहाँ से निकली थी लौट जाऊँगी।</char>
 <verse eid="LUK 11:24"/><verse number="25" style="v" sid="LUK 11:25"/><char style="wj" closed="true">और आकर उसे झाड़ा-बुहारा और सजा-सजाया पाती है।</char>
@@ -1040,21 +1040,21 @@
   <para style="p"><verse number="27" style="v" sid="LUK 11:27"/>जब वह ये बातें कह ही रहा था तो भीड़ में से किसी स्त्री ने ऊँचे शब्द से कहा, “धन्य है वह गर्भ जिसमें तू रहा और वे स्तन, जो तूने चूसे।”
 <verse eid="LUK 11:27"/><verse number="28" style="v" sid="LUK 11:28"/>उसने कहा, <char style="wj" closed="true">“हाँ; परन्तु धन्य वे हैं, जो परमेश्वर का वचन सुनते और मानते हैं।”</char>
 <verse eid="LUK 11:28"/></para>
-  <para style="s">स्वर्गीय प्रमाण की माँग
+  <para style="s" vid="LUK 11:28">स्वर्गीय प्रमाण की माँग
 </para>
   <para style="p"><verse number="29" style="v" sid="LUK 11:29"/>जब बड़ी भीड़ इकट्ठी होती जाती थी तो वह कहने लगा, <char style="wj" closed="true">“इस युग के लोग बुरे हैं; वे चिन्ह ढूँढ़ते हैं; पर योना के चिन्ह को छोड़ कोई और चिन्ह उन्हें न दिया जाएगा।</char>
 <verse eid="LUK 11:29"/><verse number="30" style="v" sid="LUK 11:30"/><char style="wj" closed="true">जैसा योना नीनवे के लोगों के लिये चिन्ह ठहरा, वैसा ही मनुष्य का पुत्र भी इस युग के लोगों के लिये ठहरेगा।</char>
 <verse eid="LUK 11:30"/><verse number="31" style="v" sid="LUK 11:31"/><char style="wj" closed="true">दक्षिण की रानी न्याय के दिन इस समय के मनुष्यों के साथ उठकर, उन्हें दोषी ठहराएगी, क्योंकि वह सुलैमान का ज्ञान सुनने को पृथ्वी की छोर से आई, और देखो यहाँ वह है जो सुलैमान से भी बड़ा है।</char> <char style="bdit" closed="true">(1 राजा. 10:1-10, 2 इति. 9:1) </char>
 <verse eid="LUK 11:31"/><verse number="32" style="v" sid="LUK 11:32"/><char style="wj" closed="true">नीनवे के लोग न्याय के दिन इस समय के लोगों के साथ खड़े होकर, उन्हें दोषी ठहराएँगे; क्योंकि उन्होंने योना का प्रचार सुनकर मन फिराया और देखो, यहाँ वह है, जो योना से भी बड़ा है।</char> <char style="bdit" closed="true">(योना 3:5-10) </char>
 <verse eid="LUK 11:32"/></para>
-  <para style="s">शरीर का दीया
+  <para style="s" vid="LUK 11:32">शरीर का दीया
 </para>
   <para style="p"><verse number="33" style="v" sid="LUK 11:33"/><char style="wj" closed="true">“कोई मनुष्य दीया जला के तलघर में, या पैमाने के नीचे नहीं रखता, परन्तु दीवट पर रखता है कि भीतर आनेवाले उजियाला पाएँ।</char>
 <verse eid="LUK 11:33"/><verse number="34" style="v" sid="LUK 11:34"/><char style="wj" closed="true">तेरे शरीर का दीया तेरी आँख है, इसलिए जब तेरी आँख निर्मल है, तो तेरा सारा शरीर भी उजियाला है; परन्तु जब वह बुरी है, तो तेरा शरीर भी अंधेरा है।</char>
 <verse eid="LUK 11:34"/><verse number="35" style="v" sid="LUK 11:35"/><char style="wj" closed="true">इसलिए सावधान रहना, कि जो उजियाला तुझ में है वह अंधेरा न हो जाए।</char>
 <verse eid="LUK 11:35"/><verse number="36" style="v" sid="LUK 11:36"/><char style="wj" closed="true">इसलिए यदि तेरा सारा शरीर उजियाला हो, और उसका कोई भाग अंधेरा न रहे, तो सब का सब ऐसा उजियाला होगा, जैसा उस समय होता है, जब दीया अपनी चमक से तुझे उजाला देता है।”</char>
 <verse eid="LUK 11:36"/></para>
-  <para style="s">शास्त्रियों और फरीसियों को फटकार
+  <para style="s" vid="LUK 11:36">शास्त्रियों और फरीसियों को फटकार
 </para>
   <para style="p"><verse number="37" style="v" sid="LUK 11:37"/>जब वह बातें कर रहा था, तो किसी फरीसी ने उससे विनती की, कि मेरे यहाँ भोजन कर; और वह भीतर जाकर भोजन करने बैठा।
 <verse eid="LUK 11:37"/><verse number="38" style="v" sid="LUK 11:38"/>फरीसी ने यह देखकर अचम्भा किया कि उसने भोजन करने से पहले हाथ-पैर नहीं धोये।
@@ -1077,7 +1077,7 @@
 <verse eid="LUK 11:52"/></para>
   <para style="p"><verse number="53" style="v" sid="LUK 11:53"/>जब वह वहाँ से निकला, तो शास्त्री और फरीसी बहुत पीछे पड़ गए और छेड़ने लगे, कि वह बहुत सी बातों की चर्चा करे,
 <verse eid="LUK 11:53"/><verse number="54" style="v" sid="LUK 11:54"/>और उसकी घात में लगे रहे, कि उसके मुँह की कोई बात पकड़ें।
-<verse eid="LUK 11:54"/><verse eid="LUK 11:54"/></para>
+<verse eid="LUK 11:54"/></para>
   <chapter eid="LUK 11"/>
   <chapter number="12" style="c" sid="LUK 12"/>
   <para style="s">शास्त्रियों और फरीसियों के जैसे मत बनो
@@ -1086,14 +1086,14 @@
 <verse eid="LUK 12:1"/><verse number="2" style="v" sid="LUK 12:2"/><char style="wj" closed="true">कुछ ढँपा नहीं, जो खोला न जाएगा; और न कुछ छिपा है, जो जाना न जाएगा।</char>
 <verse eid="LUK 12:2"/><verse number="3" style="v" sid="LUK 12:3"/><char style="wj" closed="true">इसलिए जो कुछ तुम ने अंधेरे में कहा है, वह उजाले में सुना जाएगा; और जो तुम ने भीतर के कमरों में कानों कान कहा है, वह छतों पर प्रचार किया जाएगा।</char>
 <verse eid="LUK 12:3"/></para>
-  <para style="s">उसी से डरो
+  <para style="s" vid="LUK 12:3">उसी से डरो
 </para>
   <para style="p"><verse number="4" style="v" sid="LUK 12:4"/><char style="wj" closed="true">“परन्तु मैं तुम से जो मेरे मित्र हो कहता हूँ, कि जो शरीर को मार सकते हैं और उससे ज्यादा और कुछ नहीं कर सकते, उनसे मत डरो।</char>
 <verse eid="LUK 12:4"/><verse number="5" style="v" sid="LUK 12:5"/><char style="wj" closed="true">मैं तुम्हें चेतावनी देता हूँ कि तुम्हें किस से डरना चाहिए, मारने के बाद जिसको नरक में डालने का अधिकार है, उसी से डरो; वरन् मैं तुम से कहता हूँ उसी से डरो।</char>
 <verse eid="LUK 12:5"/><verse number="6" style="v" sid="LUK 12:6"/><char style="wj" closed="true">क्या दो पैसे की पाँच गौरैयाँ नहीं बिकती? फिर भी परमेश्वर उनमें से एक को भी नहीं भूलता।</char>
 <verse eid="LUK 12:6"/><verse number="7" style="v" sid="LUK 12:7"/><char style="wj" closed="true">वरन् तुम्हारे सिर के सब बाल भी गिने हुए हैं, अतः डरो नहीं, तुम बहुत गौरैयों से बढ़कर हो।</char>
 <verse eid="LUK 12:7"/></para>
-  <para style="s">यीशु को इन्कार करने का मतलब
+  <para style="s" vid="LUK 12:7">यीशु को इन्कार करने का मतलब
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 12:8"/><char style="wj" closed="true">“मैं तुम से कहता हूँ जो कोई मनुष्यों के सामने मुझे मान लेगा उसे मनुष्य का पुत्र भी परमेश्वर के स्वर्गदूतों के सामने मान लेगा।</char>
 <verse eid="LUK 12:8"/><verse number="9" style="v" sid="LUK 12:9"/><char style="wj" closed="true">परन्तु जो मनुष्यों के सामने मुझे इन्कार करे उसका परमेश्वर के स्वर्गदूतों के सामने इन्कार किया जाएगा।</char>
@@ -1103,7 +1103,7 @@
   <para style="p"><verse number="11" style="v" sid="LUK 12:11"/><char style="wj" closed="true">“जब लोग तुम्हें आराधनालयों और अधिपतियों और अधिकारियों के सामने ले जाएँ, तो चिन्ता न करना कि हम किस रीति से या क्या उत्तर दें, या क्या कहें।</char>
 <verse eid="LUK 12:11"/><verse number="12" style="v" sid="LUK 12:12"/><char style="wj" closed="true">क्योंकि पवित्र आत्मा उसी घड़ी तुम्हें सीखा देगा, कि क्या कहना चाहिए।”</char>
 <verse eid="LUK 12:12"/></para>
-  <para style="s">एक धनवान व्यक्ति का दृष्टान्त
+  <para style="s" vid="LUK 12:12">एक धनवान व्यक्ति का दृष्टान्त
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 12:13"/>फिर भीड़ में से एक ने उससे कहा, “हे गुरु, मेरे भाई से कह, कि पिता की <char style="it" closed="true">सम्पत्ति मुझे बाँट दे</char><note style="f" caller="+"> <char style="fr" closed="false">12:13 </char><char style="fq" closed="false">सम्पत्ति मुझे बाँट दे: </char><char style="ft" closed="false">एक पिता के द्वारा अपने बच्चों के लिये छोड़ दिया गया एक भाग सम्पत्ति है।</char></note>।”
 <verse eid="LUK 12:13"/><verse number="14" style="v" sid="LUK 12:14"/>उसने उससे कहा, <char style="wj" closed="true">“हे मनुष्य, किसने मुझे तुम्हारा न्यायी या बाँटनेवाला नियुक्त किया है?”</char> <char style="bdit" closed="true">(निर्ग. 2:14) </char>
@@ -1116,7 +1116,7 @@
 <verse eid="LUK 12:19"/><verse number="20" style="v" sid="LUK 12:20"/><char style="wj" closed="true">परन्तु परमेश्वर ने उससे कहा, ‘हे मूर्ख! इसी रात तेरा प्राण तुझ से ले लिया जाएगा; तब जो कुछ तूने इकट्ठा किया है, वह किसका होगा?’</char>
 <verse eid="LUK 12:20"/><verse number="21" style="v" sid="LUK 12:21"/><char style="wj" closed="true">ऐसा ही वह मनुष्य भी है जो अपने लिये धन बटोरता है, परन्तु परमेश्वर की दृष्टि में धनी नहीं।”</char>
 <verse eid="LUK 12:21"/></para>
-  <para style="s">किसी बात की चिन्ता ना करो
+  <para style="s" vid="LUK 12:21">किसी बात की चिन्ता ना करो
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 12:22"/>फिर उसने अपने चेलों से कहा, <char style="wj" closed="true">“इसलिए मैं तुम से कहता हूँ, अपने जीवन की चिन्ता न करो, कि हम क्या खाएँगे; न अपने शरीर की, कि क्या पहनेंगे।</char>
 <verse eid="LUK 12:22"/><verse number="23" style="v" sid="LUK 12:23"/><char style="wj" closed="true">क्योंकि भोजन से प्राण, और वस्त्र से शरीर बढ़कर है।</char>
@@ -1129,13 +1129,13 @@
 <verse eid="LUK 12:29"/><verse number="30" style="v" sid="LUK 12:30"/><char style="wj" closed="true">क्योंकि संसार की जातियाँ इन सब वस्तुओं की खोज में रहती हैं और तुम्हारा पिता जानता है, कि तुम्हें इन वस्तुओं की आवश्यकता है।</char>
 <verse eid="LUK 12:30"/><verse number="31" style="v" sid="LUK 12:31"/><char style="wj" closed="true">परन्तु उसके राज्य की खोज में रहो, तो ये वस्तुएँ भी तुम्हें मिल जाएँगी।</char>
 <verse eid="LUK 12:31"/></para>
-  <para style="s">धन को कहाँ इकट्ठा करना?
+  <para style="s" vid="LUK 12:31">धन को कहाँ इकट्ठा करना?
 </para>
   <para style="p"><verse number="32" style="v" sid="LUK 12:32"/><char style="wj" closed="true">“हे छोटे झुण्ड, मत डर; क्योंकि तुम्हारे पिता को यह भाया है, कि तुम्हें राज्य दे।</char>
 <verse eid="LUK 12:32"/><verse number="33" style="v" sid="LUK 12:33"/><char style="it" closed="true"><char style="wj" closed="true">अपनी सम्पत्ति बेचकर</char></char><note style="f" caller="+"> <char style="fr" closed="false">12:33 </char><char style="fq" closed="false">अपनी सम्पत्ति बेचकर: </char><char style="ft" closed="false">अपनी सम्पत्ति बेचकर ऐसी वस्तु में बदल लें, जो दान वितरण में इस्तेमाल किया जा सके। </char></note> <char style="wj" closed="true">दान कर दो; और अपने लिये ऐसे बटुए बनाओ, जो पुराने नहीं होते, अर्थात् स्वर्ग पर ऐसा धन इकट्ठा करो जो घटता नहीं, जिसके निकट चोर नहीं जाता, और कीड़ा नाश नहीं करता।</char>
 <verse eid="LUK 12:33"/><verse number="34" style="v" sid="LUK 12:34"/><char style="wj" closed="true">क्योंकि जहाँ तुम्हारा धन है, वहाँ तुम्हारा मन भी लगा रहेगा।</char>
 <verse eid="LUK 12:34"/></para>
-  <para style="s">सदा तैयार रहो
+  <para style="s" vid="LUK 12:34">सदा तैयार रहो
 </para>
   <para style="p"><verse number="35" style="v" sid="LUK 12:35"/><char style="wj" closed="true">“तुम्हारी कमर बंधी रहें, और तुम्हारे दीये जलते रहें।</char> <char style="bdit" closed="true">(निर्ग. 12:11, 2 राजा. 4:29, इफि. 6:14, मत्ती 5:16) </char>
 <verse eid="LUK 12:35"/><verse number="36" style="v" sid="LUK 12:36"/><char style="wj" closed="true">और तुम उन मनुष्यों के समान बनो, जो अपने स्वामी की प्रतीक्षा कर रहे हों, कि वह विवाह से कब लौटेगा; कि जब वह आकर द्वार खटखटाएँ तो तुरन्त उसके लिए खोल दें।</char>
@@ -1144,7 +1144,7 @@
 <verse eid="LUK 12:38"/><verse number="39" style="v" sid="LUK 12:39"/><char style="wj" closed="true">परन्तु तुम यह जान रखो, कि यदि घर का स्वामी जानता, कि चोर किस घड़ी आएगा, तो जागता रहता, और अपने घर में सेंध लगने न देता।</char>
 <verse eid="LUK 12:39"/><verse number="40" style="v" sid="LUK 12:40"/><char style="wj" closed="true">तुम भी तैयार रहो; क्योंकि जिस घड़ी तुम सोचते भी नहीं, उस घड़ी मनुष्य का पुत्र आ जाएगा।”</char>
 <verse eid="LUK 12:40"/></para>
-  <para style="s">विश्वासयोग्य सेवक कौन?
+  <para style="s" vid="LUK 12:40">विश्वासयोग्य सेवक कौन?
 </para>
   <para style="p"><verse number="41" style="v" sid="LUK 12:41"/>तब पतरस ने कहा, “हे प्रभु, क्या यह दृष्टान्त तू हम ही से या सबसे कहता है।”
 <verse eid="LUK 12:41"/><verse number="42" style="v" sid="LUK 12:42"/><char style="wj" closed="true">प्रभु ने कहा, “वह विश्वासयोग्य और बुद्धिमान भण्डारी कौन है, जिसका स्वामी उसे नौकर-चाकरों पर सरदार ठहराए कि उन्हें समय पर भोजन सामग्री दे।</char>
@@ -1155,7 +1155,7 @@
 <verse eid="LUK 12:46"/><verse number="47" style="v" sid="LUK 12:47"/><char style="wj" closed="true">और</char> <char style="it" closed="true"><char style="wj" closed="true">वह दास जो अपने स्वामी की इच्छा जानता था<note style="f" caller="+"> <char style="fr" closed="false">12:47 </char><char style="fq" closed="false">वह दास जो अपने स्वामी की इच्छा जानता था: </char><char style="ft" closed="false">वह परमेश्वर की आज्ञाओं और आवश्यकताओं को जानता है कि क्या हैं, को संदर्भित करता है</char></note></char></char><char style="wj" closed="true">, और तैयार न रहा और न उसकी इच्छा के अनुसार चला, बहुत मार खाएगा।</char>
 <verse eid="LUK 12:47"/><verse number="48" style="v" sid="LUK 12:48"/><char style="wj" closed="true">परन्तु जो नहीं जानकर मार खाने के योग्य काम करे वह थोड़ी मार खाएगा, इसलिए जिसे बहुत दिया गया है, उससे बहुत माँगा जाएगा; और जिसे बहुत सौंपा गया है, उससे बहुत लिया जाएगा।</char>
 <verse eid="LUK 12:48"/></para>
-  <para style="s">शान्ति नहीं फूट
+  <para style="s" vid="LUK 12:48">शान्ति नहीं फूट
 </para>
   <para style="p"><verse number="49" style="v" sid="LUK 12:49"/><char style="wj" closed="true">“मैं पृथ्वी पर</char> <char style="it" closed="true"><char style="wj" closed="true">आग<note style="f" caller="+"> <char style="fr" closed="false">12:49 </char><char style="fq" closed="false">आग: </char><char style="ft" closed="false">आग, परिणामतः यहाँ पर कलह और विवाद, और आपदाओं का प्रतीक है।</char></note></char></char> <char style="wj" closed="true">लगाने आया हूँ; और क्या चाहता हूँ केवल यह कि अभी सुलग जाती!</char>
 <verse eid="LUK 12:49"/><verse number="50" style="v" sid="LUK 12:50"/><char style="wj" closed="true">मुझे तो एक बपतिस्मा लेना है; और जब तक वह न हो ले तब तक मैं कैसी व्यथा में रहूँगा!</char>
@@ -1163,18 +1163,18 @@
 <verse eid="LUK 12:51"/><verse number="52" style="v" sid="LUK 12:52"/><char style="wj" closed="true">क्योंकि अब से एक घर में पाँच जन आपस में विरोध रखेंगे, तीन दो से दो तीन से।</char>
 <verse eid="LUK 12:52"/><verse number="53" style="v" sid="LUK 12:53"/><char style="wj" closed="true">पिता पुत्र से, और पुत्र पिता से विरोध रखेगा; माँ बेटी से, और बेटी माँ से, सास बहू से, और बहू सास से विरोध रखेगी।”</char> <char style="bdit" closed="true">(मीका 7:6) </char>
 <verse eid="LUK 12:53"/></para>
-  <para style="s">समय की पहचान
+  <para style="s" vid="LUK 12:53">समय की पहचान
 </para>
   <para style="p"><verse number="54" style="v" sid="LUK 12:54"/>और उसने भीड़ से भी कहा, <char style="wj" closed="true">“जब बादल को पश्चिम से उठते देखते हो, तो तुरन्त कहते हो, कि वर्षा होगी; और ऐसा ही होता है।</char>
 <verse eid="LUK 12:54"/><verse number="55" style="v" sid="LUK 12:55"/><char style="wj" closed="true">और जब दक्षिणी हवा चलती देखते हो तो कहते हो, कि लूह चलेगी, और ऐसा ही होता है।</char>
 <verse eid="LUK 12:55"/><verse number="56" style="v" sid="LUK 12:56"/><char style="wj" closed="true">हे कपटियों, तुम धरती और आकाश के रूप में भेद कर सकते हो, परन्तु इस युग के विषय में क्यों भेद करना नहीं जानते?</char>
 <verse eid="LUK 12:56"/></para>
-  <para style="s">अपनी समस्याओं को सुलझाओ
+  <para style="s" vid="LUK 12:56">अपनी समस्याओं को सुलझाओ
 </para>
   <para style="p"><verse number="57" style="v" sid="LUK 12:57"/><char style="wj" closed="true">“तुम आप ही निर्णय क्यों नहीं कर लेते, कि उचित क्या है?</char>
 <verse eid="LUK 12:57"/><verse number="58" style="v" sid="LUK 12:58"/><char style="wj" closed="true">जब तू अपने मुद्दई के साथ न्यायाधीश के पास जा रहा है, तो मार्ग ही में उससे छूटने का यत्न कर ले ऐसा न हो, कि वह तुझे न्यायी के पास खींच ले जाए, और न्यायी तुझे सिपाही को सौंपे और सिपाही तुझे बन्दीगृह में डाल दे।</char>
 <verse eid="LUK 12:58"/><verse number="59" style="v" sid="LUK 12:59"/><char style="wj" closed="true">मैं तुम से कहता हूँ, कि जब तक तू पाई-पाई न चुका देगा तब तक वहाँ से छूटने न पाएगा।”</char>
-<verse eid="LUK 12:59"/><verse eid="LUK 12:59"/></para>
+<verse eid="LUK 12:59"/></para>
   <chapter eid="LUK 12"/>
   <chapter number="13" style="c" sid="LUK 13"/>
   <para style="s">पश्चाताप करो या नाश हों
@@ -1185,14 +1185,14 @@
 <verse eid="LUK 13:3"/><verse number="4" style="v" sid="LUK 13:4"/><char style="wj" closed="true">या क्या तुम समझते हो, कि वे अठारह जन जिन पर शीलोह का गुम्मट गिरा, और वे दबकर मर गए: यरूशलेम के और सब रहनेवालों से अधिक अपराधी थे?</char>
 <verse eid="LUK 13:4"/><verse number="5" style="v" sid="LUK 13:5"/><char style="wj" closed="true">मैं तुम से कहता हूँ, कि नहीं; परन्तु यदि तुम मन न फिराओगे तो तुम भी सब इसी रीति से नाश होंगे।”</char>
 <verse eid="LUK 13:5"/></para>
-  <para style="s">बिना फलवाला अंजीर का पेड़
+  <para style="s" vid="LUK 13:5">बिना फलवाला अंजीर का पेड़
 </para>
   <para style="p"><verse number="6" style="v" sid="LUK 13:6"/>फिर उसने यह दृष्टान्त भी कहा, <char style="wj" closed="true">“किसी की</char> <char style="it" closed="true"><char style="wj" closed="true">अंगूर की बारी<note style="f" caller="+"> <char style="fr" closed="false">13:6 </char><char style="fq" closed="false">अंगूर की बारी: </char><char style="ft" closed="false">एक स्थान जहाँ पर अंगूर की बारी लगाई जाती थी।</char></note></char></char> <char style="wj" closed="true">में एक अंजीर का पेड़ लगा हुआ था: वह उसमें फल ढूँढ़ने आया, परन्तु न पाया।</char> <char style="bdit" closed="true">(मत्ती 21:19,20, मर. 11:12-14) </char>
 <verse eid="LUK 13:6"/><verse number="7" style="v" sid="LUK 13:7"/><char style="wj" closed="true">तब उसने बारी के रखवाले से कहा, ‘देख तीन वर्ष से मैं इस अंजीर के पेड़ में फल ढूँढ़ने आता हूँ, परन्तु नहीं पाता, इसे काट डाल कि यह भूमि को भी क्यों रोके रहे?’</char>
 <verse eid="LUK 13:7"/><verse number="8" style="v" sid="LUK 13:8"/><char style="wj" closed="true">उसने उसको उत्तर दिया, कि हे स्वामी, इसे इस वर्ष तो और रहने दे; कि मैं इसके चारों ओर खोदकर खाद डालूँ।</char>
 <verse eid="LUK 13:8"/><verse number="9" style="v" sid="LUK 13:9"/><char style="wj" closed="true">अतः आगे को फले तो भला, नहीं तो उसे काट डालना।”</char>
 <verse eid="LUK 13:9"/></para>
-  <para style="s">कुबड़ी स्त्री को चंगा करना
+  <para style="s" vid="LUK 13:9">कुबड़ी स्त्री को चंगा करना
 </para>
   <para style="p"><verse number="10" style="v" sid="LUK 13:10"/>सब्त के दिन वह एक आराधनालय में उपदेश दे रहा था।
 <verse eid="LUK 13:10"/><verse number="11" style="v" sid="LUK 13:11"/>वहाँ एक स्त्री थी, जिसे अठारह वर्ष से एक दुर्बल करनेवाली दुष्टात्मा लगी थी, और वह कुबड़ी हो गई थी, और किसी रीति से सीधी नहीं हो सकती थी।
@@ -1203,7 +1203,7 @@
 <verse eid="LUK 13:15"/><verse number="16" style="v" sid="LUK 13:16"/><char style="wj" closed="true">और क्या उचित न था, कि यह स्त्री जो अब्राहम की बेटी है, जिसे शैतान ने अठारह वर्ष से बाँध रखा था, सब्त के दिन इस बन्धन से छुड़ाई जाती?”</char>
 <verse eid="LUK 13:16"/><verse number="17" style="v" sid="LUK 13:17"/>जब उसने ये बातें कहीं, तो उसके सब विरोधी लज्जित हो गए, और सारी भीड़ उन महिमा के कामों से जो वह करता था, आनन्दित हुई।
 <verse eid="LUK 13:17"/></para>
-  <para style="s">राई के दाने और ख़मीर का दृष्टान्त
+  <para style="s" vid="LUK 13:17">राई के दाने और ख़मीर का दृष्टान्त
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 13:18"/>फिर उसने कहा, <char style="wj" closed="true">“परमेश्वर का राज्य किसके समान है? और मैं उसकी उपमा किस से दूँ?</char>
 <verse eid="LUK 13:18"/><verse number="19" style="v" sid="LUK 13:19"/><char style="wj" closed="true">वह राई के एक दाने के समान है, जिसे किसी मनुष्य ने लेकर अपनी बारी में बोया: और वह बढ़कर पेड़ हो गया; और आकाश के पक्षियों ने उसकी डालियों पर बसेरा किया।”</char> <char style="bdit" closed="true">(मत्ती 13:31,32, यहे. 31:6, दानि. 4:21) </char>
@@ -1211,7 +1211,7 @@
   <para style="p"><verse number="20" style="v" sid="LUK 13:20"/>उसने फिर कहा, <char style="wj" closed="true">“मैं परमेश्वर के राज्य कि उपमा किस से दूँ?</char>
 <verse eid="LUK 13:20"/><verse number="21" style="v" sid="LUK 13:21"/><char style="wj" closed="true">वह ख़मीर के समान है, जिसको किसी स्त्री ने लेकर तीन पसेरी आटे में मिलाया, और होते-होते सब आटा ख़मीर हो गया।”</char>
 <verse eid="LUK 13:21"/></para>
-  <para style="s">सकेत द्वार
+  <para style="s" vid="LUK 13:21">सकेत द्वार
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 13:22"/>वह नगर-नगर, और गाँव-गाँव होकर उपदेश देता हुआ यरूशलेम की ओर जा रहा था।
 <verse eid="LUK 13:22"/><verse number="23" style="v" sid="LUK 13:23"/>और किसी ने उससे पूछा, “हे प्रभु, क्या उद्धार पानेवाले थोड़े हैं?” उसने उनसे कहा,
@@ -1223,17 +1223,17 @@
 <verse eid="LUK 13:28"/><verse number="29" style="v" sid="LUK 13:29"/><char style="wj" closed="true">और पूर्व और पश्चिम; उत्तर और दक्षिण से लोग आकर परमेश्वर के राज्य के भोज में भागी होंगे।</char> <char style="bdit" closed="true">(यशा. 66:18, प्रका. 7:9, भज. 107:3, मला. 1:11) </char>
 <verse eid="LUK 13:29"/><verse number="30" style="v" sid="LUK 13:30"/><char style="wj" closed="true">यह जान लो, कितने पिछले हैं वे प्रथम होंगे, और कितने जो प्रथम हैं, वे पिछले होंगे।”</char>
 <verse eid="LUK 13:30"/></para>
-  <para style="s">हेरोदेस की शत्रुता
+  <para style="s" vid="LUK 13:30">हेरोदेस की शत्रुता
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 13:31"/>उसी घड़ी कितने फरीसियों ने आकर उससे कहा, “यहाँ से निकलकर चला जा; क्योंकि हेरोदेस तुझे मार डालना चाहता है।”
 <verse eid="LUK 13:31"/><verse number="32" style="v" sid="LUK 13:32"/>उसने उनसे कहा, <char style="wj" closed="true">“जाकर उस लोमड़ी से कह दो, कि देख मैं आज और कल दुष्टात्माओं को निकालता और बीमारों को चंगा करता हूँ और तीसरे दिन अपना कार्य पूरा करूँगा।</char>
 <verse eid="LUK 13:32"/><verse number="33" style="v" sid="LUK 13:33"/><char style="wj" closed="true">तो भी मुझे आज और कल और परसों चलना अवश्य है, क्योंकि हो नहीं सकता कि कोई भविष्यद्वक्ता यरूशलेम के बाहर मारा जाए।</char>
 <verse eid="LUK 13:33"/></para>
-  <para style="s">यरूशलेम के लिये विलाप
+  <para style="s" vid="LUK 13:33">यरूशलेम के लिये विलाप
 </para>
   <para style="p"><verse number="34" style="v" sid="LUK 13:34"/><char style="wj" closed="true">“हे यरूशलेम! हे यरूशलेम! तू जो भविष्यद्वक्ताओं को मार डालता है, और जो तेरे पास भेजे गए उन्हें पथराव करता है; कितनी ही बार मैंने यह चाहा, कि जैसे मुर्गी अपने बच्चों को अपने पंखों के नीचे इकट्ठे करती है, वैसे ही मैं भी तेरे बालकों को इकट्ठे करूँ, पर तुम ने यह न चाहा।</char>
 <verse eid="LUK 13:34"/><verse number="35" style="v" sid="LUK 13:35"/><char style="wj" closed="true">देखो, तुम्हारा घर तुम्हारे लिये उजाड़ छोड़ा जाता है, और मैं तुम से कहता हूँ; जब तक तुम न कहोगे, ‘धन्य है वह, जो प्रभु के नाम से आता है,’ तब तक तुम मुझे फिर कभी न देखोगे।”</char> <char style="bdit" closed="true">(भज. 118:26, यिर्म. 12:7) </char>
-<verse eid="LUK 13:35"/><verse eid="LUK 13:35"/></para>
+<verse eid="LUK 13:35"/></para>
   <chapter eid="LUK 13"/>
   <chapter number="14" style="c" sid="LUK 14"/>
   <para style="s">सब्त के दिन चंगाई
@@ -1245,7 +1245,7 @@
 <verse eid="LUK 14:4"/><verse number="5" style="v" sid="LUK 14:5"/>और उनसे कहा, <char style="wj" closed="true">“तुम में से ऐसा कौन है, जिसका पुत्र या बैल कुएँ में गिर जाए और वह सब्त के दिन उसे तुरन्त बाहर न निकाल ले?”</char>
 <verse eid="LUK 14:5"/><verse number="6" style="v" sid="LUK 14:6"/>वे इन बातों का कुछ उत्तर न दे सके।
 <verse eid="LUK 14:6"/></para>
-  <para style="s">अतिथियों का सत्कार
+  <para style="s" vid="LUK 14:6">अतिथियों का सत्कार
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 14:7"/>जब उसने देखा, कि आमन्त्रित लोग कैसे मुख्य-मुख्य जगह चुन लेते हैं तो एक दृष्टान्त देकर उनसे कहा,
 <verse eid="LUK 14:7"/><verse number="8" style="v" sid="LUK 14:8"/><char style="wj" closed="true">“जब कोई तुझे विवाह में बुलाए, तो मुख्य जगह में न बैठना, कहीं ऐसा न हो, कि उसने तुझ से भी किसी बड़े को नेवता दिया हो।</char>
@@ -1253,13 +1253,13 @@
 <verse eid="LUK 14:9"/><verse number="10" style="v" sid="LUK 14:10"/><char style="wj" closed="true">पर जब तू बुलाया जाए, तो सबसे नीची जगह जा बैठ, कि जब वह, जिसने तुझे नेवता दिया है आए, तो तुझ से कहे ‘हे मित्र, आगे बढ़कर बैठ,’ तब तेरे साथ बैठनेवालों के सामने तेरी बड़ाई होगी।</char> <char style="bdit" closed="true">(नीति. 25:6,7) </char>
 <verse eid="LUK 14:10"/><verse number="11" style="v" sid="LUK 14:11"/><char style="wj" closed="true">क्योंकि जो कोई अपने आपको बड़ा बनाएगा, वह छोटा किया जाएगा; और जो कोई अपने आपको छोटा बनाएगा, वह बड़ा किया जाएगा।”</char>
 <verse eid="LUK 14:11"/></para>
-  <para style="s">प्रतिफल
+  <para style="s" vid="LUK 14:11">प्रतिफल
 </para>
   <para style="p"><verse number="12" style="v" sid="LUK 14:12"/>तब उसने अपने नेवता देनेवाले से भी कहा, <char style="wj" closed="true">“जब तू दिन का या रात का भोज करे, तो अपने मित्रों या भाइयों या कुटुम्बियों या धनवान पड़ोसियों को न बुला, कहीं ऐसा न हो, कि वे भी तुझे नेवता दें, और तेरा बदला हो जाए।</char>
 <verse eid="LUK 14:12"/><verse number="13" style="v" sid="LUK 14:13"/><char style="wj" closed="true">परन्तु जब तू भोज करे, तो कंगालों, टुण्डों, लँगड़ों और अंधों को बुला।</char>
 <verse eid="LUK 14:13"/><verse number="14" style="v" sid="LUK 14:14"/><char style="wj" closed="true">तब तू धन्य होगा, क्योंकि उनके पास तुझे बदला देने को कुछ नहीं, परन्तु तुझे</char> <char style="it" closed="true"><char style="wj" closed="true">धर्मियों के जी उठने<note style="f" caller="+"> <char style="fr" closed="false">14:14 </char><char style="fq" closed="false">धर्मियों के जी उठने: </char><char style="ft" closed="false">जब धर्मी या पवित्र मरे हुओं में से जी उठाया जाएगा।</char></note></char></char> <char style="wj" closed="true">पर इसका प्रतिफल मिलेगा।”</char>
 <verse eid="LUK 14:14"/></para>
-  <para style="s">बड़े भोज का दृष्टान्त
+  <para style="s" vid="LUK 14:14">बड़े भोज का दृष्टान्त
 </para>
   <para style="p"><verse number="15" style="v" sid="LUK 14:15"/>उसके साथ भोजन करनेवालों में से एक ने ये बातें सुनकर उससे कहा, “धन्य है वह, जो परमेश्वर के राज्य में रोटी खाएगा।”
 <verse eid="LUK 14:15"/><verse number="16" style="v" sid="LUK 14:16"/>उसने उससे कहा, <char style="wj" closed="true">“किसी मनुष्य ने बड़ा भोज दिया और बहुतों को बुलाया।</char>
@@ -1272,7 +1272,7 @@
 <verse eid="LUK 14:22"/><verse number="23" style="v" sid="LUK 14:23"/><char style="wj" closed="true">स्वामी ने दास से कहा, ‘सड़कों पर और बाड़ों की ओर जाकर लोगों को बरबस ले ही आ ताकि मेरा घर भर जाए।</char>
 <verse eid="LUK 14:23"/><verse number="24" style="v" sid="LUK 14:24"/><char style="wj" closed="true">क्योंकि मैं तुम से कहता हूँ, कि</char> <char style="it" closed="true"><char style="wj" closed="true">उन आमन्त्रित लोगों में से कोई मेरे भोज को न चखेगा<note style="f" caller="+"> <char style="fr" closed="false">14:24 </char><char style="fq" closed="false">उन आमन्त्रित लोगों में से कोई मेरे भोज को न चखेगा: </char><char style="ft" closed="false">जिसने जान बूझकर सुसमाचार को अस्वीकार किया उनमें से कोई भी उद्धार नहीं पाएगा।</char></note></char></char><char style="wj" closed="true">।’”</char>
 <verse eid="LUK 14:24"/></para>
-  <para style="s">कौन यीशु का चेला बन सकता है?
+  <para style="s" vid="LUK 14:24">कौन यीशु का चेला बन सकता है?
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 14:25"/>और जब बड़ी भीड़ उसके साथ जा रही थी, तो उसने पीछे फिरकर उनसे कहा।
 <verse eid="LUK 14:25"/><verse number="26" style="v" sid="LUK 14:26"/><char style="wj" closed="true">“यदि कोई मेरे पास आए, और अपने पिता और माता और पत्नी और बच्चों और भाइयों और बहनों वरन् अपने प्राण को भी अप्रिय न जाने, तो वह मेरा चेला नहीं हो सकता;</char> <char style="bdit" closed="true">(मत्ती 10:37, यूह. 12:25, व्यव. 33:9) </char>
@@ -1285,11 +1285,11 @@
 <verse eid="LUK 14:31"/><verse number="32" style="v" sid="LUK 14:32"/><char style="wj" closed="true">नहीं तो उसके दूर रहते ही, वह दूत को भेजकर मिलाप करना चाहेगा।</char>
 <verse eid="LUK 14:32"/><verse number="33" style="v" sid="LUK 14:33"/><char style="wj" closed="true">इसी रीति से तुम में से जो कोई अपना सब कुछ त्याग न दे, तो वह मेरा चेला नहीं हो सकता।</char>
 <verse eid="LUK 14:33"/></para>
-  <para style="s">स्वादहीन नमक
+  <para style="s" vid="LUK 14:33">स्वादहीन नमक
 </para>
   <para style="p"><verse number="34" style="v" sid="LUK 14:34"/><char style="wj" closed="true">“नमक तो अच्छा है, परन्तु यदि नमक का स्वाद बिगड़ जाए, तो वह किस वस्तु से नमकीन किया जाएगा।</char>
 <verse eid="LUK 14:34"/><verse number="35" style="v" sid="LUK 14:35"/><char style="wj" closed="true">वह न तो भूमि के और न खाद के लिये काम में आता है: उसे तो लोग बाहर फेंक देते हैं। जिसके सुनने के कान हों वह सुन ले।”</char>
-<verse eid="LUK 14:35"/><verse eid="LUK 14:35"/></para>
+<verse eid="LUK 14:35"/></para>
   <chapter eid="LUK 14"/>
   <chapter number="15" style="c" sid="LUK 15"/>
   <para style="s">खोई हुई भेड़ का दृष्टान्त
@@ -1303,13 +1303,13 @@
 <verse eid="LUK 15:5"/><verse number="6" style="v" sid="LUK 15:6"/><char style="wj" closed="true">और घर में आकर मित्रों और पड़ोसियों को इकट्ठे करके कहता है, ‘मेरे साथ आनन्द करो, क्योंकि मेरी खोई हुई भेड़ मिल गई है।’</char>
 <verse eid="LUK 15:6"/><verse number="7" style="v" sid="LUK 15:7"/><char style="wj" closed="true">मैं तुम से कहता हूँ; कि इसी रीति से एक मन फिरानेवाले पापी के विषय में भी स्वर्ग में इतना ही आनन्द होगा, जितना कि निन्यानवे ऐसे धर्मियों के विषय नहीं होता, जिन्हें मन फिराने की आवश्यकता नहीं।</char>
 <verse eid="LUK 15:7"/></para>
-  <para style="s">खोए हुए सिक्के का दृष्टान्त
+  <para style="s" vid="LUK 15:7">खोए हुए सिक्के का दृष्टान्त
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 15:8"/><char style="wj" closed="true">“या कौन ऐसी स्त्री होगी, जिसके पास दस चाँदी के सिक्के हों, और उनमें से एक खो जाए; तो वह दीया जलाकर और घर झाड़-बुहारकर जब तक मिल न जाए, जी लगाकर खोजती न रहे?</char>
 <verse eid="LUK 15:8"/><verse number="9" style="v" sid="LUK 15:9"/><char style="wj" closed="true">और जब मिल जाता है, तो वह अपने सखियों और पड़ोसिनों को इकट्ठा करके कहती है, कि ‘मेरे साथ आनन्द करो, क्योंकि मेरा खोया हुआ सिक्का मिल गया है।’</char>
 <verse eid="LUK 15:9"/><verse number="10" style="v" sid="LUK 15:10"/><char style="wj" closed="true">मैं तुम से कहता हूँ; कि इसी रीति से एक मन फिरानेवाले पापी के विषय में परमेश्वर के स्वर्गदूतों के सामने आनन्द होता है।”</char>
 <verse eid="LUK 15:10"/></para>
-  <para style="s">उड़ाऊ पुत्र का दृष्टान्त
+  <para style="s" vid="LUK 15:10">उड़ाऊ पुत्र का दृष्टान्त
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 15:11"/>फिर उसने कहा, <char style="wj" closed="true">“किसी मनुष्य के दो पुत्र थे।</char>
 <verse eid="LUK 15:11"/><verse number="12" style="v" sid="LUK 15:12"/><char style="wj" closed="true">उनमें से छोटे ने पिता से कहा ‘हे पिता, सम्पत्ति में से जो भाग मेरा हो, वह मुझे दे दीजिए।’ उसने उनको अपनी सम्पत्ति बाँट दी।</char>
@@ -1321,7 +1321,7 @@
 <verse eid="LUK 15:17"/><verse number="18" style="v" sid="LUK 15:18"/><char style="wj" closed="true">मैं अब उठकर अपने पिता के पास जाऊँगा और उससे कहूँगा कि पिता जी मैंने स्वर्ग के विरोध में और तेरी दृष्टि में पाप किया है।</char> <char style="bdit" closed="true">(भज. 51:4) </char>
 <verse eid="LUK 15:18"/><verse number="19" style="v" sid="LUK 15:19"/><char style="wj" closed="true">अब इस योग्य नहीं रहा कि तेरा पुत्र कहलाऊँ, मुझे अपने एक मजदूर के समान रख ले।’</char>
 <verse eid="LUK 15:19"/></para>
-  <para style="s">उड़ाऊ पुत्र का लौटना
+  <para style="s" vid="LUK 15:19">उड़ाऊ पुत्र का लौटना
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 15:20"/><char style="wj" closed="true">“तब वह उठकर, अपने पिता के पास चला: वह अभी दूर ही था, कि उसके पिता ने उसे देखकर तरस खाया, और दौड़कर उसे गले लगाया, और बहुत चूमा।</char>
 <verse eid="LUK 15:20"/><verse number="21" style="v" sid="LUK 15:21"/><char style="wj" closed="true">पुत्र ने उससे कहा, ‘पिता जी, मैंने स्वर्ग के विरोध में और तेरी दृष्टि में पाप किया है; और अब इस योग्य नहीं रहा, कि तेरा पुत्र कहलाऊँ।’</char>
@@ -1329,7 +1329,7 @@
 <verse eid="LUK 15:22"/><verse number="23" style="v" sid="LUK 15:23"/><char style="wj" closed="true">और बड़ा भोज तैयार करो ताकि हम खाएँ और आनन्द मनाएँ।</char>
 <verse eid="LUK 15:23"/><verse number="24" style="v" sid="LUK 15:24"/><char style="wj" closed="true">क्योंकि मेरा यह पुत्र मर गया था, फिर जी गया है:</char> <char style="it" closed="true"><char style="wj" closed="true">खो गया था<note style="f" caller="+"> <char style="fr" closed="false">15:24 </char><char style="fq" closed="false">खो गया था: </char><char style="ft" closed="false">घर से दूर भटका हुआ था, और हम नहीं जानते कि वह कहाँ था।</char></note></char></char><char style="wj" closed="true">, अब मिल गया है।’ और वे आनन्द करने लगे।</char>
 <verse eid="LUK 15:24"/></para>
-  <para style="s">बड़े पुत्र की शिकायत
+  <para style="s" vid="LUK 15:24">बड़े पुत्र की शिकायत
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 15:25"/><char style="wj" closed="true">“परन्तु उसका जेठा पुत्र खेत में था। और जब वह आते हुए घर के निकट पहुँचा, तो उसने गाने-बजाने और नाचने का शब्द सुना।</char>
 <verse eid="LUK 15:25"/><verse number="26" style="v" sid="LUK 15:26"/><char style="wj" closed="true">और उसने एक दास को बुलाकर पूछा, ‘यह क्या हो रहा है?’</char>
@@ -1340,7 +1340,7 @@
 <verse eid="LUK 15:29"/><verse number="30" style="v" sid="LUK 15:30"/><char style="wj" closed="true">परन्तु जब तेरा यह पुत्र, जिसने तेरी सम्पत्ति वेश्याओं में उड़ा दी है, आया, तो उसके लिये तूने बड़ा भोज तैयार कराया।’</char>
 <verse eid="LUK 15:30"/><verse number="31" style="v" sid="LUK 15:31"/><char style="wj" closed="true">उसने उससे कहा, ‘पुत्र, तू सर्वदा मेरे साथ है; और</char><char style="it" closed="true"><char style="wj" closed="true">जो कुछ मेरा है वह सब तेरा ही है<note style="f" caller="+"> <char style="fr" closed="false">15:31 </char><char style="fq" closed="false">जो कुछ मेरा है वह सब तेरा ही है: </char><char style="ft" closed="false">सम्पत्ति का बँटवारा किया गया था, बड़े बेटे के लिये क्या वास्तविकता थी, वह सब कुछ का वारिस था और उसे इस्तेमाल करने का अधिकार था।</char></note></char></char><char style="wj" closed="true">।</char>
 <verse eid="LUK 15:31"/><verse number="32" style="v" sid="LUK 15:32"/><char style="wj" closed="true">परन्तु अब आनन्द करना और मगन होना चाहिए क्योंकि यह तेरा भाई मर गया था फिर जी गया है; खो गया था, अब मिल गया है।’”</char>
-<verse eid="LUK 15:32"/><verse eid="LUK 15:32"/></para>
+<verse eid="LUK 15:32"/></para>
   <chapter eid="LUK 15"/>
   <chapter number="16" style="c" sid="LUK 16"/>
   <para style="s">चालाक प्रबन्धक
@@ -1361,7 +1361,7 @@
 <verse eid="LUK 16:12"/></para>
   <para style="p"><verse number="13" style="v" sid="LUK 16:13"/><char style="wj" closed="true">“कोई दास दो स्वामियों की सेवा नहीं कर सकता क्योंकि वह तो एक से बैर और दूसरे से प्रेम रखेगा; या एक से मिला रहेगा और दूसरे को तुच्छ जानेगा: तुम परमेश्वर और धन दोनों की सेवा नहीं कर सकते।”</char>
 <verse eid="LUK 16:13"/></para>
-  <para style="s">परमेश्वर के राज्य का मूल्य
+  <para style="s" vid="LUK 16:13">परमेश्वर के राज्य का मूल्य
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 16:14"/>फरीसी जो लोभी थे, ये सब बातें सुनकर उसका उपहास करने लगे।
 <verse eid="LUK 16:14"/><verse number="15" style="v" sid="LUK 16:15"/>उसने उनसे कहा, <char style="wj" closed="true">“तुम तो मनुष्यों के सामने अपने आपको धर्मी ठहराते हो, परन्तु परमेश्वर तुम्हारे मन को जानता है, क्योंकि जो वस्तु मनुष्यों की दृष्टि में महान है, वह परमेश्वर के निकट घृणित है।</char>
@@ -1371,7 +1371,7 @@
 <verse eid="LUK 16:17"/></para>
   <para style="p"><verse number="18" style="v" sid="LUK 16:18"/><char style="wj" closed="true">“जो कोई अपनी पत्नी को त्याग कर दूसरी से विवाह करता है, वह व्यभिचार करता है, और जो कोई ऐसी त्यागी हुई स्त्री से विवाह करता है, वह भी व्यभिचार करता है।</char>
 <verse eid="LUK 16:18"/></para>
-  <para style="s">धनवान व्यक्ति और गरीब लाज़र
+  <para style="s" vid="LUK 16:18">धनवान व्यक्ति और गरीब लाज़र
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 16:19"/><char style="wj" closed="true">“एक धनवान मनुष्य था जो बैंगनी कपड़े और मलमल पहनता और प्रतिदिन सुख-विलास और धूम-धाम के साथ रहता था।</char>
 <verse eid="LUK 16:19"/><verse number="20" style="v" sid="LUK 16:20"/><char style="wj" closed="true">और</char> <char style="it" closed="true"><char style="wj" closed="true">लाज़र<note style="f" caller="+"> <char style="fr" closed="false">16:20 </char><char style="fq" closed="false">लाज़र: </char><char style="ft" closed="false">लाज़र इब्रानी शब्द है, और इसका मतलब मदद के लिये बेसहारा आदमी, एक जरुरतमन्द, गरीब आदमी से हैं।</char></note></char></char> <char style="wj" closed="true">नाम का एक कंगाल घावों से भरा हुआ उसकी डेवढ़ी पर छोड़ दिया जाता था।</char>
@@ -1386,7 +1386,7 @@
 <verse eid="LUK 16:28"/><verse number="29" style="v" sid="LUK 16:29"/><char style="wj" closed="true">अब्राहम ने उससे कहा, ‘उनके पास तो मूसा और भविष्यद्वक्ताओं की पुस्तकें हैं, वे उनकी सुनें।’</char>
 <verse eid="LUK 16:29"/><verse number="30" style="v" sid="LUK 16:30"/><char style="wj" closed="true">उसने कहा, ‘नहीं, हे पिता अब्राहम; पर यदि कोई मरे हुओं में से उनके पास जाए, तो वे मन फिराएँगे।’</char>
 <verse eid="LUK 16:30"/><verse number="31" style="v" sid="LUK 16:31"/><char style="wj" closed="true">उसने उससे कहा, ‘जब वे मूसा और भविष्यद्वक्ताओं की नहीं सुनते, तो यदि मरे हुओं में से कोई भी जी उठे तो भी उसकी नहीं मानेंगे।’” </char>
-<verse eid="LUK 16:31"/><verse eid="LUK 16:31"/></para>
+<verse eid="LUK 16:31"/></para>
   <chapter eid="LUK 16"/>
   <chapter number="17" style="c" sid="LUK 17"/>
   <para style="s">चेतावनी
@@ -1396,19 +1396,19 @@
 <verse eid="LUK 17:2"/><verse number="3" style="v" sid="LUK 17:3"/><char style="wj" closed="true">सचेत रहो; यदि तेरा भाई अपराध करे तो उसे डाँट, और यदि पछताए तो उसे क्षमा कर।</char>
 <verse eid="LUK 17:3"/><verse number="4" style="v" sid="LUK 17:4"/><char style="wj" closed="true">यदि दिन भर में वह सात बार तेरा अपराध करे और सातों बार तेरे पास फिर आकर कहे, कि मैं पछताता हूँ, तो उसे क्षमा कर।”</char>
 <verse eid="LUK 17:4"/></para>
-  <para style="s">तुम्हारा विश्वास कितना बड़ा है?
+  <para style="s" vid="LUK 17:4">तुम्हारा विश्वास कितना बड़ा है?
 </para>
   <para style="p"><verse number="5" style="v" sid="LUK 17:5"/>तब प्रेरितों ने प्रभु से कहा, “हमारा विश्वास बढ़ा।”
 <verse eid="LUK 17:5"/><verse number="6" style="v" sid="LUK 17:6"/>प्रभु ने कहा, <char style="wj" closed="true">“यदि तुम को राई के दाने के बराबर भी विश्वास होता, तो तुम इस शहतूत के पेड़ से कहते कि जड़ से उखड़कर समुद्र में लग जा, तो वह तुम्हारी मान लेता।</char>
 <verse eid="LUK 17:6"/></para>
-  <para style="s">उत्तम सेवक
+  <para style="s" vid="LUK 17:6">उत्तम सेवक
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 17:7"/><char style="wj" closed="true">“पर तुम में से ऐसा कौन है, जिसका दास हल जोतता, या भेड़ें चराता हो, और जब वह खेत से आए, तो उससे कहे, ‘तुरन्त आकर भोजन करने बैठ’?</char>
 <verse eid="LUK 17:7"/><verse number="8" style="v" sid="LUK 17:8"/><char style="wj" closed="true">क्या वह उनसे न कहेगा, कि मेरा खाना तैयार कर: और जब तक मैं खाऊँ-पीऊँ तब तक कमर बाँधकर मेरी सेवा कर; इसके बाद तू भी खा पी लेना?</char>
 <verse eid="LUK 17:8"/><verse number="9" style="v" sid="LUK 17:9"/><char style="wj" closed="true">क्या वह उस दास का एहसान मानेगा, कि उसने वे ही काम किए जिसकी आज्ञा दी गई थी?</char>
 <verse eid="LUK 17:9"/><verse number="10" style="v" sid="LUK 17:10"/><char style="wj" closed="true">इसी रीति से तुम भी, जब उन सब कामों को कर चुके हो जिसकी आज्ञा तुम्हें दी गई थी, तो कहो, ‘हम निकम्मे दास हैं; कि जो हमें करना चाहिए था वही किया है।’”</char>
 <verse eid="LUK 17:10"/></para>
-  <para style="s">एक कोढ़ी का आभार
+  <para style="s" vid="LUK 17:10">एक कोढ़ी का आभार
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 17:11"/>और ऐसा हुआ कि वह यरूशलेम को जाते हुए सामरिया और गलील प्रदेश की सीमा से होकर जा रहा था।
 <verse eid="LUK 17:11"/><verse number="12" style="v" sid="LUK 17:12"/>और किसी गाँव में प्रवेश करते समय उसे दस कोढ़ी मिले। <char style="bdit" closed="true">(लैव्य. 13:46) </char>
@@ -1420,7 +1420,7 @@
 <verse eid="LUK 17:17"/><verse number="18" style="v" sid="LUK 17:18"/><char style="wj" closed="true">क्या इस परदेशी को छोड़ कोई और न निकला, जो परमेश्वर की बड़ाई करता?”</char>
 <verse eid="LUK 17:18"/><verse number="19" style="v" sid="LUK 17:19"/>तब उसने उससे कहा, <char style="wj" closed="true">“उठकर चला जा; तेरे विश्वास ने तुझे चंगा किया है।”</char>
 <verse eid="LUK 17:19"/></para>
-  <para style="s">परमेश्वर के राज्य का प्रगट होना
+  <para style="s" vid="LUK 17:19">परमेश्वर के राज्य का प्रगट होना
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 17:20"/>जब फरीसियों ने उससे पूछा, कि परमेश्वर का राज्य कब आएगा? तो उसने उनको उत्तर दिया, <char style="wj" closed="true">“परमेश्वर का राज्य प्रगट रूप में नहीं आता।</char>
 <verse eid="LUK 17:20"/><verse number="21" style="v" sid="LUK 17:21"/><char style="wj" closed="true">और लोग यह न कहेंगे, कि देखो, यहाँ है, या वहाँ है। क्योंकि, परमेश्वर का राज्य तुम्हारे बीच में है।”</char>
@@ -1442,7 +1442,7 @@
 <verse eid="LUK 17:34"/><verse number="35" style="v" sid="LUK 17:35"/><char style="wj" closed="true">दो स्त्रियाँ एक साथ चक्की पीसती होंगी, एक ले ली जाएगी, और दूसरी छोड़ दी जाएगी।</char>
 <verse eid="LUK 17:35"/><verse number="36" style="v" sid="LUK 17:36"/><char style="wj" closed="true">[दो जन खेत में होंगे एक ले लिया जाएगा और दूसरा छोड़ा जाएगा।]”</char>
 <verse eid="LUK 17:36"/><verse number="37" style="v" sid="LUK 17:37"/>यह सुन उन्होंने उससे पूछा, “हे प्रभु यह कहाँ होगा?” उसने उनसे कहा, <char style="wj" closed="true">“जहाँ लाश हैं, वहाँ गिद्ध इकट्ठे होंगे।”</char> <char style="bdit" closed="true">(अय्यू. 39:30) </char>
-<verse eid="LUK 17:37"/><verse eid="LUK 17:37"/></para>
+<verse eid="LUK 17:37"/></para>
   <chapter eid="LUK 17"/>
   <chapter number="18" style="c" sid="LUK 18"/>
   <para style="s">विधवा और अधर्मी न्यायाधीश
@@ -1457,7 +1457,7 @@
 <verse eid="LUK 18:6"/><verse number="7" style="v" sid="LUK 18:7"/><char style="wj" closed="true">अतः क्या परमेश्वर अपने चुने हुओं का न्याय न चुकाएगा, जो रात-दिन उसकी दुहाई देते रहते; और क्या वह उनके विषय में देर करेगा?</char>
 <verse eid="LUK 18:7"/><verse number="8" style="v" sid="LUK 18:8"/><char style="wj" closed="true">मैं तुम से कहता हूँ; वह तुरन्त उनका न्याय चुकाएगा; पर मनुष्य का पुत्र जब आएगा, तो क्या वह पृथ्वी पर विश्वास पाएगा?”</char>
 <verse eid="LUK 18:8"/></para>
-  <para style="s">कौन धर्मी ठहराया जाएगा?
+  <para style="s" vid="LUK 18:8">कौन धर्मी ठहराया जाएगा?
 </para>
   <para style="p"><verse number="9" style="v" sid="LUK 18:9"/>और उसने उनसे जो अपने ऊपर भरोसा रखते थे, कि हम धर्मी हैं, और दूसरों को तुच्छ जानते थे, यह दृष्टान्त कहा:
 <verse eid="LUK 18:9"/><verse number="10" style="v" sid="LUK 18:10"/><char style="wj" closed="true">“दो मनुष्य मन्दिर में प्रार्थना करने के लिये गए; एक फरीसी था और दूसरा चुंगी लेनेवाला।</char>
@@ -1467,13 +1467,13 @@
   <para style="p"><verse number="13" style="v" sid="LUK 18:13"/><char style="wj" closed="true">“परन्तु चुंगी लेनेवाले ने दूर खड़े होकर, स्वर्ग की ओर आँख उठाना भी न चाहा, वरन् अपनी</char> <char style="it" closed="true"><char style="wj" closed="true">छाती पीट-पीट कर<note style="f" caller="+"> <char style="fr" closed="false">18:13 </char><char style="fq" closed="false">छाती पीट-पीट कर: </char><char style="ft" closed="false">अपने पापों को ध्यान में रखते हुए दु:ख और पीड़ा की अभिव्यक्ति।</char></note></char></char> <char style="wj" closed="true">कहा, ‘हे परमेश्वर मुझ पापी पर दया कर!’</char> <char style="bdit" closed="true">(भज. 51:1) </char>
 <verse eid="LUK 18:13"/><verse number="14" style="v" sid="LUK 18:14"/><char style="wj" closed="true">मैं तुम से कहता हूँ, कि वह दूसरा नहीं; परन्तु यही मनुष्य</char> <char style="it" closed="true"><char style="wj" closed="true">धर्मी ठहरा<note style="f" caller="+"> <char style="fr" closed="false">18:14 </char><char style="fq" closed="false">धर्मी ठहरा: </char><char style="ft" closed="false">परमेश्वर द्वारा स्वीकृत या अनुमोदित। “धर्मी ठहराया जाना” शब्द का अर्थ है धर्मी के रूप में माना जाना या धर्मी घोषित करना।</char></note></char></char> <char style="wj" closed="true">और अपने घर गया; क्योंकि जो कोई अपने आपको बड़ा बनाएगा, वह छोटा किया जाएगा; और जो अपने आपको छोटा बनाएगा, वह बड़ा किया जाएगा।”</char>
 <verse eid="LUK 18:14"/></para>
-  <para style="s">परमेश्वर का राज्य बच्चों के समान
+  <para style="s" vid="LUK 18:14">परमेश्वर का राज्य बच्चों के समान
 </para>
   <para style="p"><verse number="15" style="v" sid="LUK 18:15"/>फिर लोग अपने बच्चों को भी उसके पास लाने लगे, कि वह उन पर हाथ रखे; और चेलों ने देखकर उन्हें डाँटा।
 <verse eid="LUK 18:15"/><verse number="16" style="v" sid="LUK 18:16"/>यीशु ने बच्चों को पास बुलाकर कहा, <char style="wj" closed="true">“बालकों को मेरे पास आने दो, और उन्हें मना न करो: क्योंकि परमेश्वर का राज्य ऐसों ही का है।</char>
 <verse eid="LUK 18:16"/><verse number="17" style="v" sid="LUK 18:17"/><char style="wj" closed="true">मैं तुम से सच कहता हूँ, कि जो कोई परमेश्वर के राज्य को बालक के समान ग्रहण न करेगा वह उसमें कभी प्रवेश करने न पाएगा।”</char>
 <verse eid="LUK 18:17"/></para>
-  <para style="s">एक धनी का यीशु से प्रश्न
+  <para style="s" vid="LUK 18:17">एक धनी का यीशु से प्रश्न
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 18:18"/>किसी सरदार ने उससे पूछा, “हे उत्तम गुरु, अनन्त जीवन का अधिकारी होने के लिये मैं क्या करूँ?”
 <verse eid="LUK 18:18"/><verse number="19" style="v" sid="LUK 18:19"/>यीशु ने उससे कहा, <char style="wj" closed="true">“तू मुझे उत्तम क्यों कहता है? कोई उत्तम नहीं, केवल एक, अर्थात् परमेश्वर।</char>
@@ -1490,14 +1490,14 @@
 <verse eid="LUK 18:28"/><verse number="29" style="v" sid="LUK 18:29"/>उसने उनसे कहा, <char style="wj" closed="true">“मैं तुम से सच कहता हूँ, कि ऐसा कोई नहीं जिसने परमेश्वर के राज्य के लिये घर, या पत्नी, या भाइयों, या माता-पिता, या बाल-बच्चों को छोड़ दिया हो।</char>
 <verse eid="LUK 18:29"/><verse number="30" style="v" sid="LUK 18:30"/><char style="wj" closed="true">और इस समय कई गुणा अधिक न पाए; और परलोक में अनन्त जीवन।”</char>
 <verse eid="LUK 18:30"/></para>
-  <para style="s">पुनरुत्थान की भविष्यद्वाणी
+  <para style="s" vid="LUK 18:30">पुनरुत्थान की भविष्यद्वाणी
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 18:31"/>फिर उसने बारहों को साथ लेकर उनसे कहा, <char style="wj" closed="true">“हम यरूशलेम को जाते हैं, और</char> <char style="it" closed="true"><char style="wj" closed="true">जितनी बातें मनुष्य के पुत्र के लिये भविष्यद्वक्ताओं के द्वारा लिखी गई हैं<note style="f" caller="+"> <char style="fr" closed="false">18:31 </char><char style="fq" closed="false">जितनी बातें .... भविष्यद्वक्ताओं के द्वारा लिखी गई हैं: </char><char style="ft" closed="false">वह लोग जिन्होंने मसीह के आने के विषय पहले से कहा, और जिसकी भविष्यद्वाणी पुराने नियम में दर्ज की गई हैं।</char></note></char></char> <char style="wj" closed="true">वे सब पूरी होंगी।</char>
 <verse eid="LUK 18:31"/><verse number="32" style="v" sid="LUK 18:32"/><char style="wj" closed="true">क्योंकि वह अन्यजातियों के हाथ में सौंपा जाएगा, और वे उसका उपहास करेंगे; और उसका अपमान करेंगे, और उस पर थूकेंगे।</char>
 <verse eid="LUK 18:32"/><verse number="33" style="v" sid="LUK 18:33"/><char style="wj" closed="true">और उसे कोड़े मारेंगे, और मार डालेंगे, और वह तीसरे दिन जी उठेगा।”</char>
 <verse eid="LUK 18:33"/><verse number="34" style="v" sid="LUK 18:34"/>और उन्होंने इन बातों में से कोई बात न समझी और यह बात उनसे छिपी रही, और जो कहा गया था वह उनकी समझ में न आया।
 <verse eid="LUK 18:34"/></para>
-  <para style="s">अंधे भिखारी को आँखें
+  <para style="s" vid="LUK 18:34">अंधे भिखारी को आँखें
 </para>
   <para style="p"><verse number="35" style="v" sid="LUK 18:35"/>जब वह यरीहो के निकट पहुँचा, तो एक अंधा सड़क के किनारे बैठा हुआ भीख माँग रहा था।
 <verse eid="LUK 18:35"/><verse number="36" style="v" sid="LUK 18:36"/>और वह भीड़ के चलने की आहट सुनकर पूछने लगा, “यह क्या हो रहा है?”
@@ -1508,7 +1508,7 @@
 <verse eid="LUK 18:40"/><verse number="41" style="v" sid="LUK 18:41"/>तू क्या चाहता है, <char style="wj" closed="true">“मैं तेरे लिये करूँ?”</char> उसने कहा, “हे प्रभु, यह कि मैं देखने लगूँ।”
 <verse eid="LUK 18:41"/><verse number="42" style="v" sid="LUK 18:42"/>यीशु ने उससे कहा, <char style="wj" closed="true">“देखने लग, तेरे विश्वास ने तुझे अच्छा कर दिया है।”</char>
 <verse eid="LUK 18:42"/><verse number="43" style="v" sid="LUK 18:43"/>और वह तुरन्त देखने लगा; और परमेश्वर की बड़ाई करता हुआ, उसके पीछे हो लिया, और सब लोगों ने देखकर परमेश्वर की स्तुति की।
-<verse eid="LUK 18:43"/><verse eid="LUK 18:43"/></para>
+<verse eid="LUK 18:43"/></para>
   <chapter eid="LUK 18"/>
   <chapter number="19" style="c" sid="LUK 19"/>
   <para style="s">जक्कई के घर यीशु
@@ -1526,7 +1526,7 @@
 <verse eid="LUK 19:8"/><verse number="9" style="v" sid="LUK 19:9"/>तब यीशु ने उससे कहा, <char style="wj" closed="true">“आज इस घर में उद्धार आया है, इसलिए कि यह भी </char> <char style="it" closed="true"><char style="wj" closed="true">अब्राहम का एक पुत्र<note style="f" caller="+"> <char style="fr" closed="false">19:9 </char><char style="fq" closed="false">अब्राहम का एक पुत्र: </char><char style="ft" closed="false">यद्यपि एक यहूदी, अभी तक वह एक पापी है वह अब्राहम का पुत्र कहलाने के योग्य नहीं था</char></note></char></char> <char style="wj" closed="true">है।</char>
 <verse eid="LUK 19:9"/><verse number="10" style="v" sid="LUK 19:10"/><char style="wj" closed="true">क्योंकि मनुष्य का पुत्र खोए हुओं को ढूँढ़ने और उनका उद्धार करने आया है।”</char> <char style="bdit" closed="true">(मत्ती 15:24, यहे. 34:16) </char>
 <verse eid="LUK 19:10"/></para>
-  <para style="s">दस मुहरें
+  <para style="s" vid="LUK 19:10">दस मुहरें
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 19:11"/>जब वे ये बातें सुन रहे थे, तो उसने एक दृष्टान्त कहा, इसलिए कि वह यरूशलेम के निकट था, और वे समझते थे, कि परमेश्वर का राज्य अभी प्रगट होनेवाला है।
 <verse eid="LUK 19:11"/><verse number="12" style="v" sid="LUK 19:12"/>अतः उसने कहा, <char style="wj" closed="true">“एक धनी मनुष्य दूर देश को चला ताकि राजपद पाकर लौट आए।</char>
@@ -1547,7 +1547,7 @@
 <verse eid="LUK 19:25"/><verse number="26" style="v" sid="LUK 19:26"/><char style="wj" closed="true">‘मैं तुम से कहता हूँ, कि जिसके पास है, उसे और दिया जाएगा; और जिसके पास नहीं, उससे वह भी जो उसके पास है ले लिया जाएगा।</char>
 <verse eid="LUK 19:26"/><verse number="27" style="v" sid="LUK 19:27"/><char style="wj" closed="true">परन्तु मेरे उन बैरियों को जो नहीं चाहते थे कि मैं उन पर राज्य करूँ, उनको यहाँ लाकर मेरे सामने मार डालो।’”</char>
 <verse eid="LUK 19:27"/></para>
-  <para style="s">यरूशलेम में विजय प्रवेश
+  <para style="s" vid="LUK 19:27">यरूशलेम में विजय प्रवेश
 </para>
   <para style="p"><verse number="28" style="v" sid="LUK 19:28"/>ये बातें कहकर वह यरूशलेम की ओर उनके आगे-आगे चला।
 <verse eid="LUK 19:28"/></para>
@@ -1565,26 +1565,26 @@
 <verse eid="LUK 19:37"/></para>
   <para style="q"><verse number="38" style="v" sid="LUK 19:38"/>“धन्य है वह राजा, जो प्रभु के नाम से आता है!
 </para>
-  <para style="q">स्वर्ग में शान्ति और आकाश में महिमा हो!” <char style="bdit" closed="true">(भज. 72:18-19, भज. 118:26) </char>
+  <para style="q" vid="LUK 19:38">स्वर्ग में शान्ति और आकाश में महिमा हो!” <char style="bdit" closed="true">(भज. 72:18-19, भज. 118:26) </char>
 <verse eid="LUK 19:38"/></para>
   <para style="p"><verse number="39" style="v" sid="LUK 19:39"/>तब भीड़ में से कितने फरीसी उससे कहने लगे, “हे गुरु, अपने चेलों को डाँट।”
 <verse eid="LUK 19:39"/><verse number="40" style="v" sid="LUK 19:40"/>उसने उत्तर दिया, <char style="wj" closed="true">“मैं तुम में से कहता हूँ, यदि ये चुप रहें, तो पत्थर चिल्ला उठेंगे।”</char>
 <verse eid="LUK 19:40"/></para>
-  <para style="s">यरूशलेम के लिये विलाप
+  <para style="s" vid="LUK 19:40">यरूशलेम के लिये विलाप
 </para>
   <para style="p"><verse number="41" style="v" sid="LUK 19:41"/>जब <char style="it" closed="true">वह निकट आया तो नगर को देखकर उस पर रोया</char><note style="f" caller="+"> <char style="fr" closed="false">19:41 </char><char style="fq" closed="false">वह निकट आया तो नगर को देखकर उस पर रोया: </char><char style="ft" closed="false">दोषी नगर के लिए उसकी सहानुभूति, और इस पर आनेवाली विपत्ति के बारे में उसकी मजबूत भावना को दिखाता हैं।</char></note>।
 <verse eid="LUK 19:41"/><verse number="42" style="v" sid="LUK 19:42"/><char style="wj" closed="true">और कहा, “क्या ही भला होता, कि तू; हाँ, तू ही, इसी दिन में कुशल की बातें जानता, परन्तु अब वे तेरी आँखों से छिप गई हैं।</char> <char style="bdit" closed="true">(व्यव. 32:29, यशा. 6:9,10) </char>
 <verse eid="LUK 19:42"/><verse number="43" style="v" sid="LUK 19:43"/><char style="wj" closed="true">क्योंकि वे दिन तुझ पर आएँगे कि तेरे बैरी मोर्चा बाँधकर तुझे घेर लेंगे, और चारों ओर से तुझे दबाएँगे।</char>
 <verse eid="LUK 19:43"/><verse number="44" style="v" sid="LUK 19:44"/><char style="wj" closed="true">और तुझे और तेरे साथ तेरे बालकों को, मिट्टी में मिलाएँगे, और तुझ में पत्थर पर पत्थर भी न छोड़ेंगे; क्योंकि तूने वह अवसर जब तुझ पर कृपादृष्टि की गई न पहचाना।”</char>
 <verse eid="LUK 19:44"/></para>
-  <para style="s">मन्दिर की सफाई
+  <para style="s" vid="LUK 19:44">मन्दिर की सफाई
 </para>
   <para style="p"><verse number="45" style="v" sid="LUK 19:45"/>तब वह मन्दिर में जाकर बेचनेवालों को बाहर निकालने लगा।
 <verse eid="LUK 19:45"/><verse number="46" style="v" sid="LUK 19:46"/>और उनसे कहा, <char style="wj" closed="true">“लिखा है; ‘मेरा घर प्रार्थना का घर होगा,’ परन्तु तुम ने उसे डाकुओं की खोह बना दिया है।”</char> <char style="bdit" closed="true">(यशा. 56:7, यिर्म. 7:11) </char>
 <verse eid="LUK 19:46"/></para>
   <para style="p"><verse number="47" style="v" sid="LUK 19:47"/>और वह प्रतिदिन मन्दिर में उपदेश देता था: और प्रधान याजक और शास्त्री और लोगों के प्रमुख उसे मार डालने का अवसर ढूँढ़ते थे।
 <verse eid="LUK 19:47"/><verse number="48" style="v" sid="LUK 19:48"/>परन्तु कोई उपाय न निकाल सके; कि यह किस प्रकार करें, क्योंकि सब लोग बड़ी चाह से उसकी सुनते थे।
-<verse eid="LUK 19:48"/><verse eid="LUK 19:48"/></para>
+<verse eid="LUK 19:48"/></para>
   <chapter eid="LUK 19"/>
   <chapter number="20" style="c" sid="LUK 20"/>
   <para style="s">यहूदियों द्वारा यीशु से प्रश्न
@@ -1598,7 +1598,7 @@
 <verse eid="LUK 20:6"/><verse number="7" style="v" sid="LUK 20:7"/>अतः उन्होंने उत्तर दिया, “हम नहीं जानते, कि वह किसकी ओर से था।”
 <verse eid="LUK 20:7"/><verse number="8" style="v" sid="LUK 20:8"/>यीशु ने उनसे कहा, <char style="wj" closed="true">“तो मैं भी तुम्हें नहीं बताता कि मैं ये काम किस अधिकार से करता हूँ।”</char>
 <verse eid="LUK 20:8"/></para>
-  <para style="s">दुष्ट किसानों का दृष्टान्त
+  <para style="s" vid="LUK 20:8">दुष्ट किसानों का दृष्टान्त
 </para>
   <para style="p"><verse number="9" style="v" sid="LUK 20:9"/>तब वह लोगों से यह दृष्टान्त कहने लगा, <char style="wj" closed="true">“किसी मनुष्य ने दाख की बारी लगाई, और किसानों को उसका ठेका दे दिया और बहुत दिनों के लिये परदेश चला गया।</char> <char style="bdit" closed="true">(मर. 12:1-12, मत्ती 21:33-46) </char>
 <verse eid="LUK 20:9"/><verse number="10" style="v" sid="LUK 20:10"/><char style="wj" closed="true">नियुक्त समय पर उसने किसानों के पास एक दास को भेजा, कि वे दाख की बारी के कुछ फलों का भाग उसे दें, पर किसानों ने उसे पीटकर खाली हाथ लौटा दिया।</char>
@@ -1611,13 +1611,13 @@
   <para style="p"><verse number="16" style="v" sid="LUK 20:16"/><char style="wj" closed="true">“वह आकर उन किसानों को नाश करेगा, और दाख की बारी दूसरों को सौंपेगा।”</char> यह सुनकर उन्होंने कहा, “परमेश्वर ऐसा न करे।”
 <verse eid="LUK 20:16"/><verse number="17" style="v" sid="LUK 20:17"/>उसने उनकी ओर देखकर कहा, <char style="wj" closed="true">“फिर यह क्या लिखा है:</char>
 </para>
-  <para style="q"><char style="wj" closed="true">‘जिस पत्थर को राजमिस्त्रियों ने निकम्मा ठहराया था,</char>
+  <para style="q" vid="LUK 20:17"><char style="wj" closed="true">‘जिस पत्थर को राजमिस्त्रियों ने निकम्मा ठहराया था,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">वही कोने का सिरा हो गया।’</char> <char style="bdit" closed="true">(भज. 118:22,23) </char>
+  <para style="q" vid="LUK 20:17"><char style="wj" closed="true">वही कोने का सिरा हो गया।’</char> <char style="bdit" closed="true">(भज. 118:22,23) </char>
 <verse eid="LUK 20:17"/></para>
   <para style="p"><verse number="18" style="v" sid="LUK 20:18"/><char style="wj" closed="true">“जो कोई उस पत्थर पर गिरेगा वह</char> <char style="it" closed="true"><char style="wj" closed="true">चकनाचूर हो जाएगा<note style="f" caller="+"> <char style="fr" closed="false">20:18 </char><char style="fq" closed="false">चकनाचूर हो जाएगा: </char><char style="ft" closed="false">वे सभी जो ठोकर और अविश्वास और मन की कठोरता द्वारा गिर जाते है और उसे अपमानित करते हैं।</char></note></char></char><char style="wj" closed="true">, और जिस पर वह गिरेगा, उसको पीस डालेगा।”</char> <char style="bdit" closed="true">(दानि. 2:34,35) </char>
 <verse eid="LUK 20:18"/></para>
-  <para style="s">शास्त्रियों और प्रधान याजकों की चाल
+  <para style="s" vid="LUK 20:18">शास्त्रियों और प्रधान याजकों की चाल
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 20:19"/>उसी घड़ी शास्त्रियों और प्रधान याजकों ने उसे पकड़ना चाहा, क्योंकि समझ गए थे, कि उसने उनके विरुद्ध दृष्टान्त कहा, परन्तु वे लोगों से डरे।
 <verse eid="LUK 20:19"/><verse number="20" style="v" sid="LUK 20:20"/>और वे उसकी ताक में लगे और भेदिए भेजे, कि धर्मी का भेष धरकर उसकी कोई न कोई बात पकड़ें, कि उसे राज्यपाल के हाथ और अधिकार में सौंप दें।
@@ -1628,7 +1628,7 @@
 <verse eid="LUK 20:24"/><verse number="25" style="v" sid="LUK 20:25"/>उसने उनसे कहा, <char style="wj" closed="true">“तो जो कैसर का है, वह कैसर को दो और जो परमेश्वर का है, वह परमेश्वर को दो।”</char>
 <verse eid="LUK 20:25"/><verse number="26" style="v" sid="LUK 20:26"/>वे लोगों के सामने उस बात को पकड़ न सके, वरन् उसके उत्तर से अचम्भित होकर चुप रह गए।
 <verse eid="LUK 20:26"/></para>
-  <para style="s">पुनरुत्थान और विवाह
+  <para style="s" vid="LUK 20:26">पुनरुत्थान और विवाह
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 20:27"/>फिर सदूकी जो कहते हैं, कि मरे हुओं का जी उठना है ही नहीं, उनमें से कुछ ने उसके पास आकर पूछा।
 <verse eid="LUK 20:27"/><verse number="28" style="v" sid="LUK 20:28"/>“हे गुरु, मूसा ने हमारे लिये यह लिखा है, ‘यदि किसी का भाई अपनी पत्नी के रहते हुए बिना सन्तान मर जाए, तो उसका भाई उसकी पत्नी से विवाह कर ले, और अपने भाई के लिये वंश उत्पन्न करे।’ <char style="bdit" closed="true">(उत्प. 38:8, व्यव. 25:5) </char>
@@ -1645,25 +1645,25 @@
 <verse eid="LUK 20:38"/><verse number="39" style="v" sid="LUK 20:39"/>तब यह सुनकर शास्त्रियों में से कितनों ने कहा, “हे गुरु, तूने अच्छा कहा।”
 <verse eid="LUK 20:39"/><verse number="40" style="v" sid="LUK 20:40"/>और उन्हें फिर उससे कुछ और <char style="it" closed="true">पूछने का साहस न हुआ</char><note style="f" caller="+"> <char style="fr" closed="false">20:40 </char><char style="fq" closed="false">पूछने का साहस न हुआ: </char><char style="ft" closed="false">या, कोई भी अन्य प्रश्न पूछने के लिए उद्यम नहीं किया, फिर से चकित न होने के डर से, जैसा कि वे पहले से ही किया गया था। </char></note>।
 <verse eid="LUK 20:40"/></para>
-  <para style="s">मसीह दाऊद का पुत्र या दाऊद का प्रभु है?
+  <para style="s" vid="LUK 20:40">मसीह दाऊद का पुत्र या दाऊद का प्रभु है?
 </para>
   <para style="p"><verse number="41" style="v" sid="LUK 20:41"/>फिर उसने उनसे पूछा, <char style="wj" closed="true">“मसीह को दाऊद की सन्तान कैसे कहते हैं?</char>
 <verse eid="LUK 20:41"/><verse number="42" style="v" sid="LUK 20:42"/><char style="wj" closed="true">दाऊद आप भजन संहिता की पुस्तक में कहता है:</char>
 </para>
-  <para style="q"><char style="wj" closed="true">‘प्रभु ने मेरे प्रभु से कहा,</char>
+  <para style="q" vid="LUK 20:42"><char style="wj" closed="true">‘प्रभु ने मेरे प्रभु से कहा,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">मेरे दाहिने बैठ,</char>
+  <para style="q" vid="LUK 20:42"><char style="wj" closed="true">मेरे दाहिने बैठ,</char>
 <verse eid="LUK 20:42"/></para>
   <para style="q"><verse number="43" style="v" sid="LUK 20:43"/><char style="wj" closed="true">जब तक कि मैं तेरे बैरियों को तेरे पाँवों तले की चौकी न कर दूँ।’</char>
 <verse eid="LUK 20:43"/></para>
   <para style="p"><verse number="44" style="v" sid="LUK 20:44"/><char style="wj" closed="true">दाऊद तो उसे प्रभु कहता है; तो फिर वह उसकी सन्तान कैसे ठहरा?”</char>
 <verse eid="LUK 20:44"/></para>
-  <para style="s">शास्त्रियों के विरुद्ध यीशु की चेतावनी
+  <para style="s" vid="LUK 20:44">शास्त्रियों के विरुद्ध यीशु की चेतावनी
 </para>
   <para style="p"><verse number="45" style="v" sid="LUK 20:45"/>जब सब लोग सुन रहे थे, तो उसने अपने चेलों से कहा।
 <verse eid="LUK 20:45"/><verse number="46" style="v" sid="LUK 20:46"/><char style="wj" closed="true">“</char><char style="it" closed="true"><char style="wj" closed="true">शास्त्रियों से सावधान रहो<note style="f" caller="+"> <char style="fr" closed="false">20:46 </char><char style="fq" closed="false">शास्त्रियों से सावधान रहो: </char><char style="ft" closed="false">जो उद्धार के मार्ग को दिखाना चाहता हैं उनके द्वारा लोगों को आकर्षित नहीं होने के लिए चेतावनी दी गई हैं।</char></note></char></char><char style="wj" closed="true">, जिनको लम्बे-लम्बे वस्त्र पहने हुए फिरना अच्छा लगता है, और जिन्हें बाजारों में नमस्कार, और आराधनालयों में मुख्य आसन और भोज में मुख्य स्थान प्रिय लगते हैं।</char>
 <verse eid="LUK 20:46"/><verse number="47" style="v" sid="LUK 20:47"/><char style="wj" closed="true">वे विधवाओं के घर खा जाते हैं, और दिखाने के लिये बड़ी देर तक प्रार्थना करते रहते हैं, ये बहुत ही दण्ड पाएँगे।”</char>
-<verse eid="LUK 20:47"/><verse eid="LUK 20:47"/></para>
+<verse eid="LUK 20:47"/></para>
   <chapter eid="LUK 20"/>
   <chapter number="21" style="c" sid="LUK 21"/>
   <para style="s">कंगाल विधवा का सच्चा दान
@@ -1673,7 +1673,7 @@
 <verse eid="LUK 21:2"/><verse number="3" style="v" sid="LUK 21:3"/>तब उसने कहा, <char style="wj" closed="true">“मैं तुम से सच कहता हूँ कि इस कंगाल विधवा ने सबसे बढ़कर डाला है।</char>
 <verse eid="LUK 21:3"/><verse number="4" style="v" sid="LUK 21:4"/><char style="wj" closed="true">क्योंकि उन सब ने अपनी-अपनी बढ़ती में से दान में कुछ डाला है, परन्तु इसने अपनी घटी में से अपनी सारी जीविका डाल दी है।”</char>
 <verse eid="LUK 21:4"/></para>
-  <para style="s">युग के अन्त के लक्षण
+  <para style="s" vid="LUK 21:4">युग के अन्त के लक्षण
 </para>
   <para style="p"><verse number="5" style="v" sid="LUK 21:5"/>जब कितने लोग मन्दिर के विषय में कह रहे थे, कि वह कैसे सुन्दर पत्थरों और <char style="it" closed="true">भेंट</char><note style="f" caller="+"> <char style="fr" closed="false">21:5 </char><char style="fq" closed="false">भेंट: </char><char style="ft" closed="false">इस शब्द का ठीक अर्थ परमेश्वर के लिए कुछ भी समर्पित या अर्पित</char></note> की वस्तुओं से संवारा गया है, तो उसने कहा,
 <verse eid="LUK 21:5"/><verse number="6" style="v" sid="LUK 21:6"/><char style="wj" closed="true">“वे दिन आएँगे, जिनमें यह सब जो तुम देखते हो, उनमें से यहाँ किसी पत्थर पर पत्थर भी न छूटेगा, जो ढाया न जाएगा।”</char>
@@ -1693,7 +1693,7 @@
 <verse eid="LUK 21:17"/><verse number="18" style="v" sid="LUK 21:18"/><char style="wj" closed="true">परन्तु</char> <char style="it" closed="true"><char style="wj" closed="true">तुम्हारे सिर का एक बाल भी बाँका न होगा<note style="f" caller="+"> <char style="fr" closed="false">21:18 </char><char style="fq" closed="false">तुम्हारे सिर का एक बाल भी बाँका न होगा: </char><char style="ft" closed="false">मतलब यह है कि वे किसी भी चोट से ग्रस्त नहीं होंगे, परमेश्वर अपने लोगों की रक्षा करेगा।</char></note></char></char><char style="wj" closed="true">। </char> <char style="bdit" closed="true">(मत्ती 10:30, लूका 12:7) </char>
 <verse eid="LUK 21:18"/><verse number="19" style="v" sid="LUK 21:19"/><char style="wj" closed="true">अपने धीरज से तुम अपने प्राणों को बचाए रखोगे।</char>
 <verse eid="LUK 21:19"/></para>
-  <para style="s">यरूशलेम का नाश
+  <para style="s" vid="LUK 21:19">यरूशलेम का नाश
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 21:20"/><char style="wj" closed="true">“जब तुम यरूशलेम को सेनाओं से घिरा हुआ देखो, तो जान लेना कि उसका उजड़ जाना निकट है।</char>
 <verse eid="LUK 21:20"/><verse number="21" style="v" sid="LUK 21:21"/><char style="wj" closed="true">तब जो यहूदिया में हों वह पहाड़ों पर भाग जाएँ, और जो यरूशलेम के भीतर हों वे बाहर निकल जाएँ; और जो गाँवों में हो वे उसमें न जाएँ।</char>
@@ -1701,14 +1701,14 @@
 <verse eid="LUK 21:22"/><verse number="23" style="v" sid="LUK 21:23"/><char style="wj" closed="true">उन दिनों में जो गर्भवती और दूध पिलाती होंगी, उनके लिये हाय, हाय! क्योंकि देश में बड़ा क्लेश और इन लोगों पर बड़ी आपत्ति होगी।</char>
 <verse eid="LUK 21:23"/><verse number="24" style="v" sid="LUK 21:24"/><char style="wj" closed="true">वे तलवार के कौर हो जाएँगे, और सब देशों के लोगों में बन्धुए होकर पहुँचाए जाएँगे, और जब तक अन्यजातियों का समय पूरा न हो, तब तक यरूशलेम अन्यजातियों से रौंदा जाएगा।</char> <char style="bdit" closed="true">(एज्रा 9:7, भज. 79:1, यशा. 63:18, यिर्म. 21:7, दानि. 9:26) </char>
 <verse eid="LUK 21:24"/></para>
-  <para style="s">यीशु के वापस आने का संकेत
+  <para style="s" vid="LUK 21:24">यीशु के वापस आने का संकेत
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 21:25"/><char style="wj" closed="true">“और सूरज और चाँद और तारों में चिन्ह दिखाई देंगे, और पृथ्वी पर, देश-देश के लोगों को संकट होगा; क्योंकि वे समुद्र के गरजने और लहरों के कोलाहल से घबरा जाएँगे।</char> <char style="bdit" closed="true">(भज. 46:2,3, भज. 65:7, यशा. 13:10, यशा. 24:19, यहे. 32:7, योए. 2:30) </char>
 <verse eid="LUK 21:25"/><verse number="26" style="v" sid="LUK 21:26"/><char style="wj" closed="true">और भय के कारण और संसार पर आनेवाली घटनाओं की बाँट देखते-देखते</char> <char style="it" closed="true"><char style="wj" closed="true">लोगों के जी में जी न रहेगा<note style="f" caller="+"> <char style="fr" closed="false">21:26 </char><char style="fq" closed="false">लोगों के जी में जी न रहेगा: </char><char style="ft" closed="false">यह भयंकर दहशत को दर्शाती एक अभिव्यक्ति है।</char></note></char></char> <char style="wj" closed="true">क्योंकि आकाश की शक्तियाँ हिलाई जाएँगी।</char> <char style="bdit" closed="true">(लैव्य. 26:36, हाग्गै 2:6, हाग्गै 2:21) </char>
 <verse eid="LUK 21:26"/><verse number="27" style="v" sid="LUK 21:27"/><char style="wj" closed="true">तब वे मनुष्य के पुत्र को सामर्थ्य और बड़ी महिमा के साथ बादल पर आते देखेंगे।</char> <char style="bdit" closed="true">(प्रका. 1:7, दानि. 7:13) </char>
 <verse eid="LUK 21:27"/><verse number="28" style="v" sid="LUK 21:28"/><char style="wj" closed="true">जब ये बातें होने लगें, तो सीधे होकर अपने सिर ऊपर उठाना; क्योंकि तुम्हारा छुटकारा निकट होगा।” </char>
 <verse eid="LUK 21:28"/></para>
-  <para style="s">परमेश्वर का राज्य निकट है
+  <para style="s" vid="LUK 21:28">परमेश्वर का राज्य निकट है
 </para>
   <para style="p"><verse number="29" style="v" sid="LUK 21:29"/>उसने उनसे एक दृष्टान्त भी कहा, <char style="wj" closed="true">“अंजीर के पेड़ और सब पेड़ों को देखो।</char>
 <verse eid="LUK 21:29"/><verse number="30" style="v" sid="LUK 21:30"/><char style="wj" closed="true">ज्यों ही उनकी कोंपलें निकलती हैं, तो तुम देखकर आप ही जान लेते हो, कि ग्रीष्मकाल निकट है।</char>
@@ -1716,7 +1716,7 @@
 <verse eid="LUK 21:31"/><verse number="32" style="v" sid="LUK 21:32"/><char style="wj" closed="true">मैं तुम से सच कहता हूँ, कि जब तक ये सब बातें न हो लें, तब तक इस पीढ़ी का कदापि अन्त न होगा।</char>
 <verse eid="LUK 21:32"/><verse number="33" style="v" sid="LUK 21:33"/><char style="wj" closed="true">आकाश और पृथ्वी टल जाएँगे, परन्तु मेरी बातें कभी न टलेंगी।</char>
 <verse eid="LUK 21:33"/></para>
-  <para style="s">सदा तैयार रहो
+  <para style="s" vid="LUK 21:33">सदा तैयार रहो
 </para>
   <para style="p"><verse number="34" style="v" sid="LUK 21:34"/><char style="wj" closed="true">“इसलिए सावधान रहो, ऐसा न हो कि तुम्हारे मन खुमार और मतवालेपन, और इस जीवन की चिन्ताओं से सुस्त हो जाएँ, और वह दिन तुम पर फंदे के समान अचानक आ पड़े।</char>
 <verse eid="LUK 21:34"/><verse number="35" style="v" sid="LUK 21:35"/><char style="wj" closed="true">क्योंकि वह सारी पृथ्वी के सब रहनेवालों पर इसी प्रकार आ पड़ेगा।</char> <char style="bdit" closed="true">(प्रका. 3:3, लूका 12:40) </char>
@@ -1724,7 +1724,7 @@
 <verse eid="LUK 21:36"/></para>
   <para style="p"><verse number="37" style="v" sid="LUK 21:37"/>और वह दिन को मन्दिर में उपदेश करता था; और रात को बाहर जाकर जैतून नाम पहाड़ पर रहा करता था।
 <verse eid="LUK 21:37"/><verse number="38" style="v" sid="LUK 21:38"/>और भोर को तड़के सब लोग उसकी सुनने के लिये मन्दिर में उसके पास आया करते थे।
-<verse eid="LUK 21:38"/><verse eid="LUK 21:38"/></para>
+<verse eid="LUK 21:38"/></para>
   <chapter eid="LUK 21"/>
   <chapter number="22" style="c" sid="LUK 22"/>
   <para style="s">यीशु की हत्या का षड्‍यंत्र
@@ -1732,14 +1732,14 @@
   <para style="p"><verse number="1" style="v" sid="LUK 22:1"/>अख़मीरी रोटी का पर्व जो फसह कहलाता है, निकट था।
 <verse eid="LUK 22:1"/><verse number="2" style="v" sid="LUK 22:2"/>और प्रधान याजक और शास्त्री इस बात की खोज में थे कि उसको कैसे मार डालें, पर वे लोगों से डरते थे।
 <verse eid="LUK 22:2"/></para>
-  <para style="s">यहूदा इस्करियोती का विश्वासघात
+  <para style="s" vid="LUK 22:2">यहूदा इस्करियोती का विश्वासघात
 </para>
   <para style="p"><verse number="3" style="v" sid="LUK 22:3"/>और <char style="it" closed="true">शैतान यहूदा में समाया</char><note style="f" caller="+"> <char style="fr" closed="false">22:3 </char><char style="fq" closed="false">शैतान यहूदा में समाया: </char><char style="ft" closed="false">यह आवश्यक नहीं है कि शैतान व्यक्तिगत रूप से यहूदा के शरीर में प्रवेश किया, परन्तु केवल यह कि वह अपने प्रभाव में ले आया</char></note>, जो इस्करियोती कहलाता और बारह चेलों में गिना जाता था।
 <verse eid="LUK 22:3"/><verse number="4" style="v" sid="LUK 22:4"/>उसने जाकर प्रधान याजकों और पहरुओं के सरदारों के साथ बातचीत की, कि उसको किस प्रकार उनके हाथ पकड़वाए।
 <verse eid="LUK 22:4"/><verse number="5" style="v" sid="LUK 22:5"/>वे आनन्दित हुए, और उसे रुपये देने का वचन दिया।
 <verse eid="LUK 22:5"/><verse number="6" style="v" sid="LUK 22:6"/>उसने मान लिया, और अवसर ढूँढ़ने लगा, कि बिना उपद्रव के उसे उनके हाथ पकड़वा दे।
 <verse eid="LUK 22:6"/></para>
-  <para style="s">फसह की तैयारी
+  <para style="s" vid="LUK 22:6">फसह की तैयारी
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 22:7"/>तब अख़मीरी रोटी के पर्व का दिन आया, जिसमें फसह का मेम्ना बलि करना अवश्य था। <char style="bdit" closed="true">(निर्ग. 12:3,6,8,14) </char>
 <verse eid="LUK 22:7"/><verse number="8" style="v" sid="LUK 22:8"/>और यीशु ने पतरस और यूहन्ना को यह कहकर भेजा, <char style="wj" closed="true">“जाकर हमारे खाने के लिये फसह तैयार करो।”</char>
@@ -1749,7 +1749,7 @@
 <verse eid="LUK 22:11"/><verse number="12" style="v" sid="LUK 22:12"/><char style="wj" closed="true">वह तुम्हें एक सजी-सजाई बड़ी अटारी दिखा देगा; वहाँ तैयारी करना।”</char>
 <verse eid="LUK 22:12"/><verse number="13" style="v" sid="LUK 22:13"/>उन्होंने जाकर, जैसा उसने उनसे कहा था, वैसा ही पाया, और फसह तैयार किया।
 <verse eid="LUK 22:13"/></para>
-  <para style="s">प्रभु का अन्तिम भोज
+  <para style="s" vid="LUK 22:13">प्रभु का अन्तिम भोज
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 22:14"/>जब घड़ी पहुँची, तो वह प्रेरितों के साथ भोजन करने बैठा।
 <verse eid="LUK 22:14"/><verse number="15" style="v" sid="LUK 22:15"/>और उसने उनसे कहा, <char style="wj" closed="true">“मुझे बड़ी लालसा थी, कि दुःख भोगने से पहले यह फसह तुम्हारे साथ खाऊँ।</char>
@@ -1762,7 +1762,7 @@
 <verse eid="LUK 22:21"/><verse number="22" style="v" sid="LUK 22:22"/><char style="wj" closed="true">क्योंकि मनुष्य का पुत्र तो जैसा उसके लिये ठहराया गया, जाता ही है, पर हाय उस मनुष्य पर, जिसके द्वारा वह पकड़वाया जाता है!”</char>
 <verse eid="LUK 22:22"/><verse number="23" style="v" sid="LUK 22:23"/>तब वे आपस में पूछताछ करने लगे, “हम में से कौन है, जो यह काम करेगा?”
 <verse eid="LUK 22:23"/></para>
-  <para style="s">कौन बड़ा समझा जाएगा?
+  <para style="s" vid="LUK 22:23">कौन बड़ा समझा जाएगा?
 </para>
   <para style="p"><verse number="24" style="v" sid="LUK 22:24"/>उनमें यह वाद-विवाद भी हुआ; कि हम में से कौन बड़ा समझा जाता है?
 <verse eid="LUK 22:24"/><verse number="25" style="v" sid="LUK 22:25"/>उसने उनसे कहा, <char style="wj" closed="true">“अन्यजातियों के राजा उन पर प्रभुता करते हैं; और जो उन पर अधिकार रखते हैं, वे</char> <char style="it" closed="true"><char style="wj" closed="true">उपकारक<note style="f" caller="+"> <char style="fr" closed="false">22:25 </char><char style="fq" closed="false">उपकारक: </char><char style="ft" closed="false">यह शब्द वह जो दूसरों को “उपकार” प्रदान करता है को संबोधित करता है।</char></note></char></char> <char style="wj" closed="true">कहलाते हैं।</char>
@@ -1773,21 +1773,21 @@
 <verse eid="LUK 22:28"/><verse number="29" style="v" sid="LUK 22:29"/><char style="wj" closed="true">और जैसे मेरे पिता ने मेरे लिये एक राज्य ठहराया है, वैसे ही मैं भी तुम्हारे लिये ठहराता हूँ। </char>
 <verse eid="LUK 22:29"/><verse number="30" style="v" sid="LUK 22:30"/><char style="wj" closed="true">ताकि तुम मेरे राज्य में मेरी मेज पर खाओ-पीओ; वरन् सिंहासनों पर बैठकर इस्राएल के बारह गोत्रों का न्याय करो।</char>
 <verse eid="LUK 22:30"/></para>
-  <para style="s">पतरस के इन्कार की भविष्यद्वाणी
+  <para style="s" vid="LUK 22:30">पतरस के इन्कार की भविष्यद्वाणी
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 22:31"/><char style="wj" closed="true">“शमौन, हे शमौन, शैतान ने तुम लोगों को माँग लिया है कि</char> <char style="it" closed="true"><char style="wj" closed="true">गेहूँ के समान फटके<note style="f" caller="+"> <char style="fr" closed="false">22:31 </char><char style="fq" closed="false">गेहूँ के समान फटके: </char><char style="ft" closed="false">अनाज हवा में हिलाया या छलनी में फटका जाता था।</char></note></char></char><char style="wj" closed="true">।</char>
 <verse eid="LUK 22:31"/><verse number="32" style="v" sid="LUK 22:32"/><char style="wj" closed="true">परन्तु मैंने तेरे लिये विनती की, कि तेरा विश्वास जाता न रहे और जब तू फिरे, तो अपने भाइयों को स्थिर करना।”</char>
 <verse eid="LUK 22:32"/><verse number="33" style="v" sid="LUK 22:33"/>उसने उससे कहा, “हे प्रभु, मैं तेरे साथ बन्दीगृह जाने, वरन् मरने को भी तैयार हूँ।”
 <verse eid="LUK 22:33"/><verse number="34" style="v" sid="LUK 22:34"/>उसने कहा, <char style="wj" closed="true">“हे पतरस मैं तुझ से कहता हूँ, कि आज मुर्गा बाँग देगा जब तक तू तीन बार मेरा इन्कार न कर लेगा कि मैं उसे नहीं जानता।”</char>
 <verse eid="LUK 22:34"/></para>
-  <para style="s">यातना सहने को तैयार रहो
+  <para style="s" vid="LUK 22:34">यातना सहने को तैयार रहो
 </para>
   <para style="p"><verse number="35" style="v" sid="LUK 22:35"/>और उसने उनसे कहा, <char style="wj" closed="true">“जब मैंने तुम्हें बटुए, और झोली, और जूते बिना भेजा था, तो क्या तुम को किसी वस्तु की घटी हुई थी?”</char> उन्होंने कहा, “किसी वस्तु की नहीं।”
 <verse eid="LUK 22:35"/><verse number="36" style="v" sid="LUK 22:36"/>उसने उनसे कहा, <char style="wj" closed="true">“परन्तु अब जिसके पास बटुआ हो वह उसे ले, और वैसे ही झोली भी, और जिसके पास तलवार न हो वह अपने कपड़े बेचकर एक मोल ले।</char>
 <verse eid="LUK 22:36"/><verse number="37" style="v" sid="LUK 22:37"/><char style="wj" closed="true">क्योंकि मैं तुम से कहता हूँ, कि यह जो लिखा है, ‘वह अपराधी के साथ गिना गया,’ उसका मुझ में पूरा होना अवश्य है; क्योंकि मेरे विषय की बातें पूरी होने पर हैं।”</char> <char style="bdit" closed="true">(गला. 3:13, 2 कुरि. 5:21, यशा. 53:12) </char>
 <verse eid="LUK 22:37"/><verse number="38" style="v" sid="LUK 22:38"/>उन्होंने कहा, “हे प्रभु, देख, यहाँ दो तलवारें हैं।” उसने उनसे कहा, <char style="wj" closed="true">“बहुत हैं।”</char>
 <verse eid="LUK 22:38"/></para>
-  <para style="s">जैतून के पहाड़ पर यीशु की प्रार्थना
+  <para style="s" vid="LUK 22:38">जैतून के पहाड़ पर यीशु की प्रार्थना
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 22:39"/>तब वह बाहर निकलकर अपनी रीति के अनुसार जैतून के पहाड़ पर गया, और चेले उसके पीछे हो लिए।
 <verse eid="LUK 22:39"/><verse number="40" style="v" sid="LUK 22:40"/>उस जगह पहुँचकर उसने उनसे कहा, <char style="wj" closed="true">“प्रार्थना करो, कि तुम परीक्षा में न पड़ो।”</char>
@@ -1798,7 +1798,7 @@
 <verse eid="LUK 22:44"/><verse number="45" style="v" sid="LUK 22:45"/>तब वह प्रार्थना से उठा और अपने चेलों के पास आकर उन्हें उदासी के मारे सोता पाया।
 <verse eid="LUK 22:45"/><verse number="46" style="v" sid="LUK 22:46"/>और उनसे कहा, <char style="wj" closed="true">“क्यों सोते हो? उठो, प्रार्थना करो, कि परीक्षा में न पड़ो।”</char>
 <verse eid="LUK 22:46"/></para>
-  <para style="s">यीशु को बन्दी बनाना
+  <para style="s" vid="LUK 22:46">यीशु को बन्दी बनाना
 </para>
   <para style="p"><verse number="47" style="v" sid="LUK 22:47"/>वह यह कह ही रहा था, कि देखो एक भीड़ आई, और उन बारहों में से एक जिसका नाम यहूदा था उनके आगे-आगे आ रहा था, वह यीशु के पास आया, कि उसे चूम ले।
 <verse eid="LUK 22:47"/><verse number="48" style="v" sid="LUK 22:48"/>यीशु ने उससे कहा, <char style="wj" closed="true">“हे यहूदा, क्या तू चूमा लेकर मनुष्य के पुत्र को पकड़वाता है?”</char>
@@ -1808,7 +1808,7 @@
 <verse eid="LUK 22:51"/><verse number="52" style="v" sid="LUK 22:52"/>तब यीशु ने प्रधान याजकों और मन्दिर के पहरुओं के सरदारों और प्राचीनों से, जो उस पर चढ़ आए थे, कहा, <char style="wj" closed="true">“क्या तुम मुझे डाकू जानकर तलवारें और लाठियाँ लिए हुए निकले हो?</char>
 <verse eid="LUK 22:52"/><verse number="53" style="v" sid="LUK 22:53"/><char style="wj" closed="true">जब मैं मन्दिर में हर दिन तुम्हारे साथ था, तो तुम ने मुझ पर हाथ न डाला; पर यह तुम्हारी घड़ी है, और अंधकार का अधिकार है।”</char>
 <verse eid="LUK 22:53"/></para>
-  <para style="s">पतरस का इन्कार
+  <para style="s" vid="LUK 22:53">पतरस का इन्कार
 </para>
   <para style="p"><verse number="54" style="v" sid="LUK 22:54"/>फिर वे उसे पकड़कर ले चले, और महायाजक के घर में लाए और पतरस दूर ही दूर उसके पीछे-पीछे चलता था।
 <verse eid="LUK 22:54"/><verse number="55" style="v" sid="LUK 22:55"/>और जब वे आँगन में आग सुलगाकर इकट्ठे बैठे, तो पतरस भी उनके बीच में बैठ गया।
@@ -1820,13 +1820,13 @@
 <verse eid="LUK 22:60"/><verse number="61" style="v" sid="LUK 22:61"/>तब प्रभु ने घूमकर पतरस की ओर देखा, और पतरस को प्रभु की वह बात याद आई जो उसने कही थी, <char style="wj" closed="true">“आज मुर्गे के बाँग देने से पहले, तू तीन बार मेरा इन्कार करेगा।”</char>
 <verse eid="LUK 22:61"/><verse number="62" style="v" sid="LUK 22:62"/>और वह बाहर निकलकर फूट फूटकर रोने लगा।
 <verse eid="LUK 22:62"/></para>
-  <para style="s">यीशु का उपहास
+  <para style="s" vid="LUK 22:62">यीशु का उपहास
 </para>
   <para style="p"><verse number="63" style="v" sid="LUK 22:63"/>जो मनुष्य यीशु को पकड़े हुए थे, वे उसका उपहास करके पीटने लगे;
 <verse eid="LUK 22:63"/><verse number="64" style="v" sid="LUK 22:64"/>और उसकी आँखें ढाँपकर उससे पूछा, “भविष्यद्वाणी करके बता कि तुझे किसने मारा।”
 <verse eid="LUK 22:64"/><verse number="65" style="v" sid="LUK 22:65"/>और उन्होंने बहुत सी और भी निन्दा की बातें उसके विरोध में कहीं।
 <verse eid="LUK 22:65"/></para>
-  <para style="s">पुरनिए और महासभा के सामने यीशु
+  <para style="s" vid="LUK 22:65">पुरनिए और महासभा के सामने यीशु
 </para>
   <para style="p"><verse number="66" style="v" sid="LUK 22:66"/>जब दिन हुआ तो लोगों के पुरनिए और प्रधान याजक और शास्त्री इकट्ठे हुए, और उसे अपनी महासभा में लाकर पूछा,
 <verse eid="LUK 22:66"/><verse number="67" style="v" sid="LUK 22:67"/>“यदि तू मसीह है, तो हम से कह दे!” उसने उनसे कहा, <char style="wj" closed="true">“यदि मैं तुम से कहूँ तो विश्वास न करोगे।</char>
@@ -1834,7 +1834,7 @@
 <verse eid="LUK 22:68"/><verse number="69" style="v" sid="LUK 22:69"/><char style="wj" closed="true">परन्तु अब से मनुष्य का पुत्र सर्वशक्तिमान परमेश्वर की दाहिनी ओर बैठा रहेगा।”</char> <char style="bdit" closed="true">(मर. 14:62, भज. 110:1) </char>
 <verse eid="LUK 22:69"/><verse number="70" style="v" sid="LUK 22:70"/>इस पर सब ने कहा, “तो क्या तू परमेश्वर का पुत्र है?” उसने उनसे कहा, <char style="wj" closed="true">“तुम आप ही कहते हो, क्योंकि मैं हूँ।”</char>
 <verse eid="LUK 22:70"/><verse number="71" style="v" sid="LUK 22:71"/>तब उन्होंने कहा, “अब हमें गवाही की क्या आवश्यकता है; क्योंकि हमने आप ही उसके मुँह से सुन लिया है।”
-<verse eid="LUK 22:71"/><verse eid="LUK 22:71"/></para>
+<verse eid="LUK 22:71"/></para>
   <chapter eid="LUK 22"/>
   <chapter number="23" style="c" sid="LUK 23"/>
   <para style="s">पिलातुस द्वारा यीशु से प्रश्न
@@ -1847,7 +1847,7 @@
 <verse eid="LUK 23:5"/><verse number="6" style="v" sid="LUK 23:6"/>यह सुनकर पिलातुस ने पूछा, “क्या यह मनुष्य गलीली है?”
 <verse eid="LUK 23:6"/><verse number="7" style="v" sid="LUK 23:7"/>और यह जानकर कि वह <char style="it" closed="true">हेरोदेस की रियासत</char><note style="f" caller="+"> <char style="fr" closed="false">23:7 </char><char style="fq" closed="false">हेरोदेस की रियासत: </char><char style="ft" closed="false">हेरोदेस अरखिलाउस, हेरोदेस महान का बेटा है। यह वही हेरोदेस है जिसने यूहन्ना बपतिस्मा देनेवाले को मृत्यु दी थी।</char></note> का है, उसे हेरोदेस के पास भेज दिया, क्योंकि उन दिनों में वह भी यरूशलेम में था।
 <verse eid="LUK 23:7"/></para>
-  <para style="s">यीशु का हेरोदेस के पास भेजा जाना
+  <para style="s" vid="LUK 23:7">यीशु का हेरोदेस के पास भेजा जाना
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 23:8"/>हेरोदेस यीशु को देखकर बहुत ही प्रसन्न हुआ, क्योंकि वह बहुत दिनों से उसको देखना चाहता था: इसलिए कि उसके विषय में सुना था, और उसका कुछ चिन्ह देखने की आशा रखता था।
 <verse eid="LUK 23:8"/><verse number="9" style="v" sid="LUK 23:9"/>वह उससे बहुत सारी बातें पूछता रहा, पर उसने उसको कुछ भी उत्तर न दिया।
@@ -1855,7 +1855,7 @@
 <verse eid="LUK 23:10"/><verse number="11" style="v" sid="LUK 23:11"/>तब हेरोदेस ने अपने सिपाहियों के साथ उसका अपमान करके उपहास किया, और भड़कीला वस्त्र पहनाकर उसे पिलातुस के पास लौटा दिया।
 <verse eid="LUK 23:11"/><verse number="12" style="v" sid="LUK 23:12"/>उसी दिन पिलातुस और हेरोदेस मित्र हो गए। इसके पहले वे एक दूसरे के बैरी थे।
 <verse eid="LUK 23:12"/></para>
-  <para style="s">पिलातुस द्वारा यीशु को मृत्युदण्ड
+  <para style="s" vid="LUK 23:12">पिलातुस द्वारा यीशु को मृत्युदण्ड
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 23:13"/>पिलातुस ने प्रधान याजकों और सरदारों और लोगों को बुलाकर उनसे कहा,
 <verse eid="LUK 23:13"/><verse number="14" style="v" sid="LUK 23:14"/>“तुम इस मनुष्य को लोगों का बहकानेवाला ठहराकर मेरे पास लाए हो, और देखो, मैंने तुम्हारे सामने उसकी जाँच की, पर जिन बातों का तुम उस पर दोष लगाते हो, उन बातों के विषय में मैंने उसमें कुछ भी दोष नहीं पाया है;
@@ -1871,7 +1871,7 @@
 <verse eid="LUK 23:23"/><verse number="24" style="v" sid="LUK 23:24"/>अतः पिलातुस ने आज्ञा दी, कि उनकी विनती के अनुसार किया जाए।
 <verse eid="LUK 23:24"/><verse number="25" style="v" sid="LUK 23:25"/>और उसने उस मनुष्य को जो बलवे और हत्या के कारण बन्दीगृह में डाला गया था, और जिसे वे माँगते थे, छोड़ दिया; और यीशु को उनकी इच्छा के अनुसार सौंप दिया।
 <verse eid="LUK 23:25"/></para>
-  <para style="s">यीशु का क्रूस पर चढ़ाया जाना
+  <para style="s" vid="LUK 23:25">यीशु का क्रूस पर चढ़ाया जाना
 </para>
   <para style="p"><verse number="26" style="v" sid="LUK 23:26"/>जब वे उसे लिए जा रहे थे, तो उन्होंने शमौन नाम एक कुरेनी को जो गाँव से आ रहा था, पकड़कर उस पर क्रूस को लाद दिया कि उसे यीशु के पीछे-पीछे ले चले।
 <verse eid="LUK 23:26"/></para>
@@ -1881,9 +1881,9 @@
 <verse eid="LUK 23:29"/></para>
   <para style="q"><verse number="30" style="v" sid="LUK 23:30"/><char style="wj" closed="true">उस समय</char>
 </para>
-  <para style="q"><char style="wj" closed="true">‘वे पहाड़ों से कहने लगेंगे, कि हम पर गिरो,</char>
+  <para style="q" vid="LUK 23:30"><char style="wj" closed="true">‘वे पहाड़ों से कहने लगेंगे, कि हम पर गिरो,</char>
 </para>
-  <para style="q"><char style="wj" closed="true">और टीलों से कि हमें ढाँप लो।’</char>
+  <para style="q" vid="LUK 23:30"><char style="wj" closed="true">और टीलों से कि हमें ढाँप लो।’</char>
 <verse eid="LUK 23:30"/></para>
   <para style="p"><verse number="31" style="v" sid="LUK 23:31"/><char style="wj" closed="true">“क्योंकि जब वे हरे पेड़ के साथ ऐसा करते हैं, तो सूखे के साथ क्या कुछ न किया जाएगा?”</char>
 <verse eid="LUK 23:31"/></para>
@@ -1897,7 +1897,7 @@
 <verse eid="LUK 23:36"/><verse number="37" style="v" sid="LUK 23:37"/>“यदि तू यहूदियों का राजा है, तो अपने आपको बचा!”
 <verse eid="LUK 23:37"/><verse number="38" style="v" sid="LUK 23:38"/>और उसके ऊपर एक दोषपत्र भी लगा था: “यह यहूदियों का राजा है।”
 <verse eid="LUK 23:38"/></para>
-  <para style="s">क्रूस पर मन फिराने वाला कुकर्मी
+  <para style="s" vid="LUK 23:38">क्रूस पर मन फिराने वाला कुकर्मी
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 23:39"/>जो कुकर्मी लटकाए गए थे, उनमें से एक ने उसकी निन्दा करके कहा, “क्या तू मसीह नहीं? तो फिर अपने आपको और हमें बचा!”
 <verse eid="LUK 23:39"/><verse number="40" style="v" sid="LUK 23:40"/>इस पर दूसरे ने उसे डाँटकर कहा, “क्या तू परमेश्वर से भी नहीं डरता? तू भी तो वही दण्ड पा रहा है,
@@ -1905,7 +1905,7 @@
 <verse eid="LUK 23:41"/><verse number="42" style="v" sid="LUK 23:42"/>तब उसने कहा, “हे यीशु, जब तू अपने राज्य में आए, तो मेरी सुधि लेना।”
 <verse eid="LUK 23:42"/><verse number="43" style="v" sid="LUK 23:43"/>उसने उससे कहा, <char style="wj" closed="true">“मैं तुझ से सच कहता हूँ कि आज ही तू मेरे साथ </char> <char style="it" closed="true"><char style="wj" closed="true">स्वर्गलोक<note style="f" caller="+"> <char style="fr" closed="false">23:43 </char><char style="fq" closed="false">स्वर्गलोक: </char><char style="ft" closed="false">यह “फारसी” मूल का एक शब्द है, और इसका अर्थ “एक बगीचा,” विशेष रूप से खुशियों का बगीचा हैं।</char></note></char></char> <char style="wj" closed="true">में होगा।”</char>
 <verse eid="LUK 23:43"/></para>
-  <para style="s">यीशु का प्राण त्यागना
+  <para style="s" vid="LUK 23:43">यीशु का प्राण त्यागना
 </para>
   <para style="p"><verse number="44" style="v" sid="LUK 23:44"/>और लगभग दोपहर से तीसरे पहर तक सारे देश में अंधियारा छाया रहा,
 <verse eid="LUK 23:44"/><verse number="45" style="v" sid="LUK 23:45"/>और सूर्य का उजियाला जाता रहा, और मन्दिर का परदा बीच से फट गया, <char style="bdit" closed="true">(आमो. 8:9; इब्रा. 10:19) </char>
@@ -1914,7 +1914,7 @@
 <verse eid="LUK 23:47"/><verse number="48" style="v" sid="LUK 23:48"/>और भीड़ जो यह देखने को इकट्ठी हुई थी, इस घटना को देखकर छाती पीटती हुई लौट गई।
 <verse eid="LUK 23:48"/><verse number="49" style="v" sid="LUK 23:49"/>और उसके सब जान-पहचान, और जो स्त्रियाँ गलील से उसके साथ आई थीं, दूर खड़ी हुई यह सब देख रही थीं। <char style="bdit" closed="true">(भज. 38:11, भज. 88:8) </char>
 <verse eid="LUK 23:49"/></para>
-  <para style="s">अरिमतियाह का यूसुफ के द्वारा यीशु को दफनाना
+  <para style="s" vid="LUK 23:49">अरिमतियाह का यूसुफ के द्वारा यीशु को दफनाना
 </para>
   <para style="p"><verse number="50" style="v" sid="LUK 23:50"/>और वहाँ, यूसुफ नामक महासभा का एक सदस्य था, जो सज्जन और धर्मी पुरुष था।
 <verse eid="LUK 23:50"/><verse number="51" style="v" sid="LUK 23:51"/>और उनके विचार और उनके इस काम से प्रसन्न न था; और वह यहूदियों के नगर अरिमतियाह का रहनेवाला और परमेश्वर के राज्य की प्रतीक्षा करनेवाला था।
@@ -1923,7 +1923,7 @@
 <verse eid="LUK 23:53"/><verse number="54" style="v" sid="LUK 23:54"/>वह तैयारी का दिन था, और सब्त का दिन आरम्भ होने पर था।
 <verse eid="LUK 23:54"/><verse number="55" style="v" sid="LUK 23:55"/>और उन स्त्रियों ने जो उसके साथ गलील से आई थीं, पीछे-पीछे, जाकर उस कब्र को देखा और यह भी कि उसका शव किस रीति से रखा गया हैं।
 <verse eid="LUK 23:55"/><verse number="56" style="v" sid="LUK 23:56"/>और लौटकर सुगन्धित वस्तुएँ और इत्र तैयार किया; और सब्त के दिन तो उन्होंने आज्ञा के अनुसार विश्राम किया। <char style="bdit" closed="true">(निर्ग. 20:10, व्यव. 5:14) </char>
-<verse eid="LUK 23:56"/><verse eid="LUK 23:56"/></para>
+<verse eid="LUK 23:56"/></para>
   <chapter eid="LUK 23"/>
   <chapter number="24" style="c" sid="LUK 24"/>
   <para style="s">यीशु का जी उठना
@@ -1941,7 +1941,7 @@
 <verse eid="LUK 24:10"/><verse number="11" style="v" sid="LUK 24:11"/>परन्तु उनकी बातें उन्हें कहानी के समान लगी और उन्होंने उन पर विश्वास नहीं किया।
 <verse eid="LUK 24:11"/><verse number="12" style="v" sid="LUK 24:12"/>तब पतरस उठकर कब्र पर दौड़ा गया, और झुककर केवल कपड़े पड़े देखे, और जो हुआ था, उससे अचम्भा करता हुआ, अपने घर चला गया।
 <verse eid="LUK 24:12"/></para>
-  <para style="s">इम्माऊस के मार्ग पर चेलों को दर्शन
+  <para style="s" vid="LUK 24:12">इम्माऊस के मार्ग पर चेलों को दर्शन
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 24:13"/>उसी दिन उनमें से दो जन इम्माऊस नामक एक गाँव को जा रहे थे, जो यरूशलेम से कोई सात मील की दूरी पर था।
 <verse eid="LUK 24:13"/><verse number="14" style="v" sid="LUK 24:14"/>और वे इन सब बातों पर जो हुईं थीं, आपस में बातचीत करते जा रहे थे।
@@ -1968,7 +1968,7 @@
 <verse eid="LUK 24:33"/><verse number="34" style="v" sid="LUK 24:34"/>वे कहते थे, “प्रभु सचमुच जी उठा है, और शमौन को दिखाई दिया है।”
 <verse eid="LUK 24:34"/><verse number="35" style="v" sid="LUK 24:35"/>तब उन्होंने मार्ग की बातें उन्हें बता दीं और यह भी कि उन्होंने उसे रोटी तोड़ते समय कैसे पहचाना।
 <verse eid="LUK 24:35"/></para>
-  <para style="s">यीशु का अपने चेलों पर प्रगट होना
+  <para style="s" vid="LUK 24:35">यीशु का अपने चेलों पर प्रगट होना
 </para>
   <para style="p"><verse number="36" style="v" sid="LUK 24:36"/>वे ये बातें कह ही रहे थे, कि वह आप ही उनके बीच में आ खड़ा हुआ; और उनसे कहा, <char style="wj" closed="true">“तुम्हें शान्ति मिले।”</char>
 <verse eid="LUK 24:36"/><verse number="37" style="v" sid="LUK 24:37"/>परन्तु वे घबरा गए, और डर गए, और समझे, कि हम किसी भूत को देख रहे हैं।
@@ -1987,7 +1987,7 @@
 <verse eid="LUK 24:47"/><verse number="48" style="v" sid="LUK 24:48"/><char style="wj" closed="true">तुम इन सब बातें के गवाह हो।</char>
 <verse eid="LUK 24:48"/><verse number="49" style="v" sid="LUK 24:49"/><char style="wj" closed="true">और जिसकी प्रतिज्ञा मेरे पिता ने की है, मैं उसको तुम पर उतारूँगा और जब तक स्वर्ग से सामर्थ्य न पाओ, तब तक तुम इसी नगर में ठहरे रहो।” </char>
 <verse eid="LUK 24:49"/></para>
-  <para style="s">यीशु का स्वर्ग को वापसी
+  <para style="s" vid="LUK 24:49">यीशु का स्वर्ग को वापसी
 </para>
   <para style="p"><verse number="50" style="v" sid="LUK 24:50"/>तब वह उन्हें बैतनिय्याह तक बाहर ले गया, और अपने हाथ उठाकर उन्हें आशीष दी;
 <verse eid="LUK 24:50"/><verse number="51" style="v" sid="LUK 24:51"/>और उन्हें आशीष देते हुए वह उनसे अलग हो गया और स्वर्ग पर उठा लिया गया। <char style="bdit" closed="true">(प्रेरि. 1:9, भज. 47:5) </char>
