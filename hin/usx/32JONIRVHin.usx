@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="JON" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -70,7 +70,7 @@
 <verse eid="JON 1:15"/><verse number="16" style="v" sid="JON 1:16"/>तब उन मनुष्यों ने यहोवा का बहुत ही भय माना, और <char style="it" closed="true">उसको भेंट चढ़ाई<note style="f" caller="+"> <char style="fr" closed="false">1:16 </char><char style="fq" closed="false">उसको भेंट चढ़ाई: </char><char style="ft" closed="false">निःसन्देह वह एक बड़ा जहाज था जो लम्बी यात्रा पर था उनके पास जीवित प्राणी भी थे जिनकी वे बलि दे सकते थे। परन्तु उनकी कृतज्ञता यही समाप्त नहीं हुई, उन्होंने मन्नतें भी मानी। </char></note></char> और मन्नतें मानीं।
 <verse eid="JON 1:16"/></para>
   <para style="p"><verse number="17" style="v" sid="JON 1:17"/>यहोवा ने एक महा मच्छ ठहराया था कि योना को निगल ले; और योना उस महा मच्छ के पेट में तीन दिन और तीन रात पड़ा रहा। <char style="bdit" closed="true">(मत्ती 12:40) </char>
-<verse eid="JON 1:17"/><verse eid="JON 1:17"/></para>
+<verse eid="JON 1:17"/></para>
   <chapter eid="JON 1"/>
   <chapter number="2" style="c" sid="JON 2"/>
   <para style="s">योना की प्रार्थना
@@ -79,48 +79,48 @@
 <verse eid="JON 2:1"/></para>
   <para style="q"><verse number="2" style="v" sid="JON 2:2"/>“मैंने संकट में पड़े हुए यहोवा की दुहाई दी,
 </para>
-  <para style="q">और उसने मेरी सुन ली है;
+  <para style="q" vid="JON 2:2">और उसने मेरी सुन ली है;
 </para>
-  <para style="q"><char style="it" closed="true">अधोलोक के उदर में से<note style="f" caller="+"> <char style="fr" closed="false">2:2 </char><char style="fq" closed="false">अधोलोक के उदर में से: </char><char style="ft" closed="false">जल की गहराई अधोलोक के सदृश्य थी और वह मृतकों में गिना गया था।</char></note></char> मैं चिल्ला उठा,
+  <para style="q" vid="JON 2:2"><char style="it" closed="true">अधोलोक के उदर में से<note style="f" caller="+"> <char style="fr" closed="false">2:2 </char><char style="fq" closed="false">अधोलोक के उदर में से: </char><char style="ft" closed="false">जल की गहराई अधोलोक के सदृश्य थी और वह मृतकों में गिना गया था।</char></note></char> मैं चिल्ला उठा,
 </para>
-  <para style="q">और तूने मेरी सुन ली।
+  <para style="q" vid="JON 2:2">और तूने मेरी सुन ली।
 <verse eid="JON 2:2"/></para>
   <para style="q"><verse number="3" style="v" sid="JON 2:3"/>तूने मुझे गहरे सागर में समुद्र की थाह तक डाल दिया;
 </para>
-  <para style="q">और मैं धाराओं के बीच में पड़ा था,
+  <para style="q" vid="JON 2:3">और मैं धाराओं के बीच में पड़ा था,
 </para>
-  <para style="q">तेरी सब तरंग और लहरें मेरे ऊपर से बह गईं।
+  <para style="q" vid="JON 2:3">तेरी सब तरंग और लहरें मेरे ऊपर से बह गईं।
 <verse eid="JON 2:3"/></para>
   <para style="q"><verse number="4" style="v" sid="JON 2:4"/>तब मैंने कहा, ‘मैं तेरे सामने से निकाल दिया गया हूँ;
 </para>
-  <para style="q">कैसे मैं तेरे पवित्र मन्दिर की ओर फिर ताकूँगा?’
+  <para style="q" vid="JON 2:4">कैसे मैं तेरे पवित्र मन्दिर की ओर फिर ताकूँगा?’
 <verse eid="JON 2:4"/></para>
   <para style="q"><verse number="5" style="v" sid="JON 2:5"/>मैं जल से यहाँ तक घिरा हुआ था कि मेरे प्राण निकले जाते थे;
 </para>
-  <para style="q">गहरा सागर मेरे चारों ओर था, और मेरे सिर में सिवार लिपटा हुआ था।
+  <para style="q" vid="JON 2:5">गहरा सागर मेरे चारों ओर था, और मेरे सिर में सिवार लिपटा हुआ था।
 <verse eid="JON 2:5"/></para>
   <para style="q"><verse number="6" style="v" sid="JON 2:6"/>मैं पहाड़ों की जड़ तक पहुँच गया था;
 </para>
-  <para style="q">मैं सदा के लिये भूमि में बन्द हो गया था;
+  <para style="q" vid="JON 2:6">मैं सदा के लिये भूमि में बन्द हो गया था;
 </para>
-  <para style="q">तो भी हे मेरे परमेश्वर यहोवा, तूने मेरे प्राणों को गड्ढे में से उठाया है।
+  <para style="q" vid="JON 2:6">तो भी हे मेरे परमेश्वर यहोवा, तूने मेरे प्राणों को गड्ढे में से उठाया है।
 <verse eid="JON 2:6"/></para>
   <para style="q"><verse number="7" style="v" sid="JON 2:7"/>जब मैं मूर्छा खाने लगा, तब मैंने यहोवा को स्मरण किया;
 </para>
-  <para style="q">और मेरी प्रार्थना तेरे पास वरन् तेरे पवित्र मन्दिर में पहुँच गई।
+  <para style="q" vid="JON 2:7">और मेरी प्रार्थना तेरे पास वरन् तेरे पवित्र मन्दिर में पहुँच गई।
 <verse eid="JON 2:7"/></para>
   <para style="q"><verse number="8" style="v" sid="JON 2:8"/>जो लोग धोखे की <char style="it" closed="true">व्यर्थ वस्तुओं<note style="f" caller="+"> <char style="fr" closed="false">2:8 </char><char style="fq" closed="false">व्यर्थ वस्तुओं: </char><char style="ft" closed="false">अर्थात् मूर्तियाँ। </char></note></char> पर मन लगाते हैं,
 </para>
-  <para style="q">वे अपने करुणानिधान को छोड़ देते हैं।
+  <para style="q" vid="JON 2:8">वे अपने करुणानिधान को छोड़ देते हैं।
 <verse eid="JON 2:8"/></para>
   <para style="q"><verse number="9" style="v" sid="JON 2:9"/>परन्तु मैं ऊँचे शब्द से धन्यवाद करके तुझे बलिदान चढ़ाऊँगा;
 </para>
-  <para style="q">जो मन्नत मैंने मानी, उसको पूरी करूँगा।
+  <para style="q" vid="JON 2:9">जो मन्नत मैंने मानी, उसको पूरी करूँगा।
 </para>
-  <para style="q">उद्धार यहोवा ही से होता है।”
+  <para style="q" vid="JON 2:9">उद्धार यहोवा ही से होता है।”
 <verse eid="JON 2:9"/></para>
   <para style="p"><verse number="10" style="v" sid="JON 2:10"/>और यहोवा ने महा मच्छ को आज्ञा दी, और उसने योना को स्थल पर उगल दिया।
-<verse eid="JON 2:10"/><verse eid="JON 2:10"/></para>
+<verse eid="JON 2:10"/></para>
   <chapter eid="JON 2"/>
   <chapter number="3" style="c" sid="JON 3"/>
   <para style="s">आज्ञा का मानना
@@ -137,7 +137,7 @@
 <verse eid="JON 3:8"/><verse number="9" style="v" sid="JON 3:9"/>सम्भव है, परमेश्वर दया करे और अपनी इच्छा बदल दे, और उसका भड़का हुआ कोप शान्त हो जाए और हम नाश होने से बच जाएँ।”
 <verse eid="JON 3:9"/></para>
   <para style="p"><verse number="10" style="v" sid="JON 3:10"/>जब परमेश्वर ने उनके कामों को देखा, कि वे कुमार्ग से फिर रहे हैं, तब परमेश्वर ने अपनी इच्छा बदल दी, और <char style="it" closed="true">उनकी जो हानि करने की ठानी थी, उसको न किया</char><note style="f" caller="+"> <char style="fr" closed="false">3:10 </char><char style="fq" closed="false">उनकी जो हानि करने की ठानी थी, उसको न किया: </char><char style="ft" closed="false">यहाँ पर यहोवा की चेतावनी का उद्देश्य था कि वह जो चेतावनी दे रहा है उसे करना न पड़े।</char></note>।
-<verse eid="JON 3:10"/><verse eid="JON 3:10"/></para>
+<verse eid="JON 3:10"/></para>
   <chapter eid="JON 3"/>
   <chapter number="4" style="c" sid="JON 4"/>
   <para style="s">योना का क्रोध और परमेश्वर की दया

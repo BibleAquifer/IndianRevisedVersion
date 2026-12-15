@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="GAL" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -54,7 +54,7 @@
 <verse eid="GAL 1:3"/><verse number="4" style="v" sid="GAL 1:4"/>उसी ने अपने आपको हमारे पापों के लिये दे दिया, ताकि हमारे परमेश्वर और पिता की इच्छा के अनुसार हमें इस वर्तमान बुरे संसार से छुड़ाए।
 <verse eid="GAL 1:4"/><verse number="5" style="v" sid="GAL 1:5"/>उसकी महिमा युगानुयुग होती रहे। आमीन।
 <verse eid="GAL 1:5"/></para>
-  <para style="s">केवल एक ही सुसमाचार
+  <para style="s" vid="GAL 1:5">केवल एक ही सुसमाचार
 </para>
   <para style="p"><verse number="6" style="v" sid="GAL 1:6"/>मुझे आश्चर्य होता है, कि जिसने तुम्हें मसीह के अनुग्रह से बुलाया उससे तुम इतनी जल्दी फिरकर और ही प्रकार के सुसमाचार की ओर झुकने लगे।
 <verse eid="GAL 1:6"/><verse number="7" style="v" sid="GAL 1:7"/>परन्तु वह दूसरा सुसमाचार है ही नहीं पर बात यह है, कि कितने ऐसे हैं, जो तुम्हें घबरा देते, और मसीह के सुसमाचार को बिगाड़ना चाहते हैं।
@@ -63,7 +63,7 @@
 <verse eid="GAL 1:9"/></para>
   <para style="p"><verse number="10" style="v" sid="GAL 1:10"/>अब मैं क्या मनुष्यों को मनाता हूँ या परमेश्वर को? क्या मैं मनुष्यों को प्रसन्न करना चाहता हूँ? यदि मैं अब तक <char style="it" closed="true">मनुष्यों को ही प्रसन्न करता रहता</char><note style="f" caller="+"> <char style="fr" closed="false">1:10 </char><char style="fq" closed="false">मनुष्यों को ही प्रसन्न करता रहता: </char><char style="ft" closed="false">यदि यह उसके जीवन का उद्देश्य होता, तो वह “अब मसीह का दास” नहीं होता।</char></note>, तो मसीह का दास न होता।
 <verse eid="GAL 1:10"/></para>
-  <para style="s">प्रेरिताई के लिये बुलाहट
+  <para style="s" vid="GAL 1:10">प्रेरिताई के लिये बुलाहट
 </para>
   <para style="p"><verse number="11" style="v" sid="GAL 1:11"/>हे भाइयों, मैं तुम्हें जताए देता हूँ, कि जो सुसमाचार मैंने सुनाया है, वह मनुष्य का नहीं।
 <verse eid="GAL 1:11"/><verse number="12" style="v" sid="GAL 1:12"/>क्योंकि वह <char style="it" closed="true">मुझे मनुष्य की ओर से नहीं पहुँचा</char><note style="f" caller="+"> <char style="fr" closed="false">1:12 </char><char style="fq" closed="false">मुझे मनुष्य की ओर से नहीं पहुँचा: </char><char style="ft" closed="false">सम्भवतः यह अपने विरोधियों के उत्तर में कहा हैं, जो उल्लेख करता था कि पौलुस के पास अन्य लोगों से सुसमाचार का ज्ञान आया था।</char></note>, और न मुझे सिखाया गया, पर यीशु मसीह के प्रकाशन से मिला।
@@ -80,7 +80,7 @@
 <verse eid="GAL 1:21"/><verse number="22" style="v" sid="GAL 1:22"/>परन्तु यहूदिया की कलीसियाओं ने जो मसीह में थीं, मेरा मुँह तो कभी नहीं देखा था।
 <verse eid="GAL 1:22"/><verse number="23" style="v" sid="GAL 1:23"/>परन्तु यही सुना करती थीं, कि जो हमें पहले सताता था, वह अब उसी विश्वास का सुसमाचार सुनाता है, जिसे पहले नाश करता था।
 <verse eid="GAL 1:23"/><verse number="24" style="v" sid="GAL 1:24"/>और मेरे विषय में परमेश्वर की महिमा करती थीं।
-<verse eid="GAL 1:24"/><verse eid="GAL 1:24"/></para>
+<verse eid="GAL 1:24"/></para>
   <chapter eid="GAL 1"/>
   <chapter number="2" style="c" sid="GAL 2"/>
   <para style="s">पौलुस के नेतृत्व की पुष्टि
@@ -96,14 +96,14 @@
 <verse eid="GAL 2:8"/><verse number="9" style="v" sid="GAL 2:9"/>और जब उन्होंने उस अनुग्रह को जो मुझे मिला था जान लिया, तो याकूब, और कैफा, और यूहन्ना ने जो कलीसिया के खम्भे समझे जाते थे, मुझ को और बरनबास को संगति का दाहिना हाथ देकर संग कर लिया, कि हम अन्यजातियों के पास जाएँ, और वे खतना किए हुओं के पास।
 <verse eid="GAL 2:9"/><verse number="10" style="v" sid="GAL 2:10"/>केवल यह कहा, कि हम कंगालों की सुधि लें, और इसी काम को करने का मैं आप भी यत्न कर रहा था।
 <verse eid="GAL 2:10"/></para>
-  <para style="s">अन्ताकिया में पतरस की असंगति
+  <para style="s" vid="GAL 2:10">अन्ताकिया में पतरस की असंगति
 </para>
   <para style="p"><verse number="11" style="v" sid="GAL 2:11"/>पर जब कैफा अन्ताकिया में आया तो मैंने उसके मुँह पर उसका सामना किया, क्योंकि वह दोषी ठहरा था। <char style="bdit" closed="true">(गला. 2:14) </char>
 <verse eid="GAL 2:11"/><verse number="12" style="v" sid="GAL 2:12"/>इसलिए कि याकूब की ओर से कुछ लोगों के आने से पहले वह अन्यजातियों के साथ खाया करता था, परन्तु जब वे आए, तो खतना किए हुए लोगों के डर के मारे उनसे हट गया और किनारा करने लगा। <char style="bdit" closed="true">(प्रेरि. 10:28, प्रेरि. 11:2-3) </char>
 <verse eid="GAL 2:12"/><verse number="13" style="v" sid="GAL 2:13"/>और उसके साथ शेष यहूदियों ने भी कपट किया, यहाँ तक कि बरनबास भी उनके कपट में पड़ गया।
 <verse eid="GAL 2:13"/><verse number="14" style="v" sid="GAL 2:14"/>पर जब मैंने देखा, कि वे सुसमाचार की सच्चाई पर सीधी चाल नहीं चलते, तो मैंने सब के सामने कैफा से कहा, “जब तू यहूदी होकर अन्यजातियों के समान चलता है, और यहूदियों के समान नहीं तो तू अन्यजातियों को यहूदियों के समान चलने को क्यों कहता है?”
 <verse eid="GAL 2:14"/></para>
-  <para style="s">विश्वास और कार्य
+  <para style="s" vid="GAL 2:14">विश्वास और कार्य
 </para>
   <para style="p"><verse number="15" style="v" sid="GAL 2:15"/>हम जो जन्म के यहूदी हैं, और पापी अन्यजातियों में से नहीं।
 <verse eid="GAL 2:15"/><verse number="16" style="v" sid="GAL 2:16"/>तो भी यह जानकर कि मनुष्य व्यवस्था के कामों से नहीं, पर केवल यीशु मसीह पर विश्वास करने के द्वारा धर्मी ठहरता है, हमने आप भी मसीह यीशु पर विश्वास किया, कि हम व्यवस्था के कामों से नहीं पर मसीह पर विश्वास करने से धर्मी ठहरें; इसलिए कि व्यवस्था के कामों से कोई प्राणी धर्मी न ठहरेगा। <char style="bdit" closed="true">(रोम. 3:20-22, फिलि. 3:9) </char>
@@ -112,7 +112,7 @@
 <verse eid="GAL 2:18"/><verse number="19" style="v" sid="GAL 2:19"/>मैं तो व्यवस्था के द्वारा व्यवस्था के लिये मर गया, कि परमेश्वर के लिये जीऊँ।
 <verse eid="GAL 2:19"/><verse number="20" style="v" sid="GAL 2:20"/>मैं मसीह के साथ क्रूस पर चढ़ाया गया हूँ, और अब मैं जीवित न रहा, पर मसीह मुझ में जीवित है: और मैं शरीर में अब जो जीवित हूँ तो केवल उस विश्वास से जीवित हूँ, जो परमेश्वर के पुत्र पर है, जिसने मुझसे प्रेम किया, और मेरे लिये अपने आपको दे दिया।
 <verse eid="GAL 2:20"/><verse number="21" style="v" sid="GAL 2:21"/>मैं परमेश्वर के अनुग्रह को व्यर्थ नहीं ठहराता, क्योंकि यदि व्यवस्था के द्वारा धार्मिकता होती, तो मसीह का मरना व्यर्थ होता।
-<verse eid="GAL 2:21"/><verse eid="GAL 2:21"/></para>
+<verse eid="GAL 2:21"/></para>
   <chapter eid="GAL 2"/>
   <chapter number="3" style="c" sid="GAL 3"/>
   <para style="s">विश्वास के द्वारा धार्मिकता
@@ -128,7 +128,7 @@
 <verse eid="GAL 3:7"/><verse number="8" style="v" sid="GAL 3:8"/>और पवित्रशास्त्र ने पहले ही से यह जानकर, कि परमेश्वर अन्यजातियों को विश्वास से धर्मी ठहराएगा, पहले ही से अब्राहम को यह सुसमाचार सुना दिया, कि “तुझ में सब जातियाँ आशीष पाएँगी।” <char style="bdit" closed="true">(उत्प. 12:3, उत्प. 18:18) </char>
 <verse eid="GAL 3:8"/><verse number="9" style="v" sid="GAL 3:9"/>तो जो विश्वास करनेवाले हैं, वे विश्वासी अब्राहम के साथ आशीष पाते हैं।
 <verse eid="GAL 3:9"/></para>
-  <para style="s">व्यवस्था द्वारा श्राप
+  <para style="s" vid="GAL 3:9">व्यवस्था द्वारा श्राप
 </para>
   <para style="p"><verse number="10" style="v" sid="GAL 3:10"/>अतः जितने लोग व्यवस्था के कामों पर भरोसा रखते हैं, वे सब श्राप के अधीन हैं, क्योंकि लिखा है, “जो कोई व्यवस्था की पुस्तक में लिखी हुई सब बातों के करने में स्थिर नहीं रहता, वह श्रापित है।” <char style="bdit" closed="true">(याकू. 2:10,12, व्यव. 27:26) </char>
 <verse eid="GAL 3:10"/><verse number="11" style="v" sid="GAL 3:11"/>पर यह बात प्रगट है, कि व्यवस्था के द्वारा परमेश्वर के यहाँ कोई धर्मी नहीं ठहरता क्योंकि धर्मी जन विश्वास से जीवित रहेगा।
@@ -136,14 +136,14 @@
 <verse eid="GAL 3:12"/><verse number="13" style="v" sid="GAL 3:13"/><char style="it" closed="true">मसीह ने जो हमारे लिये श्रापित बना, हमें मोल लेकर व्यवस्था के श्राप से छुड़ाया</char><note style="f" caller="+"> <char style="fr" closed="false">3:13 </char><char style="fq" closed="false">मसीह ने .... छुड़ाया: </char><char style="ft" closed="false">इसका मतलब, मसीह ने खरीदा, या व्यवस्था के श्राप से स्वतंत्र किया।</char></note> क्योंकि लिखा है, “जो कोई काठ पर लटकाया जाता है वह श्रापित है।” <char style="bdit" closed="true">(व्यव. 21:23) </char>
 <verse eid="GAL 3:13"/><verse number="14" style="v" sid="GAL 3:14"/>यह इसलिए हुआ, कि <char style="it" closed="true">अब्राहम की आशीष</char><note style="f" caller="+"> <char style="fr" closed="false">3:14 </char><char style="fq" closed="false">अब्राहम की आशीष: </char><char style="ft" closed="false">आशीष, जिसका अब्राहम ने आनन्द लिया, वो विश्वास के द्वारा धर्मी ठहराया गया।</char></note> मसीह यीशु में अन्यजातियों तक पहुँचे, और हम विश्वास के द्वारा उस आत्मा को प्राप्त करें, जिसकी प्रतिज्ञा हुई है।
 <verse eid="GAL 3:14"/></para>
-  <para style="s">स्थिर प्रतिज्ञा
+  <para style="s" vid="GAL 3:14">स्थिर प्रतिज्ञा
 </para>
   <para style="p"><verse number="15" style="v" sid="GAL 3:15"/>हे भाइयों, मैं मनुष्य की रीति पर कहता हूँ, कि मनुष्य की वाचा भी जो पक्की हो जाती है, तो न कोई उसे टालता है और न उसमें कुछ बढ़ाता है।
 <verse eid="GAL 3:15"/><verse number="16" style="v" sid="GAL 3:16"/>अतः प्रतिज्ञाएँ अब्राहम को, और उसके वंश को दी गईं; वह यह नहीं कहता, “वंशों को,” जैसे बहुतों के विषय में कहा, पर जैसे एक के विषय में कि “तेरे वंश को” और वह मसीह है। <char style="bdit" closed="true">(मत्ती 1:1) </char>
 <verse eid="GAL 3:16"/><verse number="17" style="v" sid="GAL 3:17"/>पर मैं यह कहता हूँ कि जो वाचा परमेश्वर ने पहले से पक्की की थी, उसको व्यवस्था चार सौ तीस वर्षों के बाद आकर नहीं टाल सकती, कि प्रतिज्ञा व्यर्थ ठहरे। <char style="bdit" closed="true">(निर्ग. 12:40) </char>
 <verse eid="GAL 3:17"/><verse number="18" style="v" sid="GAL 3:18"/>क्योंकि यदि विरासत व्यवस्था से मिली है, तो फिर प्रतिज्ञा से नहीं, परन्तु परमेश्वर ने अब्राहम को प्रतिज्ञा के द्वारा दे दी है।
 <verse eid="GAL 3:18"/></para>
-  <para style="s">व्यवस्था का उद्देश्य
+  <para style="s" vid="GAL 3:18">व्यवस्था का उद्देश्य
 </para>
   <para style="p"><verse number="19" style="v" sid="GAL 3:19"/>तब फिर व्यवस्था क्या रही? वह तो अपराधों के कारण बाद में दी गई, कि उस वंश के आने तक रहे, जिसको प्रतिज्ञा दी गई थी, और व्यवस्था स्वर्गदूतों के द्वारा एक मध्यस्थ के हाथ ठहराई गई।
 <verse eid="GAL 3:19"/><verse number="20" style="v" sid="GAL 3:20"/>मध्यस्थ तो एक का नहीं होता, परन्तु परमेश्वर एक ही है।
@@ -155,13 +155,13 @@
 <verse eid="GAL 3:23"/><verse number="24" style="v" sid="GAL 3:24"/>इसलिए व्यवस्था मसीह तक पहुँचाने के लिए हमारी शिक्षक हुई है, कि हम विश्वास से धर्मी ठहरें।
 <verse eid="GAL 3:24"/><verse number="25" style="v" sid="GAL 3:25"/>परन्तु जब विश्वास आ चुका, तो हम अब शिक्षक के अधीन न रहे।
 <verse eid="GAL 3:25"/></para>
-  <para style="s">पुत्र और वारिस
+  <para style="s" vid="GAL 3:25">पुत्र और वारिस
 </para>
   <para style="p"><verse number="26" style="v" sid="GAL 3:26"/>क्योंकि तुम सब उस विश्वास करने के द्वारा जो मसीह यीशु पर है, परमेश्वर की सन्तान हो।
 <verse eid="GAL 3:26"/><verse number="27" style="v" sid="GAL 3:27"/>और तुम में से जितनों ने मसीह में बपतिस्मा लिया है उन्होंने मसीह को पहन लिया है।
 <verse eid="GAL 3:27"/><verse number="28" style="v" sid="GAL 3:28"/>अब न कोई यहूदी रहा और न यूनानी; न कोई दास, न स्वतंत्र; न कोई नर, न नारी; क्योंकि तुम सब मसीह यीशु में एक हो।
 <verse eid="GAL 3:28"/><verse number="29" style="v" sid="GAL 3:29"/>और यदि तुम मसीह के हो, तो अब्राहम के वंश और प्रतिज्ञा के अनुसार वारिस भी हो।
-<verse eid="GAL 3:29"/><verse eid="GAL 3:29"/></para>
+<verse eid="GAL 3:29"/></para>
   <chapter eid="GAL 3"/>
   <chapter number="4" style="c" sid="GAL 4"/>
   <para style="s">मसीह में परमेश्वर के स्वतंत्र पुत्र
@@ -174,7 +174,7 @@
 <verse eid="GAL 4:5"/><verse number="6" style="v" sid="GAL 4:6"/>और तुम जो पुत्र हो, इसलिए परमेश्वर ने <char style="it" closed="true">अपने पुत्र के आत्मा</char><note style="f" caller="+"> <char style="fr" closed="false">4:6 </char><char style="fq" closed="false">अपने पुत्र के आत्मा: </char><char style="ft" closed="false">प्रभु यीशु का आत्मा जो परमेश्वर के नजदीक उन्हें उनके पुत्र के रूप में आने के लिये योग्य बनाता हैं।</char></note> को, जो ‘हे अब्बा, हे पिता’ कहकर पुकारता है, हमारे हृदय में भेजा है।
 <verse eid="GAL 4:6"/><verse number="7" style="v" sid="GAL 4:7"/>इसलिए तू अब दास नहीं, परन्तु पुत्र है; और जब पुत्र हुआ, तो परमेश्वर के द्वारा वारिस भी हुआ।
 <verse eid="GAL 4:7"/></para>
-  <para style="s">कलीसिया के लिये पौलुस की चिन्ता
+  <para style="s" vid="GAL 4:7">कलीसिया के लिये पौलुस की चिन्ता
 </para>
   <para style="p"><verse number="8" style="v" sid="GAL 4:8"/>फिर पहले, तो तुम परमेश्वर को न जानकर उनके दास थे जो स्वभाव में देवता नहीं। <char style="bdit" closed="true">(यशा. 37:19, यिर्म. 2:11) </char>
 <verse eid="GAL 4:8"/><verse number="9" style="v" sid="GAL 4:9"/>पर अब जो तुम ने परमेश्वर को पहचान लिया वरन् परमेश्वर ने तुम को पहचाना, तो उन निर्बल और निकम्मी आदि शिक्षा की बातों की ओर क्यों फिरते हो, जिनके तुम दोबारा दास होना चाहते हो?
@@ -191,7 +191,7 @@
 <verse eid="GAL 4:18"/><verse number="19" style="v" sid="GAL 4:19"/>हे मेरे बालकों, जब तक तुम में मसीह का रूप न बन जाए, तब तक मैं तुम्हारे लिये फिर जच्चा के समान पीड़ाएँ सहता हूँ।
 <verse eid="GAL 4:19"/><verse number="20" style="v" sid="GAL 4:20"/>इच्छा तो यह होती है, कि अब तुम्हारे पास आकर और ही प्रकार से बोलूँ, क्योंकि तुम्हारे विषय में मैं विकल हूँ।
 <verse eid="GAL 4:20"/></para>
-  <para style="s">दो वाचाएँ: सारा और हागार
+  <para style="s" vid="GAL 4:20">दो वाचाएँ: सारा और हागार
 </para>
   <para style="p"><verse number="21" style="v" sid="GAL 4:21"/>तुम जो व्यवस्था के अधीन होना चाहते हो, मुझसे कहो, क्या तुम व्यवस्था की नहीं सुनते?
 <verse eid="GAL 4:21"/><verse number="22" style="v" sid="GAL 4:22"/>यह लिखा है, कि अब्राहम के दो पुत्र हुए; एक दासी से, और एक स्वतंत्र स्त्री से। <char style="bdit" closed="true">(उत्प. 16:5, उत्प. 21:2) </char>
@@ -201,18 +201,18 @@
 <verse eid="GAL 4:25"/><verse number="26" style="v" sid="GAL 4:26"/>पर ऊपर की यरूशलेम स्वतंत्र है, और वह हमारी माता है।
 <verse eid="GAL 4:26"/><verse number="27" style="v" sid="GAL 4:27"/>क्योंकि लिखा है,
 </para>
-  <para style="q">“हे बाँझ, तू जो नहीं जनती आनन्द कर,
+  <para style="q" vid="GAL 4:27">“हे बाँझ, तू जो नहीं जनती आनन्द कर,
 </para>
-  <para style="q">तू जिसको पीड़ाएँ नहीं उठती; गला खोलकर जयजयकार कर,
+  <para style="q" vid="GAL 4:27">तू जिसको पीड़ाएँ नहीं उठती; गला खोलकर जयजयकार कर,
 </para>
-  <para style="q">क्योंकि त्यागी हुई की सन्तान सुहागिन की सन्तान से भी अधिक है।” <char style="bdit" closed="true">(यशा. 54:1) </char>
+  <para style="q" vid="GAL 4:27">क्योंकि त्यागी हुई की सन्तान सुहागिन की सन्तान से भी अधिक है।” <char style="bdit" closed="true">(यशा. 54:1) </char>
 <verse eid="GAL 4:27"/></para>
   <para style="p"><verse number="28" style="v" sid="GAL 4:28"/>हे भाइयों, हम इसहाक के समान <char style="it" closed="true">प्रतिज्ञा की सन्तान</char><note style="f" caller="+"> <char style="fr" closed="false">4:28 </char><char style="fq" closed="false">प्रतिज्ञा की सन्तान: </char><char style="ft" closed="false">हम इसहाक के समान है क्योंकि हमारे लिए महान और बहुमूल्य प्रतिज्ञा बनाई गई है।</char></note> हैं।
 <verse eid="GAL 4:28"/><verse number="29" style="v" sid="GAL 4:29"/>और जैसा उस समय शरीर के अनुसार जन्मा हुआ आत्मा के अनुसार जन्मे हुए को सताता था, वैसा ही अब भी होता है। <char style="bdit" closed="true">(उत्प. 21:9) </char>
 <verse eid="GAL 4:29"/></para>
   <para style="p"><verse number="30" style="v" sid="GAL 4:30"/>परन्तु पवित्रशास्त्र क्या कहता है? “दासी और उसके पुत्र को निकाल दे, क्योंकि दासी का पुत्र स्वतंत्र स्त्री के पुत्र के साथ उत्तराधिकारी नहीं होगा।” <char style="bdit" closed="true">(उत्प. 21:10) </char>
 <verse eid="GAL 4:30"/><verse number="31" style="v" sid="GAL 4:31"/>इसलिए हे भाइयों, हम दासी के नहीं परन्तु स्वतंत्र स्त्री की सन्तान हैं।
-<verse eid="GAL 4:31"/><verse eid="GAL 4:31"/></para>
+<verse eid="GAL 4:31"/></para>
   <chapter eid="GAL 4"/>
   <chapter number="5" style="c" sid="GAL 5"/>
   <para style="s">मसीह में स्वतंत्रता
@@ -225,7 +225,7 @@
 <verse eid="GAL 5:4"/><verse number="5" style="v" sid="GAL 5:5"/>क्योंकि आत्मा के कारण, हम विश्वास से, आशा की हुई धार्मिकता की प्रतीक्षा करते हैं।
 <verse eid="GAL 5:5"/><verse number="6" style="v" sid="GAL 5:6"/>और मसीह यीशु में न खतना, न खतनारहित कुछ काम का है, परन्तु केवल विश्वास का जो प्रेम के द्वारा प्रभाव करता है।
 <verse eid="GAL 5:6"/></para>
-  <para style="s">प्रेम द्वारा व्यवस्था का पूरा होना
+  <para style="s" vid="GAL 5:6">प्रेम द्वारा व्यवस्था का पूरा होना
 </para>
   <para style="p"><verse number="7" style="v" sid="GAL 5:7"/>तुम तो भली भाँति दौड़ रहे थे, अब किसने तुम्हें रोक दिया, कि सत्य को न मानो।
 <verse eid="GAL 5:7"/><verse number="8" style="v" sid="GAL 5:8"/>ऐसी सीख तुम्हारे बुलानेवाले की ओर से नहीं।
@@ -238,7 +238,7 @@
 <verse eid="GAL 5:13"/><verse number="14" style="v" sid="GAL 5:14"/>क्योंकि सारी व्यवस्था इस एक ही बात में पूरी हो जाती है, “तू अपने पड़ोसी से अपने समान प्रेम रख।” <char style="bdit" closed="true">(मत्ती 22:39,40, लैव्य. 19:18) </char>
 <verse eid="GAL 5:14"/><verse number="15" style="v" sid="GAL 5:15"/>पर यदि तुम एक दूसरे को दाँत से काटते और फाड़ खाते हो, तो चौकस रहो, कि एक दूसरे का सत्यानाश न कर दो।
 <verse eid="GAL 5:15"/></para>
-  <para style="s">आत्मा और मानव-प्रकृति
+  <para style="s" vid="GAL 5:15">आत्मा और मानव-प्रकृति
 </para>
   <para style="p"><verse number="16" style="v" sid="GAL 5:16"/>पर मैं कहता हूँ, आत्मा के अनुसार चलो, तो तुम शरीर की लालसा किसी रीति से पूरी न करोगे।
 <verse eid="GAL 5:16"/><verse number="17" style="v" sid="GAL 5:17"/>क्योंकि <char style="it" closed="true">शरीर आत्मा के विरोध में</char><note style="f" caller="+"> <char style="fr" closed="false">5:17 </char><char style="fq" closed="false">शरीर आत्मा के विरोध में: </char><char style="ft" closed="false">शरीर की अभिलाषा और हठ आत्मा के विरोध में होती हैं।</char></note> और आत्मा शरीर के विरोध में लालसा करता है, और ये एक दूसरे के विरोधी हैं; इसलिए कि जो तुम करना चाहते हो वह न करने पाओ।
@@ -252,7 +252,7 @@
 <verse eid="GAL 5:24"/></para>
   <para style="p"><verse number="25" style="v" sid="GAL 5:25"/>यदि हम आत्मा के द्वारा जीवित हैं, तो आत्मा के अनुसार चलें भी।
 <verse eid="GAL 5:25"/><verse number="26" style="v" sid="GAL 5:26"/>हम घमण्डी होकर न एक दूसरे को छेड़ें, और न एक दूसरे से डाह करें।
-<verse eid="GAL 5:26"/><verse eid="GAL 5:26"/></para>
+<verse eid="GAL 5:26"/></para>
   <chapter eid="GAL 5"/>
   <chapter number="6" style="c" sid="GAL 6"/>
   <para style="s">सब के साथ भलाई करें
@@ -263,7 +263,7 @@
 <verse eid="GAL 6:3"/><verse number="4" style="v" sid="GAL 6:4"/>पर <char style="it" closed="true">हर एक अपने ही काम को जाँच ले</char><note style="f" caller="+"> <char style="fr" closed="false">6:4 </char><char style="fq" closed="false">हर एक अपने ही काम को जाँच ले: </char><char style="ft" closed="false">अपने आपको परमेश्वर के वचन से तुलना करे, जिसके द्वारा हमें अन्त के महान दिन में न्याय किया जाएगा।</char></note>, और तब दूसरे के विषय में नहीं परन्तु अपने ही विषय में उसको घमण्ड करने का अवसर होगा।
 <verse eid="GAL 6:4"/><verse number="5" style="v" sid="GAL 6:5"/>क्योंकि हर एक व्यक्ति अपना ही बोझ उठाएगा।
 <verse eid="GAL 6:5"/></para>
-  <para style="s">जीवन खेत बोने जैसा है
+  <para style="s" vid="GAL 6:5">जीवन खेत बोने जैसा है
 </para>
   <para style="p"><verse number="6" style="v" sid="GAL 6:6"/>जो वचन की शिक्षा पाता है, वह सब अच्छी वस्तुओं में सिखानेवाले को भागी करे।
 <verse eid="GAL 6:6"/></para>
@@ -272,7 +272,7 @@
 <verse eid="GAL 6:8"/><verse number="9" style="v" sid="GAL 6:9"/>हम भले काम करने में साहस न छोड़ें, क्योंकि यदि हम ढीले न हों, तो ठीक समय पर कटनी काटेंगे।
 <verse eid="GAL 6:9"/><verse number="10" style="v" sid="GAL 6:10"/>इसलिए जहाँ तक अवसर मिले हम सब के साथ भलाई करें; विशेष करके विश्वासी भाइयों के साथ।
 <verse eid="GAL 6:10"/></para>
-  <para style="s">अन्तिम चेतावनी और शुभकामनाएँ
+  <para style="s" vid="GAL 6:10">अन्तिम चेतावनी और शुभकामनाएँ
 </para>
   <para style="p"><verse number="11" style="v" sid="GAL 6:11"/>देखो, मैंने कैसे बड़े-बड़े अक्षरों में तुम को अपने हाथ से लिखा है।
 <verse eid="GAL 6:11"/><verse number="12" style="v" sid="GAL 6:12"/>जितने लोग शारीरिक दिखावा चाहते हैं वे तुम्हारे खतना करवाने के लिये दबाव देते हैं, केवल इसलिए कि वे मसीह के क्रूस के कारण सताए न जाएँ।

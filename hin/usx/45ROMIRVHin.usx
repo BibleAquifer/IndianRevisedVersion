@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="ROM" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -58,7 +58,7 @@
 <verse eid="ROM 1:6"/></para>
   <para style="p"><verse number="7" style="v" sid="ROM 1:7"/>उन सब के नाम जो रोम में परमेश्वर के प्यारे हैं और <char style="it" closed="true">पवित्र होने</char><note style="f" caller="+"> <char style="fr" closed="false">1:7 </char><char style="fq" closed="false">पवित्र होने: </char><char style="ft" closed="false">“पवित्र होने” शब्द का अर्थ है वह लोग जो पवित्र है या वह जो भक्त या परमेश्वर को समर्पित है।</char></note> के लिये बुलाए गए हैं: हमारे पिता परमेश्वर और प्रभु यीशु मसीह की ओर से तुम्हें अनुग्रह और शान्ति मिलती रहे। <char style="bdit" closed="true">(इफि. 1:2) </char>
 <verse eid="ROM 1:7"/></para>
-  <para style="s">रोम को जाने की कामना
+  <para style="s" vid="ROM 1:7">रोम को जाने की कामना
 </para>
   <para style="p"><verse number="8" style="v" sid="ROM 1:8"/>पहले मैं तुम सब के लिये यीशु मसीह के द्वारा अपने परमेश्वर का धन्यवाद करता हूँ, कि तुम्हारे विश्वास की चर्चा सारे जगत में हो रही है।
 <verse eid="ROM 1:8"/><verse number="9" style="v" sid="ROM 1:9"/>परमेश्वर जिसकी सेवा मैं अपनी आत्मा से उसके पुत्र के सुसमाचार के विषय में करता हूँ, वही मेरा गवाह है, कि मैं तुम्हें किस प्रकार लगातार स्मरण करता रहता हूँ,
@@ -69,12 +69,12 @@
 <verse eid="ROM 1:13"/><verse number="14" style="v" sid="ROM 1:14"/>मैं यूनानियों और अन्यभाषियों का, और बुद्धिमानों और निर्बुद्धियों का कर्जदार हूँ।
 <verse eid="ROM 1:14"/><verse number="15" style="v" sid="ROM 1:15"/>इसलिए मैं तुम्हें भी जो रोम में रहते हो, सुसमाचार सुनाने को भरसक तैयार हूँ।
 <verse eid="ROM 1:15"/></para>
-  <para style="s">धर्मी विश्वास से जीएगा
+  <para style="s" vid="ROM 1:15">धर्मी विश्वास से जीएगा
 </para>
   <para style="p"><verse number="16" style="v" sid="ROM 1:16"/>क्योंकि मैं सुसमाचार से नहीं लजाता, इसलिए कि वह हर एक विश्वास करनेवाले के लिये, पहले तो यहूदी, फिर यूनानी के लिये, उद्धार के निमित्त परमेश्वर की सामर्थ्य है। <char style="bdit" closed="true">(2 तीमु. 1:8) </char>
 <verse eid="ROM 1:16"/><verse number="17" style="v" sid="ROM 1:17"/>क्योंकि उसमें परमेश्वर की धार्मिकता विश्वास से और विश्वास के लिये प्रगट होती है; जैसा लिखा है, “विश्वास से धर्मी जन जीवित रहेगा।” <char style="bdit" closed="true">(हब. 2:4, गला. 3:11) </char>
 <verse eid="ROM 1:17"/></para>
-  <para style="s">अधार्मिकता पर परमेश्वर का क्रोध
+  <para style="s" vid="ROM 1:17">अधार्मिकता पर परमेश्वर का क्रोध
 </para>
   <para style="p"><verse number="18" style="v" sid="ROM 1:18"/>परमेश्वर का क्रोध तो उन लोगों की सब अभक्ति और अधर्म पर स्वर्ग से प्रगट होता है, जो सत्य को अधर्म से दबाए रखते हैं।
 <verse eid="ROM 1:18"/><verse number="19" style="v" sid="ROM 1:19"/>इसलिए कि परमेश्वर के विषय का ज्ञान उनके मनों में प्रगट है, क्योंकि परमेश्वर ने उन पर प्रगट किया है।
@@ -94,7 +94,7 @@
 <verse eid="ROM 1:29"/><verse number="30" style="v" sid="ROM 1:30"/>गपशप करनेवाले, निन्दा करनेवाले, परमेश्वर से घृणा करनेवाले, हिंसक, अभिमानी, डींगमार, बुरी-बुरी बातों के बनानेवाले, माता पिता की आज्ञा का उल्लंघन करनेवाले,
 <verse eid="ROM 1:30"/><verse number="31" style="v" sid="ROM 1:31"/>निर्बुद्धि, विश्वासघाती, स्वाभाविक व्यवहार रहित, कठोर और निर्दयी हो गए।
 <verse eid="ROM 1:31"/><verse number="32" style="v" sid="ROM 1:32"/>वे तो परमेश्वर की यह विधि जानते हैं कि ऐसे-ऐसे काम करनेवाले मृत्यु के दण्ड के योग्य हैं, तो भी न केवल आप ही ऐसे काम करते हैं वरन् करनेवालों से प्रसन्न भी होते हैं।
-<verse eid="ROM 1:32"/><verse eid="ROM 1:32"/></para>
+<verse eid="ROM 1:32"/></para>
   <chapter eid="ROM 1"/>
   <chapter number="2" style="c" sid="ROM 2"/>
   <para style="s">परमेश्वर का धर्मी न्याय
@@ -127,14 +127,14 @@
 <verse eid="ROM 2:22"/><verse number="23" style="v" sid="ROM 2:23"/>तू जो व्यवस्था के विषय में घमण्ड करता है, क्या व्यवस्था न मानकर, परमेश्वर का अनादर करता है?
 <verse eid="ROM 2:23"/><verse number="24" style="v" sid="ROM 2:24"/>“क्योंकि तुम्हारे कारण अन्यजातियों में परमेश्वर का नाम अपमानित हो रहा है,” जैसा लिखा भी है। <char style="bdit" closed="true">(यशा. 52:5, यहे. 36:20) </char>
 <verse eid="ROM 2:24"/></para>
-  <para style="s">खतने का लाभ न होना
+  <para style="s" vid="ROM 2:24">खतने का लाभ न होना
 </para>
   <para style="p"><verse number="25" style="v" sid="ROM 2:25"/>यदि तू व्यवस्था पर चले, तो खतने से लाभ तो है, परन्तु यदि तू व्यवस्था को न माने, तो तेरा <char style="it" closed="true">खतना</char><note style="f" caller="+"> <char style="fr" closed="false">2:25 </char><char style="fq" closed="false">खतना: </char><char style="ft" closed="false">यह वह विशेष अनुष्ठान था जिसके द्वारा अब्राहम की वाचा के सम्बंध को मान्यता दी गई थी</char></note> बिन खतना की दशा ठहरा। <char style="bdit" closed="true">(यिर्म. 4:4) </char>
 <verse eid="ROM 2:25"/><verse number="26" style="v" sid="ROM 2:26"/>तो यदि खतनारहित मनुष्य व्यवस्था की विधियों को माना करे, तो क्या उसकी बिन खतना की दशा खतने के बराबर न गिनी जाएगी?
 <verse eid="ROM 2:26"/><verse number="27" style="v" sid="ROM 2:27"/>और जो मनुष्य शारीरिक रूप से बिन खतना रहा यदि वह व्यवस्था को पूरा करे, तो क्या तुझे जो लेख पाने और खतना किए जाने पर भी व्यवस्था को माना नहीं करता है, दोषी न ठहराएगा?
 <verse eid="ROM 2:27"/><verse number="28" style="v" sid="ROM 2:28"/>क्योंकि वह यहूदी नहीं जो केवल बाहरी रूप में यहूदी है; और न वह खतना है जो प्रगट में है और देह में है।
 <verse eid="ROM 2:28"/><verse number="29" style="v" sid="ROM 2:29"/>पर यहूदी वही है, जो आन्तरिक है; और खतना वही है, जो हृदय का और आत्मा में है; न कि लेख का; ऐसे की प्रशंसा मनुष्यों की ओर से नहीं, परन्तु परमेश्वर की ओर से होती है। <char style="bdit" closed="true">(फिलि. 3:3) </char>
-<verse eid="ROM 2:29"/><verse eid="ROM 2:29"/></para>
+<verse eid="ROM 2:29"/></para>
   <chapter eid="ROM 2"/>
   <chapter number="3" style="c" sid="ROM 3"/>
   <para style="s">परमेश्वर के न्याय की प्रतिरक्षा
@@ -144,35 +144,35 @@
 <verse eid="ROM 3:2"/><verse number="3" style="v" sid="ROM 3:3"/>यदि कुछ विश्वासघाती निकले भी तो क्या हुआ? क्या उनके विश्वासघाती होने से परमेश्वर की सच्चाई व्यर्थ ठहरेगी?
 <verse eid="ROM 3:3"/><verse number="4" style="v" sid="ROM 3:4"/>कदापि नहीं! वरन् परमेश्वर सच्चा और हर एक मनुष्य झूठा ठहरे, जैसा लिखा है,
 </para>
-  <para style="q">“जिससे तू अपनी बातों में धर्मी ठहरे
+  <para style="q" vid="ROM 3:4">“जिससे तू अपनी बातों में धर्मी ठहरे
 </para>
-  <para style="q">और न्याय करते समय तू जय पाए।” <char style="bdit" closed="true">(भज. 51:4, भज. 116:11) </char>
+  <para style="q" vid="ROM 3:4">और न्याय करते समय तू जय पाए।” <char style="bdit" closed="true">(भज. 51:4, भज. 116:11) </char>
 <verse eid="ROM 3:4"/></para>
   <para style="p"><verse number="5" style="v" sid="ROM 3:5"/>पर यदि हमारा अधर्म परमेश्वर की धार्मिकता ठहरा देता है, तो हम क्या कहें? क्या यह कि परमेश्वर जो क्रोध करता है अन्यायी है? (यह तो मैं मनुष्य की रीति पर कहता हूँ)।
 <verse eid="ROM 3:5"/><verse number="6" style="v" sid="ROM 3:6"/>कदापि नहीं! नहीं तो परमेश्वर कैसे जगत का न्याय करेगा?
 <verse eid="ROM 3:6"/><verse number="7" style="v" sid="ROM 3:7"/>यदि मेरे झूठ के कारण परमेश्वर की सच्चाई उसकी महिमा के लिये अधिक करके प्रगट हुई, तो फिर क्यों पापी के समान मैं दण्ड के योग्य ठहराया जाता हूँ?
 <verse eid="ROM 3:7"/><verse number="8" style="v" sid="ROM 3:8"/>“<char style="it" closed="true">हम क्यों बुराई न करें कि भलाई निकले</char><note style="f" caller="+"> <char style="fr" closed="false">3:8 </char><char style="fq" closed="false">हम क्यों बुराई न करें कि भलाई निकले: </char><char style="ft" closed="false">जबकि बुराई, परमेश्वर की महिमा को बढ़ावा देने के लिए हैं जितना सम्भव है हम उतना करें।</char></note>?” जैसा हम पर यही दोष लगाया भी जाता है, और कुछ कहते हैं कि इनका यही कहना है। परन्तु ऐसों का दोषी ठहराना ठीक है।
 <verse eid="ROM 3:8"/></para>
-  <para style="s">सब ने पाप किया
+  <para style="s" vid="ROM 3:8">सब ने पाप किया
 </para>
   <para style="p"><verse number="9" style="v" sid="ROM 3:9"/>तो फिर क्या हुआ? क्या हम उनसे अच्छे हैं? कभी नहीं; क्योंकि हम यहूदियों और यूनानियों दोनों पर यह दोष लगा चुके हैं कि वे सब के सब पाप के वश में हैं।
 <verse eid="ROM 3:9"/><verse number="10" style="v" sid="ROM 3:10"/>जैसा लिखा है:
 </para>
-  <para style="q">“कोई धर्मी नहीं, एक भी नहीं। <char style="bdit" closed="true">(सभो. 7:20) </char>
+  <para style="q" vid="ROM 3:10">“कोई धर्मी नहीं, एक भी नहीं। <char style="bdit" closed="true">(सभो. 7:20) </char>
 <verse eid="ROM 3:10"/></para>
   <para style="q"><verse number="11" style="v" sid="ROM 3:11"/>कोई समझदार नहीं;
 </para>
-  <para style="q">कोई परमेश्वर को खोजनेवाला नहीं।
+  <para style="q" vid="ROM 3:11">कोई परमेश्वर को खोजनेवाला नहीं।
 <verse eid="ROM 3:11"/></para>
   <para style="q"><verse number="12" style="v" sid="ROM 3:12"/>सब भटक गए हैं, सब के सब निकम्मे बन गए;
 </para>
-  <para style="q">कोई भलाई करनेवाला नहीं, एक भी नहीं। <char style="bdit" closed="true">(भज. 14:3, भज. 53:1) </char>
+  <para style="q" vid="ROM 3:12">कोई भलाई करनेवाला नहीं, एक भी नहीं। <char style="bdit" closed="true">(भज. 14:3, भज. 53:1) </char>
 <verse eid="ROM 3:12"/></para>
   <para style="q"><verse number="13" style="v" sid="ROM 3:13"/>उनका गला खुली हुई कब्र है:
 </para>
-  <para style="q">उन्होंने अपनी जीभों से छल किया है:
+  <para style="q" vid="ROM 3:13">उन्होंने अपनी जीभों से छल किया है:
 </para>
-  <para style="q">उनके होठों में साँपों का विष है। <char style="bdit" closed="true">(भज. 5:9, भज. 140:3) </char>
+  <para style="q" vid="ROM 3:13">उनके होठों में साँपों का विष है। <char style="bdit" closed="true">(भज. 5:9, भज. 140:3) </char>
 <verse eid="ROM 3:13"/></para>
   <para style="q"><verse number="14" style="v" sid="ROM 3:14"/>और उनका मुँह श्राप और कड़वाहट से भरा है। <char style="bdit" closed="true">(भज. 10:7) </char>
 <verse eid="ROM 3:14"/></para>
@@ -187,7 +187,7 @@
   <para style="p"><verse number="19" style="v" sid="ROM 3:19"/>हम जानते हैं, कि व्यवस्था जो कुछ कहती है उन्हीं से कहती है, जो व्यवस्था के अधीन हैं इसलिए कि हर एक मुँह बन्द किया जाए, और सारा संसार परमेश्वर के दण्ड के योग्य ठहरे।
 <verse eid="ROM 3:19"/><verse number="20" style="v" sid="ROM 3:20"/><char style="it" closed="true">क्योंकि व्यवस्था के कामों</char><note style="f" caller="+"> <char style="fr" closed="false">3:20 </char><char style="fq" closed="false">व्यवस्था के कामों: </char><char style="ft" closed="false">कामों के द्वारा या इस तरह के काम जो व्यवस्था की माँग है।</char></note> से कोई प्राणी उसके सामने धर्मी नहीं ठहरेगा, इसलिए कि व्यवस्था के द्वारा पाप की पहचान होती है। <char style="bdit" closed="true">(भज. 143:2) </char>
 <verse eid="ROM 3:20"/></para>
-  <para style="s">विश्वास के द्वारा परमेश्वर की धार्मिकता
+  <para style="s" vid="ROM 3:20">विश्वास के द्वारा परमेश्वर की धार्मिकता
 </para>
   <para style="p"><verse number="21" style="v" sid="ROM 3:21"/>पर अब बिना व्यवस्था परमेश्वर की धार्मिकता प्रगट हुई है, जिसकी गवाही व्यवस्था और भविष्यद्वक्ता देते हैं,
 <verse eid="ROM 3:21"/><verse number="22" style="v" sid="ROM 3:22"/>अर्थात् परमेश्वर की वह धार्मिकता, जो यीशु मसीह पर विश्वास करने से सब विश्वास करनेवालों के लिये है। क्योंकि कुछ भेद नहीं;
@@ -201,7 +201,7 @@
 <verse eid="ROM 3:28"/><verse number="29" style="v" sid="ROM 3:29"/>क्या परमेश्वर केवल यहूदियों का है? क्या अन्यजातियों का नहीं? हाँ, अन्यजातियों का भी है।
 <verse eid="ROM 3:29"/><verse number="30" style="v" sid="ROM 3:30"/>क्योंकि एक ही परमेश्वर है, जो खतनावालों को विश्वास से और खतनारहितों को भी विश्वास के द्वारा धर्मी ठहराएगा।
 <verse eid="ROM 3:30"/><verse number="31" style="v" sid="ROM 3:31"/><char style="it" closed="true">तो क्या हम व्यवस्था को विश्वास के द्वारा व्यर्थ ठहराते हैं</char><note style="f" caller="+"> <char style="fr" closed="false">3:31 </char><char style="fq" closed="false">तो क्या हम व्यवस्था को विश्वास के द्वारा व्यर्थ ठहराते हैं: </char><char style="ft" closed="false">तो क्या हम इसे व्यर्थ और बेकार समझते है; क्या हम इसके नैतिक दायित्व को नष्ट करते हैं।</char></note>? कदापि नहीं! वरन् व्यवस्था को स्थिर करते हैं।
-<verse eid="ROM 3:31"/><verse eid="ROM 3:31"/></para>
+<verse eid="ROM 3:31"/></para>
   <chapter eid="ROM 3"/>
   <chapter number="4" style="c" sid="ROM 4"/>
   <para style="s">अब्राहम विश्वास से धर्मी ठहरा
@@ -211,14 +211,14 @@
 <verse eid="ROM 4:2"/><verse number="3" style="v" sid="ROM 4:3"/>पवित्रशास्त्र क्या कहता है? यह कि “अब्राहम ने परमेश्वर पर विश्वास किया, और यह उसके लिये धार्मिकता गिना गया।”
 <verse eid="ROM 4:3"/><verse number="4" style="v" sid="ROM 4:4"/>काम करनेवाले की मजदूरी देना दान नहीं, परन्तु हक़ समझा जाता है।
 <verse eid="ROM 4:4"/></para>
-  <para style="s">अब्राहम खतने से पूर्व विश्वास से धर्मी ठहरा
+  <para style="s" vid="ROM 4:4">अब्राहम खतने से पूर्व विश्वास से धर्मी ठहरा
 </para>
   <para style="p"><verse number="5" style="v" sid="ROM 4:5"/>परन्तु जो काम नहीं करता वरन् भक्तिहीन के धर्मी ठहरानेवाले पर विश्वास करता है, उसका विश्वास उसके लिये धार्मिकता गिना जाता है।
 <verse eid="ROM 4:5"/><verse number="6" style="v" sid="ROM 4:6"/>जिसे परमेश्वर बिना कर्मों के धर्मी ठहराता है, उसे दाऊद भी धन्य कहता है:
 <verse eid="ROM 4:6"/></para>
   <para style="q"><verse number="7" style="v" sid="ROM 4:7"/>“धन्य वे हैं, जिनके अधर्म क्षमा हुए,
 </para>
-  <para style="q">और जिनके पाप ढांपे गए।
+  <para style="q" vid="ROM 4:7">और जिनके पाप ढांपे गए।
 <verse eid="ROM 4:7"/></para>
   <para style="q"><verse number="8" style="v" sid="ROM 4:8"/>धन्य है वह मनुष्य जिसे परमेश्वर पापी न ठहराए।” <char style="bdit" closed="true">(भज. 32:2) </char>
 <verse eid="ROM 4:8"/></para>
@@ -241,7 +241,7 @@
 <verse eid="ROM 4:22"/><verse number="23" style="v" sid="ROM 4:23"/>और यह वचन, “विश्वास उसके लिये धार्मिकता गिना गया,” <char style="it" closed="true">न केवल उसी के लिये लिखा गया</char><note style="f" caller="+"> <char style="fr" closed="false">4:23 </char><char style="fq" closed="false">न केवल उसी के लिये लिखा गया: </char><char style="ft" closed="false">इस असाधारण विश्वास का अभिलेख केवल उन्हीं के लिए नहीं बनाया गया था, लेकिन यह मार्ग दिखाने के लिए बनाया गया जिसमें मनुष्य परमेश्वर के द्वारा सम्मान और धर्मी के रूप में ठहराया जाए।</char></note>,
 <verse eid="ROM 4:23"/><verse number="24" style="v" sid="ROM 4:24"/>वरन् हमारे लिये भी जिनके लिये विश्वास धार्मिकता गिना जाएगा, अर्थात् हमारे लिये जो उस पर विश्वास करते हैं, जिसने हमारे प्रभु यीशु को मरे हुओं में से जिलाया।
 <verse eid="ROM 4:24"/><verse number="25" style="v" sid="ROM 4:25"/>वह हमारे अपराधों के लिये पकड़वाया गया, और हमारे धर्मी ठहरने के लिये जिलाया भी गया। <char style="bdit" closed="true">(यशा. 53:5, यशा. 53:12) </char>
-<verse eid="ROM 4:25"/><verse eid="ROM 4:25"/></para>
+<verse eid="ROM 4:25"/></para>
   <chapter eid="ROM 4"/>
   <chapter number="5" style="c" sid="ROM 5"/>
   <para style="s">परमेश्वर से मेल
@@ -259,7 +259,7 @@
 <verse eid="ROM 5:9"/><verse number="10" style="v" sid="ROM 5:10"/>क्योंकि बैरी होने की दशा में उसके पुत्र की मृत्यु के द्वारा हमारा मेल परमेश्वर के साथ हुआ, फिर मेल हो जाने पर उसके जीवन के कारण हम उद्धार क्यों न पाएँगे?
 <verse eid="ROM 5:10"/><verse number="11" style="v" sid="ROM 5:11"/>और केवल यही नहीं, परन्तु हम अपने प्रभु यीशु मसीह के द्वारा, जिसके द्वारा हमारा मेल हुआ है, परमेश्वर में आनन्दित होते हैं।
 <verse eid="ROM 5:11"/></para>
-  <para style="s">आदम में मृत्यु, मसीह में जीवन
+  <para style="s" vid="ROM 5:11">आदम में मृत्यु, मसीह में जीवन
 </para>
   <para style="p"><verse number="12" style="v" sid="ROM 5:12"/>इसलिए जैसा एक मनुष्य के द्वारा पाप जगत में आया, और पाप के द्वारा मृत्यु आई, और इस रीति से मृत्यु सब मनुष्यों में फैल गई, क्योंकि सब ने पाप किया। <char style="bdit" closed="true">(1 कुरि. 15:21,22) </char>
 <verse eid="ROM 5:12"/><verse number="13" style="v" sid="ROM 5:13"/>क्योंकि व्यवस्था के दिए जाने तक पाप जगत में तो था, परन्तु जहाँ व्यवस्था नहीं, वहाँ पाप गिना नहीं जाता।
@@ -273,7 +273,7 @@
 <verse eid="ROM 5:18"/><verse number="19" style="v" sid="ROM 5:19"/>क्योंकि जैसा एक मनुष्य के आज्ञा न मानने से बहुत लोग पापी ठहरे, वैसे ही एक मनुष्य के आज्ञा मानने से बहुत लोग धर्मी ठहरेंगे।
 <verse eid="ROM 5:19"/><verse number="20" style="v" sid="ROM 5:20"/><char style="it" closed="true">व्यवस्था</char><note style="f" caller="+"> <char style="fr" closed="false">5:20 </char><char style="fq" closed="false">व्यवस्था: </char><char style="ft" closed="false">यह शब्द यहाँ पर सभी नियम जो पुराने नियम में दिए गए थे, को दर्शाने के लिए इस्तेमाल किया गया है।</char></note> बीच में आ गई कि अपराध बहुत हो, परन्तु जहाँ पाप बहुत हुआ, वहाँ अनुग्रह उससे भी कहीं अधिक हुआ,
 <verse eid="ROM 5:20"/><verse number="21" style="v" sid="ROM 5:21"/>कि जैसा पाप ने मृत्यु फैलाते हुए राज्य किया, वैसा ही हमारे प्रभु यीशु मसीह के द्वारा अनुग्रह भी अनन्त जीवन के लिये धर्मी ठहराते हुए राज्य करे।
-<verse eid="ROM 5:21"/><verse eid="ROM 5:21"/></para>
+<verse eid="ROM 5:21"/></para>
   <chapter eid="ROM 5"/>
   <chapter number="6" style="c" sid="ROM 6"/>
   <para style="s">पाप के लिए मृत, परमेश्वर के लिए जीवित
@@ -295,7 +295,7 @@
 <verse eid="ROM 6:12"/><verse number="13" style="v" sid="ROM 6:13"/>और न अपने अंगों को अधर्म के हथियार होने के लिये पाप को सौंपो, पर अपने आपको मरे हुओं में से जी उठा हुआ जानकर परमेश्वर को सौंपो, और अपने अंगों को धार्मिकता के हथियार होने के लिये परमेश्वर को सौंपो।
 <verse eid="ROM 6:13"/><verse number="14" style="v" sid="ROM 6:14"/>तब तुम पर पाप की प्रभुता न होगी, क्योंकि तुम व्यवस्था के अधीन नहीं वरन् अनुग्रह के अधीन हो।
 <verse eid="ROM 6:14"/></para>
-  <para style="s">पाप के दासत्व से, परमेश्वर के दास
+  <para style="s" vid="ROM 6:14">पाप के दासत्व से, परमेश्वर के दास
 </para>
   <para style="p"><verse number="15" style="v" sid="ROM 6:15"/>तो क्या हुआ? क्या हम इसलिए पाप करें कि हम व्यवस्था के अधीन नहीं वरन् अनुग्रह के अधीन हैं? कदापि नहीं!
 <verse eid="ROM 6:15"/><verse number="16" style="v" sid="ROM 6:16"/>क्या तुम नहीं जानते कि जिसकी आज्ञा मानने के लिये तुम अपने आपको दासों के समान सौंप देते हो उसी के दास हो: चाहे पाप के, जिसका अन्त मृत्यु है, चाहे आज्ञा मानने के, जिसका अन्त धार्मिकता है?
@@ -308,7 +308,7 @@
 <verse eid="ROM 6:21"/></para>
   <para style="p"><verse number="22" style="v" sid="ROM 6:22"/>परन्तु अब पाप से स्वतंत्र होकर और परमेश्वर के दास बनकर तुम को फल मिला जिससे पवित्रता प्राप्त होती है, और उसका अन्त अनन्त जीवन है।
 <verse eid="ROM 6:22"/><verse number="23" style="v" sid="ROM 6:23"/>क्योंकि <char style="it" closed="true">पाप की मजदूरी</char><note style="f" caller="+"> <char style="fr" closed="false">6:23 </char><char style="fq" closed="false">पाप की मजदूरी: </char><char style="ft" closed="false">एक मनुष्य जो कमाता है या उसका हकदार है</char></note> तो मृत्यु है, परन्तु परमेश्वर का वरदान हमारे प्रभु मसीह यीशु में अनन्त जीवन है।
-<verse eid="ROM 6:23"/><verse eid="ROM 6:23"/></para>
+<verse eid="ROM 6:23"/></para>
   <chapter eid="ROM 6"/>
   <chapter number="7" style="c" sid="ROM 7"/>
   <para style="p"><verse number="1" style="v" sid="ROM 7:1"/>हे भाइयों, क्या तुम नहीं जानते (मैं व्यवस्था के जाननेवालों से कहता हूँ) कि जब तक मनुष्य जीवित रहता है, तब तक उस पर व्यवस्था की प्रभुता रहती है?
@@ -318,7 +318,7 @@
 <verse eid="ROM 7:4"/><verse number="5" style="v" sid="ROM 7:5"/>क्योंकि जब हम शारीरिक थे, तो पापों की अभिलाषाएँ जो व्यवस्था के द्वारा थीं, मृत्यु का फल उत्पन्न करने के लिये हमारे अंगों में काम करती थीं।
 <verse eid="ROM 7:5"/><verse number="6" style="v" sid="ROM 7:6"/>परन्तु जिसके बन्धन में हम थे उसके लिये मरकर, अब व्यवस्था से ऐसे छूट गए, कि लेख की पुरानी रीति पर नहीं, वरन् आत्मा की नई रीति पर सेवा करते हैं।
 <verse eid="ROM 7:6"/></para>
-  <para style="s">व्यवस्था और पाप
+  <para style="s" vid="ROM 7:6">व्यवस्था और पाप
 </para>
   <para style="p"><verse number="7" style="v" sid="ROM 7:7"/>तो हम क्या कहें? <char style="it" closed="true">क्या व्यवस्था पाप है</char><note style="f" caller="+"> <char style="fr" closed="false">7:7 </char><char style="fq" closed="false">क्या व्यवस्था पाप है: </char><char style="ft" closed="false">क्या पापमय इच्छा “व्यवस्था के द्वारा” थी, यह स्वाभाविक रूप से पूछा जाता था कि व्यवस्था स्वयं बुरी बात नहीं थी?</char></note>? कदापि नहीं! वरन् बिना व्यवस्था के मैं पाप को नहीं पहचानता व्यवस्था यदि न कहती, “लालच मत कर” तो मैं लालच को न जानता। <char style="bdit" closed="true">(रोम. 3:20) </char>
 <verse eid="ROM 7:7"/><verse number="8" style="v" sid="ROM 7:8"/>परन्तु पाप ने अवसर पाकर आज्ञा के द्वारा मुझ में सब प्रकार का लालच उत्पन्न किया, क्योंकि बिना व्यवस्था के पाप मुर्दा है।
@@ -328,7 +328,7 @@
 <verse eid="ROM 7:11"/></para>
   <para style="p"><verse number="12" style="v" sid="ROM 7:12"/>इसलिए व्यवस्था पवित्र है, और आज्ञा पवित्र, धर्मी, और अच्छी है।
 <verse eid="ROM 7:12"/></para>
-  <para style="s">पाप से बचाने में व्यवस्था असमर्थ
+  <para style="s" vid="ROM 7:12">पाप से बचाने में व्यवस्था असमर्थ
 </para>
   <para style="p"><verse number="13" style="v" sid="ROM 7:13"/>तो क्या वह जो अच्छी थी, मेरे लिये मृत्यु ठहरी? कदापि नहीं! परन्तु पाप उस अच्छी वस्तु के द्वारा मेरे लिये मृत्यु का उत्पन्न करनेवाला हुआ कि उसका पाप होना प्रगट हो, और आज्ञा के द्वारा पाप बहुत ही पापमय ठहरे।
 <verse eid="ROM 7:13"/><verse number="14" style="v" sid="ROM 7:14"/>क्योंकि हम जानते हैं कि व्यवस्था तो आत्मिक है, परन्तु मैं शारीरिक हूँ और पाप के हाथ बिका हुआ हूँ।
@@ -344,7 +344,7 @@
 <verse eid="ROM 7:22"/><verse number="23" style="v" sid="ROM 7:23"/>परन्तु मुझे अपने अंगों में दूसरे प्रकार की व्यवस्था दिखाई पड़ती है, जो मेरी बुद्धि की व्यवस्था से लड़ती है और मुझे पाप की व्यवस्था के बन्धन में डालती है जो मेरे अंगों में है।
 <verse eid="ROM 7:23"/><verse number="24" style="v" sid="ROM 7:24"/>मैं कैसा अभागा मनुष्य हूँ! मुझे इस मृत्यु की देह से <char style="it" closed="true">कौन छुड़ाएगा</char><note style="f" caller="+"> <char style="fr" closed="false">7:24 </char><char style="fq" closed="false">कौन छुड़ाएगा: </char><char style="ft" closed="false">मन की परिस्थिति गम्भीर पीड़ा में, और उसका विवेक स्वयं की कमजोरी में, और मदद की तलाश में देख रहे हैं।</char></note>?
 <verse eid="ROM 7:24"/><verse number="25" style="v" sid="ROM 7:25"/>हमारे प्रभु यीशु मसीह के द्वारा परमेश्वर का धन्यवाद हो। इसलिए मैं आप बुद्धि से तो परमेश्वर की व्यवस्था का, परन्तु शरीर से पाप की व्यवस्था की सेवा करता हूँ।
-<verse eid="ROM 7:25"/><verse eid="ROM 7:25"/></para>
+<verse eid="ROM 7:25"/></para>
   <chapter eid="ROM 7"/>
   <chapter number="8" style="c" sid="ROM 8"/>
   <para style="s">पवित्र आत्मा के द्वारा जीवन
@@ -362,7 +362,7 @@
 <verse eid="ROM 8:9"/><verse number="10" style="v" sid="ROM 8:10"/>यदि मसीह तुम में है, तो देह पाप के कारण मरी हुई है; परन्तु आत्मा धार्मिकता के कारण जीवित है।
 <verse eid="ROM 8:10"/><verse number="11" style="v" sid="ROM 8:11"/>और यदि उसी का आत्मा जिसने यीशु को मरे हुओं में से जिलाया तुम में बसा हुआ है; तो जिसने मसीह को मरे हुओं में से जिलाया, वह तुम्हारी मरनहार देहों को भी अपने आत्मा के द्वारा जो तुम में बसा हुआ है जिलाएगा।
 <verse eid="ROM 8:11"/></para>
-  <para style="s">आत्मा के द्वारा मसीह के वारिस
+  <para style="s" vid="ROM 8:11">आत्मा के द्वारा मसीह के वारिस
 </para>
   <para style="p"><verse number="12" style="v" sid="ROM 8:12"/>तो हे भाइयों, हम शरीर के कर्जदार नहीं, कि शरीर के अनुसार दिन काटें।
 <verse eid="ROM 8:12"/><verse number="13" style="v" sid="ROM 8:13"/>क्योंकि यदि तुम शरीर के अनुसार दिन काटोगे, तो मरोगे, यदि आत्मा से देह की क्रियाओं को मारोगे, तो जीवित रहोगे।
@@ -371,7 +371,7 @@
 <verse eid="ROM 8:15"/><verse number="16" style="v" sid="ROM 8:16"/>पवित्र आत्मा आप ही हमारी आत्मा के साथ गवाही देता है, कि हम परमेश्वर की सन्तान हैं।
 <verse eid="ROM 8:16"/><verse number="17" style="v" sid="ROM 8:17"/>और यदि सन्तान हैं, तो वारिस भी, वरन् परमेश्वर के वारिस और मसीह के संगी वारिस हैं, जब हम उसके साथ दुःख उठाए तो उसके साथ महिमा भी पाएँ।
 <verse eid="ROM 8:17"/></para>
-  <para style="s">कष्ट से महिमा तक
+  <para style="s" vid="ROM 8:17">कष्ट से महिमा तक
 </para>
   <para style="p"><verse number="18" style="v" sid="ROM 8:18"/>क्योंकि मैं समझता हूँ, कि इस समय के दुःख और क्लेश उस महिमा के सामने, जो हम पर प्रगट होनेवाली है, कुछ भी नहीं हैं।
 <verse eid="ROM 8:18"/><verse number="19" style="v" sid="ROM 8:19"/>क्योंकि सृष्टि बड़ी आशा भरी दृष्टि से परमेश्वर के पुत्रों के प्रगट होने की प्रतीक्षा कर रही है।
@@ -389,7 +389,7 @@
 <verse eid="ROM 8:28"/><verse number="29" style="v" sid="ROM 8:29"/>क्योंकि जिन्हें उसने पहले से जान लिया है उन्हें पहले से ठहराया भी है कि उसके पुत्र के स्वरूप में हों ताकि वह बहुत भाइयों में पहलौठा ठहरे।
 <verse eid="ROM 8:29"/><verse number="30" style="v" sid="ROM 8:30"/>फिर जिन्हें उसने पहले से ठहराया, उन्हें बुलाया भी, और जिन्हें बुलाया, उन्हें धर्मी भी ठहराया है, और जिन्हें धर्मी ठहराया, उन्हें महिमा भी दी है।
 <verse eid="ROM 8:30"/></para>
-  <para style="s">परमेश्वर का अनन्त प्रेम
+  <para style="s" vid="ROM 8:30">परमेश्वर का अनन्त प्रेम
 </para>
   <para style="p"><verse number="31" style="v" sid="ROM 8:31"/>तो हम इन बातों के विषय में क्या कहें? यदि परमेश्वर हमारी ओर है, तो हमारा विरोधी कौन हो सकता है? <char style="bdit" closed="true">(भज. 118:6) </char>
 <verse eid="ROM 8:31"/><verse number="32" style="v" sid="ROM 8:32"/>जिसने अपने निज पुत्र को भी न रख छोड़ा, परन्तु उसे हम सब के लिये दे दिया, वह उसके साथ हमें और सब कुछ क्यों न देगा?
@@ -400,7 +400,7 @@
 <verse eid="ROM 8:36"/><verse number="37" style="v" sid="ROM 8:37"/>परन्तु इन सब बातों में हम उसके द्वारा जिसने हम से प्रेम किया है, विजेता से भी बढ़कर हैं।
 <verse eid="ROM 8:37"/><verse number="38" style="v" sid="ROM 8:38"/>क्योंकि मैं निश्चय जानता हूँ, कि न मृत्यु, न जीवन, न स्वर्गदूत, न प्रधानताएँ, न वर्तमान, न भविष्य, न सामर्थ्य, न ऊँचाई,
 <verse eid="ROM 8:38"/><verse number="39" style="v" sid="ROM 8:39"/>न गहराई और न कोई और सृष्टि, हमें परमेश्वर के प्रेम से, जो हमारे प्रभु मसीह यीशु में है, अलग कर सकेगी।
-<verse eid="ROM 8:39"/><verse eid="ROM 8:39"/></para>
+<verse eid="ROM 8:39"/></para>
   <chapter eid="ROM 8"/>
   <chapter number="9" style="c" sid="ROM 9"/>
   <para style="s">परमेश्वर के चुने हुए लोग
@@ -411,7 +411,7 @@
 <verse eid="ROM 9:3"/><verse number="4" style="v" sid="ROM 9:4"/>वे इस्राएली हैं, लेपालकपन का हक़, महिमा, वाचाएँ, व्यवस्था का उपहार, परमेश्वर की उपासना, और प्रतिज्ञाएँ उन्हीं की हैं। <char style="bdit" closed="true">(भज. 147:19) </char>
 <verse eid="ROM 9:4"/><verse number="5" style="v" sid="ROM 9:5"/>पूर्वज भी उन्हीं के हैं, और मसीह भी शरीर के भाव से उन्हीं में से हुआ, जो सब के ऊपर परम परमेश्वर युगानुयुग धन्य है। आमीन।
 <verse eid="ROM 9:5"/></para>
-  <para style="s">इस्राएल का नकारना और परमेश्वर का उद्देश्य
+  <para style="s" vid="ROM 9:5">इस्राएल का नकारना और परमेश्वर का उद्देश्य
 </para>
   <para style="p"><verse number="6" style="v" sid="ROM 9:6"/>परन्तु यह नहीं, कि परमेश्वर का वचन टल गया, इसलिए कि जो इस्राएल के वंश हैं, वे सब इस्राएली नहीं;
 <verse eid="ROM 9:6"/><verse number="7" style="v" sid="ROM 9:7"/>और न अब्राहम के वंश होने के कारण सब उसकी सन्तान ठहरे, परन्तु (लिखा है) “इसहाक ही से तेरा वंश कहलाएगा।” <char style="bdit" closed="true">(इब्रा. 11:18) </char>
@@ -422,7 +422,7 @@
 <verse eid="ROM 9:11"/><verse number="12" style="v" sid="ROM 9:12"/>उसने कहा, “जेठा छोटे का दास होगा।” <char style="bdit" closed="true">(उत्प. 25:23) </char>
 <verse eid="ROM 9:12"/><verse number="13" style="v" sid="ROM 9:13"/>जैसा लिखा है, “मैंने याकूब से प्रेम किया, परन्तु एसाव को अप्रिय जाना।” <char style="bdit" closed="true">(मला. 1:2,3) </char>
 <verse eid="ROM 9:13"/></para>
-  <para style="s">इस्राएल का नकारना और परमेश्वर का न्याय
+  <para style="s" vid="ROM 9:13">इस्राएल का नकारना और परमेश्वर का न्याय
 </para>
   <para style="p"><verse number="14" style="v" sid="ROM 9:14"/>तो हम क्या कहें? क्या परमेश्वर के यहाँ अन्याय है? कदापि नहीं!
 <verse eid="ROM 9:14"/><verse number="15" style="v" sid="ROM 9:15"/>क्योंकि वह मूसा से कहता है, “मैं जिस किसी पर दया करना चाहूँ, उस पर दया करूँगा, और जिस किसी पर कृपा करना चाहूँ उसी पर कृपा करूँगा।” <char style="bdit" closed="true">(निर्ग. 33:19) </char>
@@ -438,35 +438,35 @@
 <verse eid="ROM 9:23"/><verse number="24" style="v" sid="ROM 9:24"/>अर्थात् हम पर जिन्हें उसने न केवल यहूदियों में से वरन् अन्यजातियों में से भी बुलाया। <char style="bdit" closed="true">(इफि. 3:6, रोम. 3:29) </char>
 <verse eid="ROM 9:24"/><verse number="25" style="v" sid="ROM 9:25"/>जैसा वह होशे की पुस्तक में भी कहता है,
 </para>
-  <para style="q">“जो मेरी प्रजा न थी, उन्हें मैं अपनी प्रजा कहूँगा,
+  <para style="q" vid="ROM 9:25">“जो मेरी प्रजा न थी, उन्हें मैं अपनी प्रजा कहूँगा,
 </para>
-  <para style="q">और जो प्रिया न थी, उसे प्रिया कहूँगा; <char style="bdit" closed="true">(होशे 2:23) </char>
+  <para style="q" vid="ROM 9:25">और जो प्रिया न थी, उसे प्रिया कहूँगा; <char style="bdit" closed="true">(होशे 2:23) </char>
 <verse eid="ROM 9:25"/></para>
   <para style="q"><verse number="26" style="v" sid="ROM 9:26"/>और ऐसा होगा कि जिस जगह में उनसे यह कहा गया था, कि तुम मेरी प्रजा नहीं हो,
 </para>
-  <para style="q">उसी जगह वे जीविते परमेश्वर की सन्तान कहलाएँगे।”
+  <para style="q" vid="ROM 9:26">उसी जगह वे जीविते परमेश्वर की सन्तान कहलाएँगे।”
 <verse eid="ROM 9:26"/></para>
   <para style="p"><verse number="27" style="v" sid="ROM 9:27"/>और यशायाह इस्राएल के विषय में पुकारकर कहता है, “चाहे इस्राएल की सन्तानों की गिनती समुद्र के रेत के बराबर हो, तो भी उनमें से थोड़े ही बचेंगे। <char style="bdit" closed="true">(यहे. 6:8) </char>
 <verse eid="ROM 9:27"/><verse number="28" style="v" sid="ROM 9:28"/>क्योंकि प्रभु अपना वचन पृथ्वी पर पूरा करके, धार्मिकता से शीघ्र उसे सिद्ध करेगा।”
 <verse eid="ROM 9:28"/><verse number="29" style="v" sid="ROM 9:29"/>जैसा यशायाह ने पहले भी कहा था,
 </para>
-  <para style="q">“यदि सेनाओं का प्रभु हमारे लिये कुछ वंश न छोड़ता,
+  <para style="q" vid="ROM 9:29">“यदि सेनाओं का प्रभु हमारे लिये कुछ वंश न छोड़ता,
 </para>
-  <para style="q">तो हम सदोम के समान हो जाते,
+  <para style="q" vid="ROM 9:29">तो हम सदोम के समान हो जाते,
 </para>
-  <para style="q">और गमोरा के सरीखे ठहरते।” <char style="bdit" closed="true">(यशा. 1:9) </char>
+  <para style="q" vid="ROM 9:29">और गमोरा के सरीखे ठहरते।” <char style="bdit" closed="true">(यशा. 1:9) </char>
 <verse eid="ROM 9:29"/></para>
-  <para style="s">इस्राएल की वर्तमान परिस्थिति
+  <para style="s" vid="ROM 9:29">इस्राएल की वर्तमान परिस्थिति
 </para>
   <para style="p"><verse number="30" style="v" sid="ROM 9:30"/>तो हम क्या कहें? यह कि अन्यजातियों ने जो धार्मिकता की खोज नहीं करते थे, धार्मिकता प्राप्त की अर्थात् उस धार्मिकता को जो विश्वास से है;
 <verse eid="ROM 9:30"/><verse number="31" style="v" sid="ROM 9:31"/>परन्तु इस्राएली; जो धार्मिकता की व्यवस्था की खोज करते हुए उस व्यवस्था तक नहीं पहुँचे।
 <verse eid="ROM 9:31"/><verse number="32" style="v" sid="ROM 9:32"/>किस लिये? इसलिए कि वे विश्वास से नहीं, परन्तु मानो कर्मों से उसकी खोज करते थे: उन्होंने उस ठोकर के पत्थर पर ठोकर खाई।
 <verse eid="ROM 9:32"/><verse number="33" style="v" sid="ROM 9:33"/>जैसा लिखा है,
 </para>
-  <para style="q">“देखो मैं सिय्योन में एक ठेस लगने का पत्थर, और ठोकर खाने की चट्टान रखता हूँ,
+  <para style="q" vid="ROM 9:33">“देखो मैं सिय्योन में एक ठेस लगने का पत्थर, और ठोकर खाने की चट्टान रखता हूँ,
 </para>
-  <para style="q">और जो उस पर विश्वास करेगा, वह लज्जित न होगा।” <char style="bdit" closed="true">(यशा. 28:16) </char>
-<verse eid="ROM 9:33"/><verse eid="ROM 9:33"/></para>
+  <para style="q" vid="ROM 9:33">और जो उस पर विश्वास करेगा, वह लज्जित न होगा।” <char style="bdit" closed="true">(यशा. 28:16) </char>
+<verse eid="ROM 9:33"/></para>
   <chapter eid="ROM 9"/>
   <chapter number="10" style="c" sid="ROM 10"/>
   <para style="s">इस्राएल को सुसमाचार की आवश्यकता
@@ -481,9 +481,9 @@
 <verse eid="ROM 10:6"/><verse number="7" style="v" sid="ROM 10:7"/>या “अधोलोक में कौन उतरेगा?” (अर्थात् मसीह को मरे हुओं में से जिलाकर ऊपर लाने के लिये!)
 <verse eid="ROM 10:7"/><verse number="8" style="v" sid="ROM 10:8"/>परन्तु क्या कहती है? यह, कि
 </para>
-  <para style="q">“वचन तेरे निकट है,
+  <para style="q" vid="ROM 10:8">“वचन तेरे निकट है,
 </para>
-  <para style="q">तेरे मुँह में और तेरे मन में है,” यह वही विश्वास का वचन है, जो हम प्रचार करते हैं।
+  <para style="q" vid="ROM 10:8">तेरे मुँह में और तेरे मन में है,” यह वही विश्वास का वचन है, जो हम प्रचार करते हैं।
 <verse eid="ROM 10:8"/></para>
   <para style="p"><verse number="9" style="v" sid="ROM 10:9"/>कि यदि तू अपने मुँह से यीशु को प्रभु जानकर अंगीकार करे और अपने मन से विश्वास करे, कि परमेश्वर ने उसे मरे हुओं में से जिलाया, तो तू निश्चय उद्धार पाएगा। <char style="bdit" closed="true">(प्रेरि. 16:31) </char>
 <verse eid="ROM 10:9"/><verse number="10" style="v" sid="ROM 10:10"/>क्योंकि धार्मिकता के लिये मन से विश्वास किया जाता है, और <char style="it" closed="true">उद्धार के लिये मुँह से अंगीकार</char><note style="f" caller="+"> <char style="fr" closed="false">10:10 </char><char style="fq" closed="false">उद्धार के लिये मुँह से अंगीकार: </char><char style="ft" closed="false">अंगीकार या स्वीकार उद्धार प्राप्त करने के रूप में किया जाता है।</char></note> किया जाता है।
@@ -491,7 +491,7 @@
 <verse eid="ROM 10:11"/><verse number="12" style="v" sid="ROM 10:12"/>यहूदियों और यूनानियों में कुछ भेद नहीं, इसलिए कि वह सब का प्रभु है; और अपने सब नाम लेनेवालों के लिये उदार है।
 <verse eid="ROM 10:12"/><verse number="13" style="v" sid="ROM 10:13"/>क्योंकि “जो कोई प्रभु का नाम लेगा, वह उद्धार पाएगा।” <char style="bdit" closed="true">(प्रेरि. 2:21, योए. 2:32) </char>
 <verse eid="ROM 10:13"/></para>
-  <para style="s">इस्राएल का सुसमाचार को नकारना
+  <para style="s" vid="ROM 10:13">इस्राएल का सुसमाचार को नकारना
 </para>
   <para style="p"><verse number="14" style="v" sid="ROM 10:14"/>फिर जिस पर उन्होंने विश्वास नहीं किया, वे उसका नाम क्यों लें? और जिसकी नहीं सुनी उस पर क्यों विश्वास करें? और प्रचारक बिना क्यों सुनें?
 <verse eid="ROM 10:14"/><verse number="15" style="v" sid="ROM 10:15"/>और यदि भेजे न जाएँ, तो क्यों प्रचार करें? जैसा लिखा है, “उनके पाँव क्या ही सुहावने हैं, जो अच्छी बातों का सुसमाचार सुनाते हैं!” <char style="bdit" closed="true">(यशा. 52:7, नहू. 1:15) </char>
@@ -500,26 +500,26 @@
 <verse eid="ROM 10:17"/></para>
   <para style="p"><verse number="18" style="v" sid="ROM 10:18"/>परन्तु मैं कहता हूँ, “क्या उन्होंने नहीं सुना?” सुना तो सही क्योंकि लिखा है,
 </para>
-  <para style="q">“उनके स्वर सारी पृथ्वी पर,
+  <para style="q" vid="ROM 10:18">“उनके स्वर सारी पृथ्वी पर,
 </para>
-  <para style="q">और उनके वचन जगत के छोर तक पहुँच गए हैं।” <char style="bdit" closed="true">(भज. 19:4) </char>
+  <para style="q" vid="ROM 10:18">और उनके वचन जगत के छोर तक पहुँच गए हैं।” <char style="bdit" closed="true">(भज. 19:4) </char>
 <verse eid="ROM 10:18"/></para>
   <para style="m"><verse number="19" style="v" sid="ROM 10:19"/>फिर मैं कहता हूँ। क्या इस्राएली नहीं जानते थे? पहले तो मूसा कहता है,
 </para>
-  <para style="q">“मैं उनके द्वारा जो जाति नहीं, तुम्हारे मन में जलन उपजाऊँगा,
+  <para style="q" vid="ROM 10:19">“मैं उनके द्वारा जो जाति नहीं, तुम्हारे मन में जलन उपजाऊँगा,
 </para>
-  <para style="q">मैं एक मूर्ख जाति के द्वारा तुम्हें रिस दिलाऊँगा।” <char style="bdit" closed="true">(व्यव. 32:21) </char>
+  <para style="q" vid="ROM 10:19">मैं एक मूर्ख जाति के द्वारा तुम्हें रिस दिलाऊँगा।” <char style="bdit" closed="true">(व्यव. 32:21) </char>
 <verse eid="ROM 10:19"/></para>
   <para style="m"><verse number="20" style="v" sid="ROM 10:20"/>फिर यशायाह बड़े साहस के साथ कहता है,
 </para>
-  <para style="q">“जो मुझे नहीं ढूँढ़ते थे, उन्होंने मुझे पा लिया;
+  <para style="q" vid="ROM 10:20">“जो मुझे नहीं ढूँढ़ते थे, उन्होंने मुझे पा लिया;
 </para>
-  <para style="q">और जो मुझे पूछते भी न थे,
+  <para style="q" vid="ROM 10:20">और जो मुझे पूछते भी न थे,
 </para>
-  <para style="q">उन पर मैं प्रगट हो गया।”
+  <para style="q" vid="ROM 10:20">उन पर मैं प्रगट हो गया।”
 <verse eid="ROM 10:20"/></para>
   <para style="m"><verse number="21" style="v" sid="ROM 10:21"/>परन्तु इस्राएल के विषय में वह यह कहता है “मैं सारे दिन अपने हाथ एक आज्ञा न माननेवाली और विवाद करनेवाली प्रजा की ओर पसारे रहा।” <char style="bdit" closed="true">(यशा. 65:1,2) </char>
-<verse eid="ROM 10:21"/><verse eid="ROM 10:21"/></para>
+<verse eid="ROM 10:21"/></para>
   <chapter eid="ROM 10"/>
   <chapter number="11" style="c" sid="ROM 11"/>
   <para style="s">इस्राएल पर परमेश्वर की दया
@@ -535,15 +535,15 @@
 <verse eid="ROM 11:7"/><verse number="8" style="v" sid="ROM 11:8"/>जैसा लिखा है, “परमेश्वर ने उन्हें <char style="it" closed="true">आज के दिन तक</char><note style="f" caller="+"> <char style="fr" closed="false">11:8 </char><char style="fq" closed="false">आज के दिन तक: </char><char style="ft" closed="false">यहूदियों का चरित्र जिस तरह से यशायाह के समय में था। उसी तरह से पौलुस के समय में भी था।</char></note> मंदता की आत्मा दे रखी है और ऐसी आँखें दी जो न देखें और ऐसे कान जो न सुनें।” <char style="bdit" closed="true">(व्यव. 29:4, यशा. 6:9,10, यशा. 29:10, यहे. 12:2) </char>
 <verse eid="ROM 11:8"/><verse number="9" style="v" sid="ROM 11:9"/>और दाऊद कहता है,
 </para>
-  <para style="q">“उनका भोजन उनके लिये जाल, और फंदा,
+  <para style="q" vid="ROM 11:9">“उनका भोजन उनके लिये जाल, और फंदा,
 </para>
-  <para style="q">और ठोकर, और दण्ड का कारण हो जाए।
+  <para style="q" vid="ROM 11:9">और ठोकर, और दण्ड का कारण हो जाए।
 <verse eid="ROM 11:9"/></para>
   <para style="q"><verse number="10" style="v" sid="ROM 11:10"/>उनकी आँखों पर अंधेरा छा जाए ताकि न देखें,
 </para>
-  <para style="q">और तू सदा उनकी पीठ को झुकाए रख।” <char style="bdit" closed="true">(भज. 69:23) </char>
+  <para style="q" vid="ROM 11:10">और तू सदा उनकी पीठ को झुकाए रख।” <char style="bdit" closed="true">(भज. 69:23) </char>
 <verse eid="ROM 11:10"/></para>
-  <para style="s">इस्राएल का नकारना अन्तिम नहीं
+  <para style="s" vid="ROM 11:10">इस्राएल का नकारना अन्तिम नहीं
 </para>
   <para style="p"><verse number="11" style="v" sid="ROM 11:11"/>तो मैं कहता हूँ क्या उन्होंने इसलिए ठोकर खाई, कि गिर पड़ें? कदापि नहीं परन्तु उनके गिरने के कारण अन्यजातियों को उद्धार मिला, कि उन्हें जलन हो। <char style="bdit" closed="true">(व्यव. 32:21) </char>
 <verse eid="ROM 11:11"/><verse number="12" style="v" sid="ROM 11:12"/>अब यदि उनका गिरना जगत के लिये धन और उनकी घटी अन्यजातियों के लिये सम्पत्ति का कारण हुआ, तो उनकी भरपूरी से कितना न होगा।
@@ -565,13 +565,13 @@
   <para style="p"><verse number="25" style="v" sid="ROM 11:25"/>हे भाइयों, कहीं ऐसा न हो, कि तुम अपने आपको बुद्धिमान समझ लो; इसलिए मैं नहीं चाहता कि तुम इस भेद से अनजान रहो, कि जब तक अन्यजातियाँ पूरी रीति से प्रवेश न कर लें, तब तक इस्राएल का एक भाग ऐसा ही कठोर रहेगा।
 <verse eid="ROM 11:25"/><verse number="26" style="v" sid="ROM 11:26"/>और इस रीति से सारा इस्राएल उद्धार पाएगा; जैसा लिखा है,
 </para>
-  <para style="q">“छुड़ानेवाला सिय्योन से आएगा,
+  <para style="q" vid="ROM 11:26">“छुड़ानेवाला सिय्योन से आएगा,
 </para>
-  <para style="q">और अभक्ति को याकूब से दूर करेगा। <char style="bdit" closed="true">(यशा. 59:20) </char>
+  <para style="q" vid="ROM 11:26">और अभक्ति को याकूब से दूर करेगा। <char style="bdit" closed="true">(यशा. 59:20) </char>
 <verse eid="ROM 11:26"/></para>
   <para style="q"><verse number="27" style="v" sid="ROM 11:27"/>और उनके साथ मेरी यही वाचा होगी,
 </para>
-  <para style="q">जबकि मैं उनके पापों को दूर कर दूँगा।” <char style="bdit" closed="true">(यशा. 27:9, यशा. 43:25) </char>
+  <para style="q" vid="ROM 11:27">जबकि मैं उनके पापों को दूर कर दूँगा।” <char style="bdit" closed="true">(यशा. 27:9, यशा. 43:25) </char>
 <verse eid="ROM 11:27"/></para>
   <para style="p"><verse number="28" style="v" sid="ROM 11:28"/>सुसमाचार के भाव से तो तुम्हारे लिए वे परमेश्वर के बैरी हैं, परन्तु चुन लिये जाने के भाव से पूर्वजों के कारण प्यारे हैं।
 <verse eid="ROM 11:28"/><verse number="29" style="v" sid="ROM 11:29"/>क्योंकि परमेश्वर अपने वरदानों से, और बुलाहट से कभी पीछे नहीं हटता।
@@ -583,14 +583,14 @@
 <verse eid="ROM 11:33"/></para>
   <para style="q"><verse number="34" style="v" sid="ROM 11:34"/>“प्रभु कि बुद्धि को किसने जाना? या
 </para>
-  <para style="q">उनका मंत्री कौन हुआ? <char style="bdit" closed="true">(अय्यू. 15:8, यिर्म. 23:18) </char>
+  <para style="q" vid="ROM 11:34">उनका मंत्री कौन हुआ? <char style="bdit" closed="true">(अय्यू. 15:8, यिर्म. 23:18) </char>
 <verse eid="ROM 11:34"/></para>
   <para style="q"><verse number="35" style="v" sid="ROM 11:35"/>या किसने पहले उसे कुछ दिया है
 </para>
-  <para style="q">जिसका बदला उसे दिया जाए?” <char style="bdit" closed="true">(अय्यू. 41:11) </char>
+  <para style="q" vid="ROM 11:35">जिसका बदला उसे दिया जाए?” <char style="bdit" closed="true">(अय्यू. 41:11) </char>
 <verse eid="ROM 11:35"/></para>
   <para style="p"><verse number="36" style="v" sid="ROM 11:36"/>क्योंकि उसकी ओर से, और उसी के द्वारा, और उसी के लिये सब कुछ है: उसकी महिमा युगानुयुग होती रहे। आमीन।
-<verse eid="ROM 11:36"/><verse eid="ROM 11:36"/></para>
+<verse eid="ROM 11:36"/></para>
   <chapter eid="ROM 11"/>
   <chapter number="12" style="c" sid="ROM 12"/>
   <para style="s">परमेश्वर को जीवित बलिदान
@@ -598,7 +598,7 @@
   <para style="p"><verse number="1" style="v" sid="ROM 12:1"/>इसलिए हे भाइयों, मैं तुम से परमेश्वर की दया स्मरण दिलाकर विनती करता हूँ, कि अपने शरीरों को जीवित, और पवित्र, और परमेश्वर को भावता हुआ बलिदान करके चढ़ाओ; यही तुम्हारी आत्मिक सेवा है।
 <verse eid="ROM 12:1"/><verse number="2" style="v" sid="ROM 12:2"/>और <char style="it" closed="true">इस संसार के सदृश्य न बनो</char><note style="f" caller="+"> <char style="fr" closed="false">12:2 </char><char style="fq" closed="false">इस संसार के सदृश्य न बनो: </char><char style="ft" closed="false">“सदृश्य” शब्द का ठीक अर्थ यह हैं, दूसरों की शैली, चाल-ढाल, या उपस्थिति को पहन लेने का प्रतीक हैं।</char></note>; परन्तु तुम्हारी बुद्धि के नये हो जाने से तुम्हारा चाल-चलन भी बदलता जाए, जिससे तुम परमेश्वर की भली, और भावती, और सिद्ध इच्छा अनुभव से मालूम करते रहो।
 <verse eid="ROM 12:2"/></para>
-  <para style="s">आत्मिक वरदानों से परमेश्वर की सेवा
+  <para style="s" vid="ROM 12:2">आत्मिक वरदानों से परमेश्वर की सेवा
 </para>
   <para style="p"><verse number="3" style="v" sid="ROM 12:3"/>क्योंकि मैं उस अनुग्रह के कारण जो मुझ को मिला है, तुम में से हर एक से कहता हूँ, कि जैसा समझना चाहिए, उससे बढ़कर कोई भी अपने आपको न समझे; पर जैसा परमेश्वर ने हर एक को परिमाण के अनुसार बाँट दिया है, वैसा ही सुबुद्धि के साथ अपने को समझे।
 <verse eid="ROM 12:3"/><verse number="4" style="v" sid="ROM 12:4"/>क्योंकि जैसे हमारी एक देह में बहुत से अंग हैं, और सब अंगों का एक ही जैसा काम नहीं;
@@ -607,7 +607,7 @@
 <verse eid="ROM 12:6"/><verse number="7" style="v" sid="ROM 12:7"/>यदि सेवा करने का दान मिला हो, तो सेवा में लगा रहे, यदि कोई सिखानेवाला हो, तो सिखाने में लगा रहे;
 <verse eid="ROM 12:7"/><verse number="8" style="v" sid="ROM 12:8"/>जो उपदेशक हो, वह उपदेश देने में लगा रहे; दान देनेवाला उदारता से दे, जो अगुआई करे, वह उत्साह से करे, जो दया करे, वह हर्ष से करे।
 <verse eid="ROM 12:8"/></para>
-  <para style="s">मसीही व्यवहार
+  <para style="s" vid="ROM 12:8">मसीही व्यवहार
 </para>
   <para style="p"><verse number="9" style="v" sid="ROM 12:9"/>प्रेम निष्कपट हो; बुराई से घृणा करो; भलाई में लगे रहो। <char style="bdit" closed="true">(आमो. 5:15) </char>
 <verse eid="ROM 12:9"/><verse number="10" style="v" sid="ROM 12:10"/><char style="it" closed="true">भाईचारे के प्रेम</char><note style="f" caller="+"> <char style="fr" closed="false">12:10 </char><char style="fq" closed="false">भाईचारे के प्रेम: </char><char style="ft" closed="false">यह शब्द भाइयों के बीच रहने के स्नेह को दर्शाता है।</char></note> से एक दूसरे पर स्नेह रखो; परस्पर आदर करने में एक दूसरे से बढ़ चलो।
@@ -624,12 +624,12 @@
 <verse eid="ROM 12:19"/></para>
   <para style="q"><verse number="20" style="v" sid="ROM 12:20"/>परन्तु “यदि तेरा बैरी भूखा हो तो उसे खाना खिला,
 </para>
-  <para style="q">यदि प्यासा हो, तो उसे पानी पिला;
+  <para style="q" vid="ROM 12:20">यदि प्यासा हो, तो उसे पानी पिला;
 </para>
-  <para style="q">क्योंकि ऐसा करने से तू उसके सिर पर आग के अंगारों का ढेर लगाएगा।” <char style="bdit" closed="true">(नीति. 25:21,22) </char>
+  <para style="q" vid="ROM 12:20">क्योंकि ऐसा करने से तू उसके सिर पर आग के अंगारों का ढेर लगाएगा।” <char style="bdit" closed="true">(नीति. 25:21,22) </char>
 <verse eid="ROM 12:20"/></para>
   <para style="p"><verse number="21" style="v" sid="ROM 12:21"/>बुराई से न हारो परन्तु भलाई से बुराई को जीत लो।
-<verse eid="ROM 12:21"/><verse eid="ROM 12:21"/></para>
+<verse eid="ROM 12:21"/></para>
   <chapter eid="ROM 12"/>
   <chapter number="13" style="c" sid="ROM 13"/>
   <para style="s">शासन के अधीन
@@ -642,19 +642,19 @@
 <verse eid="ROM 13:5"/><verse number="6" style="v" sid="ROM 13:6"/>इसलिए कर भी दो, क्योंकि शासन करनेवाले परमेश्वर के सेवक हैं, और सदा इसी काम में लगे रहते हैं।
 <verse eid="ROM 13:6"/><verse number="7" style="v" sid="ROM 13:7"/>इसलिए हर एक का हक़ चुकाया करो; जिसे कर चाहिए, उसे कर दो; जिसे चुंगी चाहिए, उसे चुंगी दो; जिससे डरना चाहिए, उससे डरो; जिसका आदर करना चाहिए उसका आदर करो।
 <verse eid="ROM 13:7"/></para>
-  <para style="s">पड़ोसी से प्रेम
+  <para style="s" vid="ROM 13:7">पड़ोसी से प्रेम
 </para>
   <para style="p"><verse number="8" style="v" sid="ROM 13:8"/>आपस के प्रेम को छोड़ और किसी बात में किसी के कर्जदार न हो; क्योंकि जो दूसरे से प्रेम रखता है, उसी ने व्यवस्था पूरी की है।
 <verse eid="ROM 13:8"/><verse number="9" style="v" sid="ROM 13:9"/>क्योंकि यह कि “व्यभिचार न करना, हत्या न करना, चोरी न करना, लालच न करना,” और इनको छोड़ और कोई भी आज्ञा हो तो सब का सारांश इस बात में पाया जाता है, “अपने पड़ोसी से अपने समान प्रेम रख।” <char style="bdit" closed="true">(निर्ग. 20:13-16, लैव्य. 19:18) </char>
 <verse eid="ROM 13:9"/><verse number="10" style="v" sid="ROM 13:10"/>प्रेम पड़ोसी की कुछ बुराई नहीं करता, इसलिए प्रेम रखना व्यवस्था को पूरा करना है।
 <verse eid="ROM 13:10"/></para>
-  <para style="s">मसीह को पहन लेना
+  <para style="s" vid="ROM 13:10">मसीह को पहन लेना
 </para>
   <para style="p"><verse number="11" style="v" sid="ROM 13:11"/>और समय को पहचानकर ऐसा ही करो, इसलिए कि अब तुम्हारे लिये नींद से जाग उठने की घड़ी आ पहुँची है; क्योंकि जिस समय हमने विश्वास किया था, उस समय की तुलना से अब हमारा उद्धार निकट है।
 <verse eid="ROM 13:11"/><verse number="12" style="v" sid="ROM 13:12"/><char style="it" closed="true">रात</char><note style="f" caller="+"> <char style="fr" closed="false">13:12 </char><char style="fq" closed="false">रात: </char><char style="ft" closed="false">यह “नज़रअंदाज़” और “अपराध” को दर्शाता हैं और यह शब्द “अंधकार” का पर्यायवाची हैं।</char></note> बहुत बीत गई है, और दिन निकलने पर है; इसलिए हम अंधकार के कामों को तजकर ज्योति के हथियार बाँध लें।
 <verse eid="ROM 13:12"/><verse number="13" style="v" sid="ROM 13:13"/>जैसे दिन में, वैसे ही हमें उचित रूप से चलना चाहिए; न कि लीलाक्रीड़ा, और पियक्कड़पन, न व्यभिचार, और लुचपन में, और न झगड़े और ईर्ष्या में।
 <verse eid="ROM 13:13"/><verse number="14" style="v" sid="ROM 13:14"/>वरन् <char style="it" closed="true">प्रभु यीशु मसीह को पहन लो</char><note style="f" caller="+"> <char style="fr" closed="false">13:14 </char><char style="fq" closed="false">प्रभु यीशु मसीह को पहन लो: </char><char style="ft" closed="false">मतलब एक आदर्श और मार्गदर्शक के रूप में, उनके उदाहरण का अनुसरण करने के लिए, उनके उपदेशों का पालन करने के लिए, उनके जैसा बनने के लिए उन्हें पकड़ लो।</char></note>, और शरीर की अभिलाषाओं को पूरा करने का उपाय न करो।
-<verse eid="ROM 13:14"/><verse eid="ROM 13:14"/></para>
+<verse eid="ROM 13:14"/></para>
   <chapter eid="ROM 13"/>
   <chapter number="14" style="c" sid="ROM 14"/>
   <para style="s">स्वतंत्रता का नियम
@@ -673,14 +673,14 @@
   <para style="p"><verse number="10" style="v" sid="ROM 14:10"/>तू अपने भाई पर क्यों दोष लगाता है? या तू फिर क्यों अपने भाई को तुच्छ जानता है? हम सब के सब परमेश्वर के न्याय सिंहासन के सामने खड़े होंगे।
 <verse eid="ROM 14:10"/><verse number="11" style="v" sid="ROM 14:11"/>क्योंकि लिखा है,
 </para>
-  <para style="q">“प्रभु कहता है, मेरे जीवन की सौगन्ध कि हर एक घुटना मेरे सामने टिकेगा,
+  <para style="q" vid="ROM 14:11">“प्रभु कहता है, मेरे जीवन की सौगन्ध कि हर एक घुटना मेरे सामने टिकेगा,
 </para>
-  <para style="q">और हर एक जीभ परमेश्वर को अंगीकार करेगी।” <char style="bdit" closed="true">(यशा. 45:23, यशा. 49:18) </char>
+  <para style="q" vid="ROM 14:11">और हर एक जीभ परमेश्वर को अंगीकार करेगी।” <char style="bdit" closed="true">(यशा. 45:23, यशा. 49:18) </char>
 <verse eid="ROM 14:11"/></para>
   <para style="p"><verse number="12" style="v" sid="ROM 14:12"/>तो फिर, हम में से हर एक परमेश्वर को अपना-अपना लेखा देगा।
 <verse eid="ROM 14:12"/><verse number="13" style="v" sid="ROM 14:13"/>इसलिए आगे को हम एक दूसरे पर दोष न लगाएँ पर तुम यही ठान लो कि कोई अपने भाई के सामने ठेस या ठोकर खाने का कारण न रखे।
 <verse eid="ROM 14:13"/></para>
-  <para style="s">प्रेम का नियम
+  <para style="s" vid="ROM 14:13">प्रेम का नियम
 </para>
   <para style="p"><verse number="14" style="v" sid="ROM 14:14"/>मैं जानता हूँ, और प्रभु यीशु से मुझे निश्चय हुआ है, कि कोई वस्तु अपने आप से अशुद्ध नहीं, परन्तु जो उसको अशुद्ध समझता है, उसके लिये अशुद्ध है।
 <verse eid="ROM 14:14"/><verse number="15" style="v" sid="ROM 14:15"/>यदि तेरा भाई तेरे भोजन के कारण उदास होता है, तो फिर तू प्रेम की रीति से नहीं चलता; जिसके लिये मसीह मरा उसको तू अपने भोजन के द्वारा नाश न कर।
@@ -692,7 +692,7 @@
 <verse eid="ROM 14:20"/><verse number="21" style="v" sid="ROM 14:21"/>भला तो यह है, कि तू न माँस खाए, और न दाखरस पीए, न और कुछ ऐसा करे, जिससे तेरा भाई ठोकर खाए।
 <verse eid="ROM 14:21"/><verse number="22" style="v" sid="ROM 14:22"/>तेरा जो विश्वास हो, उसे <char style="it" closed="true">परमेश्वर के सामने अपने ही मन में रख</char><note style="f" caller="+"> <char style="fr" closed="false">14:22 </char><char style="fq" closed="false">परमेश्वर के सामने अपने ही मन में रख: </char><char style="ft" closed="false">दूसरों पर अपने विश्वास या विचार निकाला मत करो।</char></note>। धन्य है वह, जो उस बात में, जिसे वह ठीक समझता है, अपने आपको दोषी नहीं ठहराता।
 <verse eid="ROM 14:22"/><verse number="23" style="v" sid="ROM 14:23"/>परन्तु जो सन्देह करके खाता है, वह दण्ड के योग्य ठहर चुका, क्योंकि वह विश्वास से नहीं खाता, और जो कुछ विश्वास से नहीं, वह पाप है।
-<verse eid="ROM 14:23"/><verse eid="ROM 14:23"/></para>
+<verse eid="ROM 14:23"/></para>
   <chapter eid="ROM 14"/>
   <chapter number="15" style="c" sid="ROM 15"/>
   <para style="s">दूसरों का बोझ उठाना
@@ -704,34 +704,34 @@
 <verse eid="ROM 15:4"/><verse number="5" style="v" sid="ROM 15:5"/>धीरज, और प्रोत्साहन का दाता परमेश्वर तुम्हें यह वरदान दे, कि मसीह यीशु के अनुसार आपस में एक मन रहो।
 <verse eid="ROM 15:5"/><verse number="6" style="v" sid="ROM 15:6"/>ताकि तुम <char style="it" closed="true">एक मन</char><note style="f" caller="+"> <char style="fr" closed="false">15:6 </char><char style="fq" closed="false">एक मन: </char><char style="ft" closed="false">इसका अर्थ है मिलकर, एक उद्देश्य के साथ, बिना विवाद के रहो।</char></note> और एक स्वर होकर हमारे प्रभु यीशु मसीह के पिता परमेश्वर की स्तुति करो।
 <verse eid="ROM 15:6"/></para>
-  <para style="s">एकजुट होकर परमेश्वर की महिमा
+  <para style="s" vid="ROM 15:6">एकजुट होकर परमेश्वर की महिमा
 </para>
   <para style="p"><verse number="7" style="v" sid="ROM 15:7"/>इसलिए, जैसा मसीह ने भी परमेश्वर की महिमा के लिये तुम्हें ग्रहण किया है, वैसे ही तुम भी एक दूसरे को ग्रहण करो।
 <verse eid="ROM 15:7"/><verse number="8" style="v" sid="ROM 15:8"/>मैं कहता हूँ, कि जो प्रतिज्ञाएँ पूर्वजों को दी गई थीं, उन्हें दृढ़ करने के लिये मसीह, परमेश्वर की सच्चाई का प्रमाण देने के लिये खतना किए हुए लोगों का सेवक बना। <char style="bdit" closed="true">(मत्ती 15:24) </char>
 <verse eid="ROM 15:8"/><verse number="9" style="v" sid="ROM 15:9"/>और अन्यजाति भी दया के कारण परमेश्वर की स्तुति करो, जैसा लिखा है,
 </para>
-  <para style="q">“इसलिए मैं जाति-जाति में तेरी स्तुति करूँगा,
+  <para style="q" vid="ROM 15:9">“इसलिए मैं जाति-जाति में तेरी स्तुति करूँगा,
 </para>
-  <para style="q">और तेरे नाम के भजन गाऊँगा।” <char style="bdit" closed="true">(2 शमू. 22:50, भज. 18:49) </char>
+  <para style="q" vid="ROM 15:9">और तेरे नाम के भजन गाऊँगा।” <char style="bdit" closed="true">(2 शमू. 22:50, भज. 18:49) </char>
 <verse eid="ROM 15:9"/><verse number="10" style="v" sid="ROM 15:10"/>फिर कहा है,
 </para>
-  <para style="q">“हे जाति-जाति के सब लोगों, उसकी प्रजा के साथ आनन्द करो।”
+  <para style="q" vid="ROM 15:10">“हे जाति-जाति के सब लोगों, उसकी प्रजा के साथ आनन्द करो।”
 <verse eid="ROM 15:10"/><verse number="11" style="v" sid="ROM 15:11"/>और फिर,
 </para>
-  <para style="q">“हे जाति-जाति के सब लोगों, प्रभु की स्तुति करो;
+  <para style="q" vid="ROM 15:11">“हे जाति-जाति के सब लोगों, प्रभु की स्तुति करो;
 </para>
-  <para style="q">और हे राज्य-राज्य के सब लोगों; उसकी स्तुति करो।” <char style="bdit" closed="true">(भज. 117:1) </char>
+  <para style="q" vid="ROM 15:11">और हे राज्य-राज्य के सब लोगों; उसकी स्तुति करो।” <char style="bdit" closed="true">(भज. 117:1) </char>
 <verse eid="ROM 15:11"/><verse number="12" style="v" sid="ROM 15:12"/>और फिर यशायाह कहता है,
 </para>
-  <para style="q">“<char style="it" closed="true">यिशै की एक जड़</char><note style="f" caller="+"> <char style="fr" closed="false">15:12 </char><char style="fq" closed="false">यिशै की एक जड़: </char><char style="ft" closed="false">जब एक पेड़ सूख और गिर जाता है तब भी उसमें “जड़” बनी रहती है जो फिर से उसमें जीवन ला सकती हैं, प्रभु यीशु भी इसी प्रकार से “जड़ और दाऊद का वंश” कहलाता है</char></note> प्रगट होगी,
+  <para style="q" vid="ROM 15:12">“<char style="it" closed="true">यिशै की एक जड़</char><note style="f" caller="+"> <char style="fr" closed="false">15:12 </char><char style="fq" closed="false">यिशै की एक जड़: </char><char style="ft" closed="false">जब एक पेड़ सूख और गिर जाता है तब भी उसमें “जड़” बनी रहती है जो फिर से उसमें जीवन ला सकती हैं, प्रभु यीशु भी इसी प्रकार से “जड़ और दाऊद का वंश” कहलाता है</char></note> प्रगट होगी,
 </para>
-  <para style="q">और अन्यजातियों का अधिपति होने के लिये एक उठेगा,
+  <para style="q" vid="ROM 15:12">और अन्यजातियों का अधिपति होने के लिये एक उठेगा,
 </para>
-  <para style="q">उस पर अन्यजातियाँ आशा रखेंगी।” <char style="bdit" closed="true">(यशा. 11:11) </char>
+  <para style="q" vid="ROM 15:12">उस पर अन्यजातियाँ आशा रखेंगी।” <char style="bdit" closed="true">(यशा. 11:11) </char>
 <verse eid="ROM 15:12"/></para>
   <para style="p"><verse number="13" style="v" sid="ROM 15:13"/>परमेश्वर जो आशा का दाता है तुम्हें विश्वास करने में सब प्रकार के आनन्द और शान्ति से परिपूर्ण करे, कि पवित्र आत्मा की सामर्थ्य से तुम्हारी आशा बढ़ती जाए।
 <verse eid="ROM 15:13"/></para>
-  <para style="s">यरूशलेम से इल्लुरिकुम
+  <para style="s" vid="ROM 15:13">यरूशलेम से इल्लुरिकुम
 </para>
   <para style="p"><verse number="14" style="v" sid="ROM 15:14"/>हे मेरे भाइयों; मैं आप भी तुम्हारे विषय में निश्चय जानता हूँ, कि तुम भी आप ही भलाई से भरे और ईश्वरीय ज्ञान से भरपूर हो और एक दूसरे को समझा सकते हो।
 <verse eid="ROM 15:14"/><verse number="15" style="v" sid="ROM 15:15"/>तो भी मैंने कहीं-कहीं याद दिलाने के लिये तुम्हें जो बहुत साहस करके लिखा, यह उस अनुग्रह के कारण हुआ, जो परमेश्वर ने मुझे दिया है।
@@ -742,11 +742,11 @@
 <verse eid="ROM 15:19"/><verse number="20" style="v" sid="ROM 15:20"/>पर मेरे मन की उमंग यह है, कि जहाँ-जहाँ मसीह का नाम नहीं लिया गया, वहीं सुसमाचार सुनाऊँ; ऐसा न हो, कि दूसरे की नींव पर घर बनाऊँ।
 <verse eid="ROM 15:20"/><verse number="21" style="v" sid="ROM 15:21"/>परन्तु जैसा लिखा है, वैसा ही हो,
 </para>
-  <para style="q">“जिन्हें उसका सुसमाचार नहीं पहुँचा, वे ही देखेंगे
+  <para style="q" vid="ROM 15:21">“जिन्हें उसका सुसमाचार नहीं पहुँचा, वे ही देखेंगे
 </para>
-  <para style="q">और जिन्होंने नहीं सुना वे ही समझेंगे।” <char style="bdit" closed="true">(यशा. 52:15) </char>
+  <para style="q" vid="ROM 15:21">और जिन्होंने नहीं सुना वे ही समझेंगे।” <char style="bdit" closed="true">(यशा. 52:15) </char>
 <verse eid="ROM 15:21"/></para>
-  <para style="s">रोम को जाने की योजना
+  <para style="s" vid="ROM 15:21">रोम को जाने की योजना
 </para>
   <para style="p"><verse number="22" style="v" sid="ROM 15:22"/>इसलिए मैं तुम्हारे पास आने से बार बार रोका गया।
 <verse eid="ROM 15:22"/><verse number="23" style="v" sid="ROM 15:23"/>परन्तु अब इन देशों में मेरे कार्य के लिए जगह नहीं रही, और बहुत वर्षों से मुझे तुम्हारे पास आने की लालसा है।
@@ -761,7 +761,7 @@
 <verse eid="ROM 15:30"/><verse number="31" style="v" sid="ROM 15:31"/>कि मैं यहूदिया के अविश्वासियों से बचा रहूँ, और मेरी वह सेवा जो यरूशलेम के लिये है, पवित्र लोगों को स्वीकार्य हो।
 <verse eid="ROM 15:31"/><verse number="32" style="v" sid="ROM 15:32"/>और मैं परमेश्वर की इच्छा से तुम्हारे पास आनन्द के साथ आकर तुम्हारे साथ विश्राम पाऊँ।
 <verse eid="ROM 15:32"/><verse number="33" style="v" sid="ROM 15:33"/>शान्ति का परमेश्वर तुम सब के साथ रहे। आमीन।
-<verse eid="ROM 15:33"/><verse eid="ROM 15:33"/></para>
+<verse eid="ROM 15:33"/></para>
   <chapter eid="ROM 15"/>
   <chapter number="16" style="c" sid="ROM 16"/>
   <para style="s">बहन फीबे को अभिवादन
@@ -769,7 +769,7 @@
   <para style="p"><verse number="1" style="v" sid="ROM 16:1"/>मैं तुम से फीबे के लिए, जो हमारी बहन और किंख्रिया की कलीसिया की सेविका है, विनती करता हूँ।
 <verse eid="ROM 16:1"/><verse number="2" style="v" sid="ROM 16:2"/>कि तुम जैसा कि पवित्र लोगों को चाहिए, उसे प्रभु में ग्रहण करो; और जिस किसी बात में उसको तुम से प्रयोजन हो, उसकी सहायता करो; क्योंकि वह भी बहुतों की वरन् मेरी भी उपकारिणी हुई है।
 <verse eid="ROM 16:2"/></para>
-  <para style="s">रोम के संतों को अभिवादन
+  <para style="s" vid="ROM 16:2">रोम के संतों को अभिवादन
 </para>
   <para style="p"><verse number="3" style="v" sid="ROM 16:3"/><char style="it" closed="true">प्रिस्का</char><note style="f" caller="+"> <char style="fr" closed="false">16:3 </char><char style="fq" closed="false">प्रिस्का: </char><char style="ft" closed="false">प्रिस्का अक्विला की पत्नी थी।</char></note> और अक्विला को जो यीशु में मेरे सहकर्मी हैं, नमस्कार।
 <verse eid="ROM 16:3"/><verse number="4" style="v" sid="ROM 16:4"/>उन्होंने मेरे प्राण के लिये अपना ही सिर दे रखा था और केवल मैं ही नहीं, वरन् अन्यजातियों की सारी कलीसियाएँ भी उनका धन्यवाद करती हैं।
@@ -783,21 +783,21 @@
 <verse eid="ROM 16:11"/><verse number="12" style="v" sid="ROM 16:12"/><char style="it" closed="true">त्रूफैना और त्रूफोसा</char><note style="f" caller="+"> <char style="fr" closed="false">16:12 </char><char style="fq" closed="false">त्रूफैना और त्रूफोसा: </char><char style="ft" closed="false">सम्भवतः ये दो पवित्र महिलाएँ थी, जिन्होंने स्त्री डीकन की भूमिका निभाई थी।</char></note> को जो प्रभु में परिश्रम करती हैं, नमस्कार। प्रिय पिरसिस को जिसने प्रभु में बहुत परिश्रम किया, नमस्कार।
 <verse eid="ROM 16:12"/><verse number="13" style="v" sid="ROM 16:13"/>रूफुस को जो प्रभु में
 </para>
-  <para style="p">चुना हुआ है, और उसकी माता को जो मेरी भी है, दोनों को नमस्कार।
+  <para style="p" vid="ROM 16:13">चुना हुआ है, और उसकी माता को जो मेरी भी है, दोनों को नमस्कार।
 <verse eid="ROM 16:13"/><verse number="14" style="v" sid="ROM 16:14"/>असुंक्रितुस और फिलगोन और हिर्मेस, पत्रुबास, हर्मास और उनके साथ के भाइयों को नमस्कार।
 <verse eid="ROM 16:14"/><verse number="15" style="v" sid="ROM 16:15"/>फिलुलुगुस और यूलिया और नेर्युस और उसकी बहन, और उलुम्पास और उनके साथ के सब पवित्र लोगों को नमस्कार।
 <verse eid="ROM 16:15"/><verse number="16" style="v" sid="ROM 16:16"/>आपस में पवित्र चुम्बन से नमस्कार करो: तुम को मसीह की सारी कलीसियाओं की ओर से नमस्कार।
 <verse eid="ROM 16:16"/></para>
-  <para style="s">विभाजनकारी व्यक्तियों का त्याग
+  <para style="s" vid="ROM 16:16">विभाजनकारी व्यक्तियों का त्याग
 </para>
   <para style="p"><verse number="17" style="v" sid="ROM 16:17"/>अब हे भाइयों, मैं तुम से विनती करता हूँ, कि जो लोग उस शिक्षा के विपरीत जो तुम ने पाई है, फूट डालने, और ठोकर खिलाने का कारण होते हैं, उनसे सावधान रहो; और उनसे दूर रहो।
 <verse eid="ROM 16:17"/><verse number="18" style="v" sid="ROM 16:18"/>क्योंकि ऐसे लोग हमारे प्रभु मसीह की नहीं, परन्तु अपने पेट की सेवा करते है; और चिकनी चुपड़ी बातों से सीधे सादे मन के लोगों को बहका देते हैं।
 <verse eid="ROM 16:18"/><verse number="19" style="v" sid="ROM 16:19"/>तुम्हारे आज्ञा मानने की चर्चा सब लोगों में फैल गई है; इसलिए मैं तुम्हारे विषय में आनन्द करता हूँ; परन्तु मैं यह चाहता हूँ, कि तुम भलाई के लिये बुद्धिमान, परन्तु बुराई के लिये भोले बने रहो।
 <verse eid="ROM 16:19"/><verse number="20" style="v" sid="ROM 16:20"/><char style="it" closed="true">शान्ति का परमेश्वर</char><note style="f" caller="+"> <char style="fr" closed="false">16:20 </char><char style="fq" closed="false">शान्ति का परमेश्वर: </char><char style="ft" closed="false">परमेश्वर जो शान्ति को बढ़ावा देता है; (रोम 15:33) </char></note> शैतान को तुम्हारे पाँवों के नीचे शीघ्र कुचल देगा।
 </para>
-  <para style="p">हमारे प्रभु यीशु मसीह का अनुग्रह तुम पर होता रहे। <char style="bdit" closed="true">(उत्प. 3:15) </char>
+  <para style="p" vid="ROM 16:20">हमारे प्रभु यीशु मसीह का अनुग्रह तुम पर होता रहे। <char style="bdit" closed="true">(उत्प. 3:15) </char>
 <verse eid="ROM 16:20"/></para>
-  <para style="s">पौलुस के मित्रों से अभिवादन
+  <para style="s" vid="ROM 16:20">पौलुस के मित्रों से अभिवादन
 </para>
   <para style="p"><verse number="21" style="v" sid="ROM 16:21"/>तीमुथियुस मेरे सहकर्मी का, और लूकियुस और यासोन और सोसिपत्रुस मेरे कुटुम्बियों का, तुम को नमस्कार।
 <verse eid="ROM 16:21"/><verse number="22" style="v" sid="ROM 16:22"/>मुझ पत्री के लिखनेवाले तिरतियुस का प्रभु में तुम को नमस्कार।
@@ -805,7 +805,7 @@
 <verse eid="ROM 16:23"/></para>
   <para style="p"><verse number="24" style="v" sid="ROM 16:24"/>हमारे प्रभु यीशु मसीह का अनुग्रह तुम पर होता रहे। आमीन।
 <verse eid="ROM 16:24"/></para>
-  <para style="s">आशीर्वाद
+  <para style="s" vid="ROM 16:24">आशीर्वाद
 </para>
   <para style="p"><verse number="25" style="v" sid="ROM 16:25"/>अब जो तुम को मेरे सुसमाचार अर्थात् यीशु मसीह के विषय के प्रचार के अनुसार स्थिर कर सकता है, उस <char style="it" closed="true">भेद</char><note style="f" caller="+"> <char style="fr" closed="false">16:25 </char><char style="fq" closed="false">भेद: </char><char style="ft" closed="false">“भेद” शब्द का सही अर्थ वह जो “छिपा हुआ” या “गुप्त” हैं, और इस तरह से शिक्षाओं के लिए लागू किया जाता है जो पहले से ज्ञात नहीं था।</char></note> के प्रकाश के अनुसार जो सनातन से छिपा रहा।
 <verse eid="ROM 16:25"/><verse number="26" style="v" sid="ROM 16:26"/>परन्तु अब प्रगट होकर सनातन परमेश्वर की आज्ञा से भविष्यद्वक्ताओं की पुस्तकों के द्वारा सब जातियों को बताया गया है, कि वे विश्वास से आज्ञा माननेवाले हो जाएँ।

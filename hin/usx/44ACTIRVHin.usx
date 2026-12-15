@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="ACT" style="id"/>
   <para style="ide">UTF-8
 </para>
@@ -53,7 +53,7 @@
 <verse eid="ACT 1:1"/><verse number="2" style="v" sid="ACT 1:2"/>उस दिन तक जब वह उन प्रेरितों को जिन्हें उसने चुना था, पवित्र आत्मा के द्वारा आज्ञा देकर ऊपर उठाया न गया,
 <verse eid="ACT 1:2"/><verse number="3" style="v" sid="ACT 1:3"/>और यीशु के दुःख उठाने के बाद बहुत से पक्के प्रमाणों से अपने आपको उन्हें जीवित दिखाया, और चालीस दिन तक वह प्रेरितों को दिखाई देता रहा, और परमेश्वर के राज्य की बातें करता रहा।
 <verse eid="ACT 1:3"/></para>
-  <para style="s">पवित्र आत्मा की प्रतिज्ञा
+  <para style="s" vid="ACT 1:3">पवित्र आत्मा की प्रतिज्ञा
 </para>
   <para style="p"><verse number="4" style="v" sid="ACT 1:4"/>और चेलों से मिलकर उन्हें आज्ञा दी, <char style="wj" closed="true">“यरूशलेम को न छोड़ो, परन्तु पिता की उस प्रतिज्ञा के पूरे होने की प्रतीक्षा करते रहो, जिसकी चर्चा तुम मुझसे सुन चुके हो।</char> <char style="bdit" closed="true">(लूका 24:49) </char>
 <verse eid="ACT 1:4"/><verse number="5" style="v" sid="ACT 1:5"/><char style="wj" closed="true">क्योंकि यूहन्ना ने तो पानी में बपतिस्मा दिया है परन्तु थोड़े दिनों के बाद तुम पवित्र आत्मा से बपतिस्मा पाओगे।”</char> <char style="bdit" closed="true">(मत्ती 3:11) </char>
@@ -62,19 +62,19 @@
 <verse eid="ACT 1:6"/><verse number="7" style="v" sid="ACT 1:7"/>उसने उनसे कहा, <char style="wj" closed="true">“उन समयों या कालों को जानना, जिनको पिता ने अपने ही अधिकार में रखा है, तुम्हारा काम नहीं।</char>
 <verse eid="ACT 1:7"/><verse number="8" style="v" sid="ACT 1:8"/><char style="wj" closed="true">परन्तु जब पवित्र आत्मा तुम पर आएगा तब</char> <char style="it" closed="true"><char style="wj" closed="true">तुम सामर्थ्य पाओगे<note style="f" caller="+"> <char style="fr" closed="false">1:8 </char><char style="fq" closed="false">तुम सामर्थ्य पाओगे: </char><char style="ft" closed="false">“सामर्थ्य” शब्द यहाँ पर मदद या सहायता को संदर्भित करता है जो पवित्र आत्मा देगा</char></note></char></char><char style="wj" closed="true">; और यरूशलेम और सारे यहूदिया और सामरिया में, और पृथ्वी की छोर तक मेरे गवाह होंगे।”</char>
 <verse eid="ACT 1:8"/></para>
-  <para style="s">यीशु का स्वर्गारोहण
+  <para style="s" vid="ACT 1:8">यीशु का स्वर्गारोहण
 </para>
   <para style="p"><verse number="9" style="v" sid="ACT 1:9"/>यह कहकर वह उनके देखते-देखते ऊपर उठा लिया गया, और बादल ने उसे उनकी आँखों से छिपा लिया। <char style="bdit" closed="true">(भज. 47:5) </char>
 <verse eid="ACT 1:9"/><verse number="10" style="v" sid="ACT 1:10"/>और उसके जाते समय जब वे आकाश की ओर ताक रहे थे, तब देखो, दो पुरुष श्वेत वस्त्र पहने हुए उनके पास आ खड़े हुए।
 <verse eid="ACT 1:10"/><verse number="11" style="v" sid="ACT 1:11"/>और कहने लगे, “हे गलीली पुरुषों, तुम क्यों खड़े स्वर्ग की ओर देख रहे हो? यही यीशु, जो तुम्हारे पास से स्वर्ग पर उठा लिया गया है, जिस रीति से तुम ने उसे स्वर्ग को जाते देखा है उसी रीति से वह फिर आएगा।” <char style="bdit" closed="true">(1 थिस्स. 4:16) </char>
 <verse eid="ACT 1:11"/></para>
-  <para style="s">सामूहिक प्रार्थना
+  <para style="s" vid="ACT 1:11">सामूहिक प्रार्थना
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 1:12"/>तब वे जैतून नामक पहाड़ से जो यरूशलेम के निकट एक सब्त के दिन की दूरी पर है, यरूशलेम को लौटे।
 <verse eid="ACT 1:12"/><verse number="13" style="v" sid="ACT 1:13"/>और जब वहाँ पहुँचे तो वे उस अटारी पर गए, जहाँ पतरस, यूहन्ना, याकूब, अन्द्रियास, फिलिप्पुस, थोमा, बरतुल्मै, मत्ती, हलफईस का पुत्र याकूब, शमौन जेलोतेस और याकूब का पुत्र यहूदा रहते थे।
 <verse eid="ACT 1:13"/><verse number="14" style="v" sid="ACT 1:14"/>ये सब कई स्त्रियों और यीशु की माता मरियम और उसके भाइयों के साथ <char style="it" closed="true">एक चित्त होकर</char><note style="f" caller="+"> <char style="fr" closed="false">1:14 </char><char style="fq" closed="false">चित्त होकर: </char><char style="ft" closed="false">एक मन के साथ।</char></note> प्रार्थना में लगे रहे।
 <verse eid="ACT 1:14"/></para>
-  <para style="s">एक नये प्रेरित का चुनाव
+  <para style="s" vid="ACT 1:14">एक नये प्रेरित का चुनाव
 </para>
   <para style="p"><verse number="15" style="v" sid="ACT 1:15"/>और <char style="it" closed="true">उन्हीं दिनों में</char><note style="f" caller="+"> <char style="fr" closed="false">1:15 </char><char style="fq" closed="false">उन्हीं दिनों में: </char><char style="ft" closed="false">यीशु के उठाएँ जाने और पिन्तेकुस्त के दिनों में से बीच का कोई एक दिन है।</char></note> पतरस भाइयों के बीच में जो एक सौ बीस व्यक्ति के लगभग इकट्ठे थे, खड़ा होकर कहने लगा।
 <verse eid="ACT 1:15"/><verse number="16" style="v" sid="ACT 1:16"/>“हे भाइयों, अवश्य था कि पवित्रशास्त्र का वह लेख पूरा हो, जो पवित्र आत्मा ने दाऊद के मुख से यहूदा के विषय में जो यीशु के पकड़ने वालों का अगुआ था, पहले से कहा था। <char style="bdit" closed="true">(भज. 41:9) </char>
@@ -83,11 +83,11 @@
 <verse eid="ACT 1:18"/><verse number="19" style="v" sid="ACT 1:19"/>और इस बात को यरूशलेम के सब रहनेवाले जान गए, यहाँ तक कि उस खेत का नाम उनकी भाषा में ‘हकलदमा’ अर्थात् ‘लहू का खेत’ पड़ गया।)
 <verse eid="ACT 1:19"/><verse number="20" style="v" sid="ACT 1:20"/>क्योंकि भजन संहिता में लिखा है,
 </para>
-  <para style="q">‘उसका घर उजड़ जाए,
+  <para style="q" vid="ACT 1:20">‘उसका घर उजड़ जाए,
 </para>
-  <para style="q">और उसमें कोई न बसे’
+  <para style="q" vid="ACT 1:20">और उसमें कोई न बसे’
 </para>
-  <para style="q">और ‘उसका पद कोई दूसरा ले ले।’ <char style="bdit" closed="true">(भज. 69:25, भज. 109:8) </char>
+  <para style="q" vid="ACT 1:20">और ‘उसका पद कोई दूसरा ले ले।’ <char style="bdit" closed="true">(भज. 69:25, भज. 109:8) </char>
 <verse eid="ACT 1:20"/></para>
   <para style="p"><verse number="21" style="v" sid="ACT 1:21"/>इसलिए जितने दिन तक प्रभु यीशु हमारे साथ आता-जाता रहा, अर्थात् यूहन्ना के बपतिस्मा से लेकर उसके हमारे पास से उठाए जाने तक, जो लोग बराबर हमारे साथ रहे,
 <verse eid="ACT 1:21"/><verse number="22" style="v" sid="ACT 1:22"/>उचित है कि उनमें से एक व्यक्ति हमारे साथ उसके जी उठने का गवाह हो जाए।
@@ -95,7 +95,7 @@
 <verse eid="ACT 1:23"/><verse number="24" style="v" sid="ACT 1:24"/>और यह कहकर प्रार्थना की, “हे प्रभु, तू जो सब के मन को जानता है, यह प्रगट कर कि इन दोनों में से तूने किसको चुना है,
 <verse eid="ACT 1:24"/><verse number="25" style="v" sid="ACT 1:25"/>कि वह इस सेवकाई और प्रेरिताई का पद ले, जिसे यहूदा छोड़कर अपने स्थान को गया।”
 <verse eid="ACT 1:25"/><verse number="26" style="v" sid="ACT 1:26"/>तब उन्होंने उनके बारे में चिट्ठियाँ डाली, और चिट्ठी मत्तियाह के नाम पर निकली, अतः वह उन ग्यारह प्रेरितों के साथ गिना गया।
-<verse eid="ACT 1:26"/><verse eid="ACT 1:26"/></para>
+<verse eid="ACT 1:26"/></para>
   <chapter eid="ACT 1"/>
   <chapter number="2" style="c" sid="ACT 2"/>
   <para style="s">पवित्र आत्मा का आगमन
@@ -115,7 +115,7 @@
 <verse eid="ACT 2:11"/><verse number="12" style="v" sid="ACT 2:12"/>और वे सब चकित हुए, और घबराकर एक दूसरे से कहने लगे, “यह क्या हो रहा है?”
 <verse eid="ACT 2:12"/><verse number="13" style="v" sid="ACT 2:13"/>परन्तु दूसरों ने उपहास करके कहा, “वे तो नई मदिरा के नशे में हैं।”
 <verse eid="ACT 2:13"/></para>
-  <para style="s">पिन्तेकुस्त के दिन पतरस का भाषण
+  <para style="s" vid="ACT 2:13">पिन्तेकुस्त के दिन पतरस का भाषण
 </para>
   <para style="p"><verse number="14" style="v" sid="ACT 2:14"/>पतरस उन ग्यारह के साथ खड़ा हुआ और ऊँचे शब्द से कहने लगा, “हे यहूदियों, और हे यरूशलेम के सब रहनेवालों, यह जान लो और कान लगाकर मेरी बातें सुनो।
 <verse eid="ACT 2:14"/><verse number="15" style="v" sid="ACT 2:15"/>जैसा तुम समझ रहे हो, ये नशे में नहीं हैं, क्योंकि अभी तो तीसरा पहर ही दिन चढ़ा है।
@@ -123,29 +123,29 @@
 <verse eid="ACT 2:16"/></para>
   <para style="q"><verse number="17" style="v" sid="ACT 2:17"/>‘परमेश्वर कहता है, कि अन्त के दिनों में ऐसा होगा, कि
 </para>
-  <para style="q">मैं अपना आत्मा सब मनुष्यों पर उण्डेलूँगा और
+  <para style="q" vid="ACT 2:17">मैं अपना आत्मा सब मनुष्यों पर उण्डेलूँगा और
 </para>
-  <para style="q">तुम्हारे बेटे और तुम्हारी बेटियाँ भविष्यद्वाणी करेंगी,
+  <para style="q" vid="ACT 2:17">तुम्हारे बेटे और तुम्हारी बेटियाँ भविष्यद्वाणी करेंगी,
 </para>
-  <para style="q">और तुम्हारे जवान दर्शन देखेंगे,
+  <para style="q" vid="ACT 2:17">और तुम्हारे जवान दर्शन देखेंगे,
 </para>
-  <para style="q">और तुम्हारे वृद्ध पुरुष स्वप्न देखेंगे।
+  <para style="q" vid="ACT 2:17">और तुम्हारे वृद्ध पुरुष स्वप्न देखेंगे।
 <verse eid="ACT 2:17"/></para>
   <para style="q"><verse number="18" style="v" sid="ACT 2:18"/>वरन् मैं अपने दासों और अपनी दासियों पर भी उन दिनों
 </para>
-  <para style="q">में अपनी आत्मा उण्डेलूँगा, और वे भविष्यद्वाणी करेंगे।
+  <para style="q" vid="ACT 2:18">में अपनी आत्मा उण्डेलूँगा, और वे भविष्यद्वाणी करेंगे।
 <verse eid="ACT 2:18"/></para>
   <para style="q"><verse number="19" style="v" sid="ACT 2:19"/>और मैं ऊपर आकाश में <char style="it" closed="true">अद्भुत काम</char><note style="f" caller="+"> <char style="fr" closed="false">2:19 </char><char style="fq" closed="false">अद्भुत काम: </char><char style="ft" closed="false">मैं परमेश्वर द्वारा निष्पादित चिन्ह या चमत्कार दूँगा।</char></note>,
 </para>
-  <para style="q">और नीचे धरती पर चिन्ह, अर्थात्
+  <para style="q" vid="ACT 2:19">और नीचे धरती पर चिन्ह, अर्थात्
 </para>
-  <para style="q">लहू, और आग और धुएँ का बादल दिखाऊँगा।
+  <para style="q" vid="ACT 2:19">लहू, और आग और धुएँ का बादल दिखाऊँगा।
 <verse eid="ACT 2:19"/></para>
   <para style="q"><verse number="20" style="v" sid="ACT 2:20"/><char style="it" closed="true">प्रभु के महान और तेजस्वी दिन</char><note style="f" caller="+"> <char style="fr" closed="false">2:20 </char><char style="fq" closed="false">प्रभु के महान और तेजस्वी दिन: </char><char style="ft" closed="false">उन दिनों में अन्य दिनों की तुलना से परमेश्वर असाधारण रूप से अधिक प्रभावशाली और सामर्थ्य के साथ प्रकट होगा।</char></note> के आने से पहले
 </para>
-  <para style="q">सूर्य अंधेरा
+  <para style="q" vid="ACT 2:20">सूर्य अंधेरा
 </para>
-  <para style="q">और चाँद लहू सा हो जाएगा।
+  <para style="q" vid="ACT 2:20">और चाँद लहू सा हो जाएगा।
 <verse eid="ACT 2:20"/></para>
   <para style="q"><verse number="21" style="v" sid="ACT 2:21"/>और जो कोई प्रभु का नाम लेगा, वही उद्धार पाएगा।’ <char style="bdit" closed="true">(योए. 2:28-32) </char>
 <verse eid="ACT 2:21"/></para>
@@ -154,33 +154,33 @@
 <verse eid="ACT 2:23"/><verse number="24" style="v" sid="ACT 2:24"/>परन्तु उसी को परमेश्वर ने मृत्यु के बन्धनों से छुड़ाकर जिलाया: क्योंकि यह अनहोना था कि वह उसके वश में रहता। <char style="bdit" closed="true">(2 शमू. 22:6, भज. 18:4, भज. 116:3) </char>
 <verse eid="ACT 2:24"/><verse number="25" style="v" sid="ACT 2:25"/>क्योंकि दाऊद उसके विषय में कहता है,
 </para>
-  <para style="q">‘मैं प्रभु को सर्वदा अपने सामने देखता रहा
+  <para style="q" vid="ACT 2:25">‘मैं प्रभु को सर्वदा अपने सामने देखता रहा
 </para>
-  <para style="q">क्योंकि वह मेरी दाहिनी ओर है, ताकि मैं डिग न जाऊँ।
+  <para style="q" vid="ACT 2:25">क्योंकि वह मेरी दाहिनी ओर है, ताकि मैं डिग न जाऊँ।
 <verse eid="ACT 2:25"/></para>
   <para style="q"><verse number="26" style="v" sid="ACT 2:26"/>इसी कारण मेरा मन आनन्दित हुआ, और मेरी जीभ मगन हुई;
 </para>
-  <para style="q">वरन् मेरा शरीर भी आशा में बना रहेगा।
+  <para style="q" vid="ACT 2:26">वरन् मेरा शरीर भी आशा में बना रहेगा।
 <verse eid="ACT 2:26"/></para>
   <para style="q"><verse number="27" style="v" sid="ACT 2:27"/>क्योंकि तू मेरे प्राणों को अधोलोक में न छोड़ेगा;
 </para>
-  <para style="q">और न अपने पवित्र जन को सड़ने देगा!
+  <para style="q" vid="ACT 2:27">और न अपने पवित्र जन को सड़ने देगा!
 <verse eid="ACT 2:27"/></para>
   <para style="q"><verse number="28" style="v" sid="ACT 2:28"/>तूने मुझे जीवन का मार्ग बताया है;
 </para>
-  <para style="q">तू मुझे अपने दर्शन के द्वारा आनन्द से भर देगा।’ <char style="bdit" closed="true">(भज. 16:8-11) </char>
+  <para style="q" vid="ACT 2:28">तू मुझे अपने दर्शन के द्वारा आनन्द से भर देगा।’ <char style="bdit" closed="true">(भज. 16:8-11) </char>
 <verse eid="ACT 2:28"/></para>
   <para style="p"><verse number="29" style="v" sid="ACT 2:29"/>“हे भाइयों, मैं उस कुलपति दाऊद के विषय में तुम से साहस के साथ कह सकता हूँ कि वह तो मर गया और गाड़ा भी गया और उसकी कब्र आज तक हमारे यहाँ वर्तमान है। <char style="bdit" closed="true">(1 राजा. 2:10) </char>
 <verse eid="ACT 2:29"/><verse number="30" style="v" sid="ACT 2:30"/>वह भविष्यद्वक्ता था, वह जानता था कि परमेश्वर ने उससे शपथ खाई है, मैं तेरे वंश में से एक व्यक्ति को तेरे सिंहासन पर बैठाऊँगा। <char style="bdit" closed="true">(2 शमू. 7:12,13, भज. 132:11) </char>
 <verse eid="ACT 2:30"/><verse number="31" style="v" sid="ACT 2:31"/>उसने होनेवाली बात को पहले ही से देखकर मसीह के जी उठने के विषय में भविष्यद्वाणी की,
 </para>
-  <para style="q">कि न तो उसका प्राण अधोलोक में छोड़ा गया, और न उसकी देह सड़ने पाई। <char style="bdit" closed="true">(भज. 16:10) </char>
+  <para style="q" vid="ACT 2:31">कि न तो उसका प्राण अधोलोक में छोड़ा गया, और न उसकी देह सड़ने पाई। <char style="bdit" closed="true">(भज. 16:10) </char>
 <verse eid="ACT 2:31"/></para>
   <para style="p"><verse number="32" style="v" sid="ACT 2:32"/>“इसी यीशु को परमेश्वर ने जिलाया, जिसके हम सब गवाह हैं।
 <verse eid="ACT 2:32"/><verse number="33" style="v" sid="ACT 2:33"/>इस प्रकार परमेश्वर के दाहिने हाथ से सर्वोच्च पद पाकर, और पिता से वह पवित्र आत्मा प्राप्त करके जिसकी प्रतिज्ञा की गई थी, उसने यह उण्डेल दिया है जो तुम देखते और सुनते हो।
 <verse eid="ACT 2:33"/><verse number="34" style="v" sid="ACT 2:34"/>क्योंकि दाऊद तो स्वर्ग पर नहीं चढ़ा; परन्तु वह स्वयं कहता है,
 </para>
-  <para style="q">‘प्रभु ने मेरे प्रभु से कहा; मेरे दाहिने बैठ,
+  <para style="q" vid="ACT 2:34">‘प्रभु ने मेरे प्रभु से कहा; मेरे दाहिने बैठ,
 <verse eid="ACT 2:34"/></para>
   <para style="q"><verse number="35" style="v" sid="ACT 2:35"/>जब तक कि मैं तेरे बैरियों को तेरे पाँवों तले की चौकी न कर दूँ।’” <char style="bdit" closed="true">(भज. 110:1) </char>
 <verse eid="ACT 2:35"/></para>
@@ -192,7 +192,7 @@
 <verse eid="ACT 2:39"/><verse number="40" style="v" sid="ACT 2:40"/>उसने बहुत और बातों से भी गवाही दे देकर समझाया कि अपने आपको इस टेढ़ी जाति से बचाओ। <char style="bdit" closed="true">(व्यव. 32:5, भज. 78:8) </char>
 <verse eid="ACT 2:40"/><verse number="41" style="v" sid="ACT 2:41"/>अतः जिन्होंने उसका वचन ग्रहण किया उन्होंने बपतिस्मा लिया; और उसी दिन तीन हजार मनुष्यों के लगभग उनमें मिल गए।
 <verse eid="ACT 2:41"/></para>
-  <para style="s">विश्वासियों का साझा जीवन
+  <para style="s" vid="ACT 2:41">विश्वासियों का साझा जीवन
 </para>
   <para style="p"><verse number="42" style="v" sid="ACT 2:42"/>और वे प्रेरितों से शिक्षा पाने, और संगति रखने में और रोटी तोड़ने में और प्रार्थना करने में लौलीन रहे।
 <verse eid="ACT 2:42"/><verse number="43" style="v" sid="ACT 2:43"/>और सब लोगों पर भय छा गया, और बहुत से अद्भुत काम और चिन्ह प्रेरितों के द्वारा प्रगट होते थे।
@@ -200,7 +200,7 @@
 <verse eid="ACT 2:44"/><verse number="45" style="v" sid="ACT 2:45"/>और वे अपनी-अपनी सम्पत्ति और सामान बेच-बेचकर जैसी जिसकी आवश्यकता होती थी बाँट दिया करते थे।
 <verse eid="ACT 2:45"/><verse number="46" style="v" sid="ACT 2:46"/>और वे प्रतिदिन एक मन होकर मन्दिर में इकट्ठे होते थे, और घर-घर रोटी तोड़ते हुए आनन्द और मन की सिधाई से भोजन किया करते थे।
 <verse eid="ACT 2:46"/><verse number="47" style="v" sid="ACT 2:47"/>और परमेश्वर की स्तुति करते थे, और सब लोग उनसे प्रसन्न थे; और जो उद्धार पाते थे, उनको प्रभु प्रतिदिन उनमें मिला देता था।
-<verse eid="ACT 2:47"/><verse eid="ACT 2:47"/></para>
+<verse eid="ACT 2:47"/></para>
   <chapter eid="ACT 2"/>
   <chapter number="3" style="c" sid="ACT 3"/>
   <para style="s">लँगड़े भिखारी की चंगाई
@@ -217,7 +217,7 @@
 <verse eid="ACT 3:8"/><verse number="9" style="v" sid="ACT 3:9"/>सब लोगों ने उसे चलते फिरते और परमेश्वर की स्तुति करते देखकर,
 <verse eid="ACT 3:9"/><verse number="10" style="v" sid="ACT 3:10"/>उसको पहचान लिया कि यह वही है, जो मन्दिर के ‘सुन्दर’ फाटक पर बैठकर भीख माँगा करता था; और उस घटना से जो उसके साथ हुई थी; वे बहुत अचम्भित और चकित हुए।
 <verse eid="ACT 3:10"/></para>
-  <para style="s">सुलैमान के ओसारे में पतरस का सन्देश
+  <para style="s" vid="ACT 3:10">सुलैमान के ओसारे में पतरस का सन्देश
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 3:11"/>जब वह पतरस और यूहन्ना को पकड़े हुए था, तो सब लोग बहुत अचम्भा करते हुए उस ओसारे में जो सुलैमान का कहलाता है, उनके पास दौड़े आए।
 <verse eid="ACT 3:11"/><verse number="12" style="v" sid="ACT 3:12"/>यह देखकर पतरस ने लोगों से कहा, “हे इस्राएलियों, तुम इस मनुष्य पर क्यों अचम्भा करते हो, और हमारी ओर क्यों इस प्रकार देख रहे हो, कि मानो हमने अपनी सामर्थ्य या भक्ति से इसे चलने फिरने योग्य बना दिया।
@@ -236,7 +236,7 @@
 <verse eid="ACT 3:23"/><verse number="24" style="v" sid="ACT 3:24"/>और शमूएल से लेकर उसके बाद वालों तक जितने भविष्यद्वक्ताओं ने बात कहीं उन सब ने इन दिनों का सन्देश दिया है।
 <verse eid="ACT 3:24"/><verse number="25" style="v" sid="ACT 3:25"/>तुम भविष्यद्वक्ताओं की सन्तान और उस वाचा के भागी हो, जो परमेश्वर ने तुम्हारे पूर्वजों से बाँधी, जब उसने अब्राहम से कहा, ‘तेरे वंश के द्वारा पृथ्वी के सारे घराने आशीष पाएँगे।’ <char style="bdit" closed="true">(उत्प. 12:3, उत्प. 18:18, उत्प. 22:18, उत्प. 26:4) </char>
 <verse eid="ACT 3:25"/><verse number="26" style="v" sid="ACT 3:26"/>परमेश्वर ने अपने सेवक को उठाकर पहले तुम्हारे पास भेजा, कि तुम में से हर एक को उसकी बुराइयों से फेरकर आशीष दे।”
-<verse eid="ACT 3:26"/><verse eid="ACT 3:26"/></para>
+<verse eid="ACT 3:26"/></para>
   <chapter eid="ACT 3"/>
   <chapter number="4" style="c" sid="ACT 4"/>
   <para style="s">पतरस और यूहन्ना की गिरफ्तारी
@@ -246,7 +246,7 @@
 <verse eid="ACT 4:2"/><verse number="3" style="v" sid="ACT 4:3"/>और उन्होंने उन्हें पकड़कर दूसरे दिन तक हवालात में रखा क्योंकि संध्या हो गई थी।
 <verse eid="ACT 4:3"/><verse number="4" style="v" sid="ACT 4:4"/>परन्तु वचन के सुननेवालों में से बहुतों ने विश्वास किया, और उनकी गिनती पाँच हजार पुरुषों के लगभग हो गई।
 <verse eid="ACT 4:4"/></para>
-  <para style="s">पतरस और यूहन्ना: यहूदी सभा के सामने
+  <para style="s" vid="ACT 4:4">पतरस और यूहन्ना: यहूदी सभा के सामने
 </para>
   <para style="p"><verse number="5" style="v" sid="ACT 4:5"/>दूसरे दिन ऐसा हुआ कि उनके सरदार और पुरनिए और शास्त्री।
 <verse eid="ACT 4:5"/><verse number="6" style="v" sid="ACT 4:6"/>और महायाजक हन्ना और कैफा और यूहन्ना और सिकन्दर और जितने महायाजक के घराने के थे, सब यरूशलेम में इकट्ठे हुए।
@@ -257,7 +257,7 @@
 <verse eid="ACT 4:10"/><verse number="11" style="v" sid="ACT 4:11"/><char style="it" closed="true">यह वही पत्थर है जिसे तुम राजमिस्त्रियों ने तुच्छ जाना</char><note style="f" caller="+"> <char style="fr" closed="false">4:11 </char><char style="fq" closed="false">यह वही पत्थर है जिसे तुम राजमिस्त्रियों ने तुच्छ जाना: </char><char style="ft" closed="false">यह वही है जिसे लोगों ने अस्वीकार किया परन्तु परमेश्वर ने उसे अपनी योजना का आधार बना दिया। </char></note> और वह कोने के सिरे का पत्थर हो गया। <char style="bdit" closed="true">(भज. 118:22,23, दानि. 2:34,35) </char>
 <verse eid="ACT 4:11"/><verse number="12" style="v" sid="ACT 4:12"/>और किसी दूसरे के द्वारा उद्धार नहीं; क्योंकि स्वर्ग के नीचे मनुष्यों में और कोई दूसरा नाम नहीं दिया गया, जिसके द्वारा हम उद्धार पा सके।”
 <verse eid="ACT 4:12"/></para>
-  <para style="s">यीशु के नाम के लिये चेलों को धमकी
+  <para style="s" vid="ACT 4:12">यीशु के नाम के लिये चेलों को धमकी
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 4:13"/>जब उन्होंने पतरस और यूहन्ना का साहस देखा, और यह जाना कि ये अनपढ़ और साधारण मनुष्य हैं, तो अचम्भा किया; फिर उनको पहचाना, कि ये यीशु के साथ रहे हैं।
 <verse eid="ACT 4:13"/><verse number="14" style="v" sid="ACT 4:14"/>परन्तु उस मनुष्य को जो अच्छा हुआ था, उनके साथ खड़े देखकर, यहूदी उनके विरोध में कुछ न कह सके।
@@ -270,19 +270,19 @@
 <verse eid="ACT 4:20"/><verse number="21" style="v" sid="ACT 4:21"/>तब उन्होंने उनको और धमकाकर छोड़ दिया, क्योंकि लोगों के कारण उन्हें दण्ड देने का कोई कारण नहीं मिला, इसलिए कि जो घटना हुई थी उसके कारण सब लोग परमेश्वर की बड़ाई करते थे।
 <verse eid="ACT 4:21"/><verse number="22" style="v" sid="ACT 4:22"/>क्योंकि वह मनुष्य, जिस पर यह चंगा करने का चिन्ह दिखाया गया था, चालीस वर्ष से अधिक आयु का था।
 <verse eid="ACT 4:22"/></para>
-  <para style="s">चेलों की प्रार्थना
+  <para style="s" vid="ACT 4:22">चेलों की प्रार्थना
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 4:23"/>पतरस और यूहन्ना छूटकर अपने साथियों के पास आए, और जो कुछ प्रधान याजकों और प्राचीनों ने उनसे कहा था, उनको सुना दिया।
 <verse eid="ACT 4:23"/><verse number="24" style="v" sid="ACT 4:24"/>यह सुनकर, उन्होंने एक चित्त होकर ऊँचे शब्द से परमेश्वर से कहा, “हे प्रभु, तू वही है जिसने स्वर्ग और पृथ्वी और समुद्र और जो कुछ उनमें है बनाया। <char style="bdit" closed="true">(निर्ग. 20:11, भज. 146:6) </char>
 <verse eid="ACT 4:24"/><verse number="25" style="v" sid="ACT 4:25"/>तूने पवित्र आत्मा के द्वारा अपने सेवक हमारे पिता दाऊद के मुख से कहा,
 </para>
-  <para style="q">‘अन्यजातियों ने हुल्लड़ क्यों मचाया?
+  <para style="q" vid="ACT 4:25">‘अन्यजातियों ने हुल्लड़ क्यों मचाया?
 </para>
-  <para style="q">और देश-देश के लोगों ने क्यों व्यर्थ बातें सोची?
+  <para style="q" vid="ACT 4:25">और देश-देश के लोगों ने क्यों व्यर्थ बातें सोची?
 <verse eid="ACT 4:25"/></para>
   <para style="q"><verse number="26" style="v" sid="ACT 4:26"/>प्रभु और उसके अभिषिक्त के विरोध में पृथ्वी के राजा खड़े हुए,
 </para>
-  <para style="q">और हाकिम एक साथ इकट्ठे हो गए।’ <char style="bdit" closed="true">(भज. 2:1,2) </char>
+  <para style="q" vid="ACT 4:26">और हाकिम एक साथ इकट्ठे हो गए।’ <char style="bdit" closed="true">(भज. 2:1,2) </char>
 <verse eid="ACT 4:26"/></para>
   <para style="p"><verse number="27" style="v" sid="ACT 4:27"/>“क्योंकि सचमुच तेरे पवित्र सेवक यीशु के विरोध में, जिसे तूने अभिषेक किया, हेरोदेस और पुन्तियुस पिलातुस भी अन्यजातियों और इस्राएलियों के साथ इस नगर में इकट्ठे हुए, <char style="bdit" closed="true">(यशा. 61:1) </char>
 <verse eid="ACT 4:27"/><verse number="28" style="v" sid="ACT 4:28"/>कि जो कुछ पहले से तेरी सामर्थ्य और मति से ठहरा था वही करें।
@@ -290,7 +290,7 @@
 <verse eid="ACT 4:29"/><verse number="30" style="v" sid="ACT 4:30"/>और चंगा करने के लिये तू अपना हाथ बढ़ा कि चिन्ह और अद्भुत काम तेरे पवित्र सेवक यीशु के नाम से किए जाएँ।”
 <verse eid="ACT 4:30"/><verse number="31" style="v" sid="ACT 4:31"/>जब वे प्रार्थना कर चुके, तो वह स्थान जहाँ वे इकट्ठे थे <char style="it" closed="true">हिल गया</char><note style="f" caller="+"> <char style="fr" closed="false">4:31 </char><char style="fq" closed="false">हिल गया: </char><char style="ft" closed="false">आमतौर पर इसका अर्थ “तीव्र कम्पन,” भूकम्प का झटका या हवा से हिलाए गए पेड़ो के रूप में होता है</char></note>, और वे सब पवित्र आत्मा से परिपूर्ण हो गए, और परमेश्वर का वचन साहस से सुनाते रहे।
 <verse eid="ACT 4:31"/></para>
-  <para style="s">विश्वासियों का सहयोगी
+  <para style="s" vid="ACT 4:31">विश्वासियों का सहयोगी
 </para>
   <para style="p"><verse number="32" style="v" sid="ACT 4:32"/>और विश्वास करनेवालों की मण्डली एक चित्त और एक मन की थी, यहाँ तक कि कोई भी अपनी सम्पत्ति अपनी नहीं कहता था, परन्तु सब कुछ साझे का था।
 <verse eid="ACT 4:32"/><verse number="33" style="v" sid="ACT 4:33"/>और प्रेरित बड़ी सामर्थ्य से प्रभु यीशु के जी उठने की गवाही देते रहे और उन सब पर बड़ा अनुग्रह था।
@@ -299,7 +299,7 @@
 <verse eid="ACT 4:35"/></para>
   <para style="p"><verse number="36" style="v" sid="ACT 4:36"/>और यूसुफ नामक, साइप्रस का एक लेवी था जिसका नाम प्रेरितों ने बरनबास अर्थात् (शान्ति का पुत्र) रखा था।
 <verse eid="ACT 4:36"/><verse number="37" style="v" sid="ACT 4:37"/>उसकी कुछ भूमि थी, जिसे उसने बेचा, और दाम के रुपये लाकर प्रेरितों के पाँवों पर रख दिए।
-<verse eid="ACT 4:37"/><verse eid="ACT 4:37"/></para>
+<verse eid="ACT 4:37"/></para>
   <chapter eid="ACT 4"/>
   <chapter number="5" style="c" sid="ACT 5"/>
   <para style="s">पवित्र आत्मा से झूठ बोलना
@@ -317,7 +317,7 @@
 <verse eid="ACT 5:9"/><verse number="10" style="v" sid="ACT 5:10"/>तब वह तुरन्त उसके पाँवों पर गिर पड़ी, और प्राण छोड़ दिए; और जवानों ने भीतर आकर उसे मरा पाया, और बाहर ले जाकर उसके पति के पास गाड़ दिया।
 <verse eid="ACT 5:10"/><verse number="11" style="v" sid="ACT 5:11"/>और सारी कलीसिया पर और इन बातों के सब सुननेवालों पर, बड़ा भय छा गया।
 <verse eid="ACT 5:11"/></para>
-  <para style="s">प्रेरितों द्वारा चिन्ह और चमत्कार
+  <para style="s" vid="ACT 5:11">प्रेरितों द्वारा चिन्ह और चमत्कार
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 5:12"/>प्रेरितों के हाथों से बहुत चिन्ह और अद्भुत काम लोगों के बीच में दिखाए जाते थे, और वे सब एक चित्त होकर सुलैमान के ओसारे में इकट्ठे हुआ करते थे।
 <verse eid="ACT 5:12"/><verse number="13" style="v" sid="ACT 5:13"/>परन्तु औरों में से किसी को यह साहस न होता था कि, उनमें जा मिलें; फिर भी लोग उनकी बड़ाई करते थे।
@@ -325,7 +325,7 @@
 <verse eid="ACT 5:14"/><verse number="15" style="v" sid="ACT 5:15"/>यहाँ तक कि लोग बीमारों को सड़कों पर ला-लाकर, खाटों और खटोलों पर लिटा देते थे, कि जब पतरस आए, तो उसकी छाया ही उनमें से किसी पर पड़ जाए।
 <verse eid="ACT 5:15"/><verse number="16" style="v" sid="ACT 5:16"/>और यरूशलेम के आस-पास के नगरों से भी बहुत लोग बीमारों और अशुद्ध आत्माओं के सताए हुओं को ला-लाकर, इकट्ठे होते थे, और सब अच्छे कर दिए जाते थे।
 <verse eid="ACT 5:16"/></para>
-  <para style="s">प्रेरितों को बन्दीगृह में डालना
+  <para style="s" vid="ACT 5:16">प्रेरितों को बन्दीगृह में डालना
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 5:17"/>तब महायाजक और उसके सब साथी जो सदूकियों के पंथ के थे, ईर्ष्या से भर उठे।
 <verse eid="ACT 5:17"/><verse number="18" style="v" sid="ACT 5:18"/>और प्रेरितों को पकड़कर बन्दीगृह में बन्द कर दिया।
@@ -357,7 +357,7 @@
   <para style="p"><verse number="40" style="v" sid="ACT 5:40"/>तब उन्होंने उसकी बात मान ली; और प्रेरितों को बुलाकर पिटवाया; और यह आज्ञा देकर छोड़ दिया, कि यीशु के नाम से फिर बातें न करना।
 <verse eid="ACT 5:40"/><verse number="41" style="v" sid="ACT 5:41"/>वे इस बात से आनन्दित होकर महासभा के सामने से चले गए, कि हम उसके नाम के लिये निरादर होने के योग्य तो ठहरे।
 <verse eid="ACT 5:41"/><verse number="42" style="v" sid="ACT 5:42"/>इसके बाद हर दिन, मन्दिर में और घर-घर में, वे लगातार सिखाते और प्रचार करते थे कि यीशु ही मसीह है।
-<verse eid="ACT 5:42"/><verse eid="ACT 5:42"/></para>
+<verse eid="ACT 5:42"/></para>
   <chapter eid="ACT 5"/>
   <chapter number="6" style="c" sid="ACT 6"/>
   <para style="s">सात सुनाम सेवकों का चुना जाना
@@ -371,7 +371,7 @@
 <verse eid="ACT 6:6"/></para>
   <para style="p"><verse number="7" style="v" sid="ACT 6:7"/>और <char style="it" closed="true">परमेश्वर का वचन फैलता गया</char><note style="f" caller="+"> <char style="fr" closed="false">6:7 </char><char style="fq" closed="false">परमेश्वर का वचन फैलता गया: </char><char style="ft" closed="false">यही कारण है, सुसमाचार अधिक से अधिक सफल रहा।</char></note> और यरूशलेम में चेलों की गिनती बहुत बढ़ती गई; और याजकों का एक बड़ा समाज इस मत के अधीन हो गया।
 <verse eid="ACT 6:7"/></para>
-  <para style="s">स्तिफनुस की गिरफ्तारी
+  <para style="s" vid="ACT 6:7">स्तिफनुस की गिरफ्तारी
 </para>
   <para style="p"><verse number="8" style="v" sid="ACT 6:8"/>स्तिफनुस अनुग्रह और सामर्थ्य से परिपूर्ण होकर लोगों में बड़े-बड़े अद्भुत काम और चिन्ह दिखाया करता था।
 <verse eid="ACT 6:8"/><verse number="9" style="v" sid="ACT 6:9"/>तब उस आराधनालय में से जो दासत्व-मुक्त कहलाती थी, और कुरेनी और सिकन्दरिया और किलिकिया और आसिया के लोगों में से कई एक उठकर स्तिफनुस से वाद-विवाद करने लगे।
@@ -381,7 +381,7 @@
 <verse eid="ACT 6:12"/><verse number="13" style="v" sid="ACT 6:13"/>और झूठे गवाह खड़े किए, जिन्होंने कहा, “यह मनुष्य इस पवित्रस्थान और व्यवस्था के विरोध में बोलना नहीं छोड़ता। <char style="bdit" closed="true">(यिर्म. 26:11) </char>
 <verse eid="ACT 6:13"/><verse number="14" style="v" sid="ACT 6:14"/>क्योंकि हमने उसे यह कहते सुना है, कि यही यीशु नासरी इस जगह को ढा देगा, और उन रीतियों को बदल डालेगा जो मूसा ने हमें सौंपी हैं।”
 <verse eid="ACT 6:14"/><verse number="15" style="v" sid="ACT 6:15"/>तब सब लोगों ने जो महासभा में बैठे थे, उसकी ओर ताक कर <char style="it" closed="true">उसका मुख स्वर्गदूत के समान देखा</char><note style="f" caller="+"> <char style="fr" closed="false">6:15 </char><char style="fq" closed="false">उसका मुख स्वर्गदूत के समान देखा: </char><char style="ft" closed="false">इस अभिव्यक्ति से जाहिर है कि वह ईमानदारी, निर्भयता और परमेश्वर में विश्वास के सबूत को प्रकट करता है, को दर्शाता है।</char></note>।
-<verse eid="ACT 6:15"/><verse eid="ACT 6:15"/></para>
+<verse eid="ACT 6:15"/></para>
   <chapter eid="ACT 6"/>
   <chapter number="7" style="c" sid="ACT 7"/>
   <para style="s">महासभा में स्तिफनुस का भाषण
@@ -435,19 +435,19 @@
 <verse eid="ACT 7:40"/><verse number="41" style="v" sid="ACT 7:41"/>उन दिनों में उन्होंने एक बछड़ा बनाकर, उसकी मूरत के आगे बलि चढ़ाया; और अपने हाथों के कामों में मगन होने लगे। <char style="bdit" closed="true">(निर्ग. 32:4,6) </char>
 <verse eid="ACT 7:41"/><verse number="42" style="v" sid="ACT 7:42"/>अतः <char style="it" closed="true">परमेश्वर ने मुँह मोड़कर उन्हें छोड़ दिया</char><note style="f" caller="+"> <char style="fr" closed="false">7:42 </char><char style="fq" closed="false">परमेश्वर ने मुँह मोड़कर उन्हें छोड़ दिया: </char><char style="ft" closed="false">यही कारण है, उन लोगों से मुँह मोड़कर उन्हें दूर कर दिया; उन्हें अपनी इच्छाओं से जीने के लिए छोड़ दिया।</char></note>, कि आकाशगण पूजें, जैसा भविष्यद्वक्ताओं की पुस्तक में लिखा है,
 </para>
-  <para style="q">‘हे इस्राएल के घराने,
+  <para style="q" vid="ACT 7:42">‘हे इस्राएल के घराने,
 </para>
-  <para style="q">क्या तुम जंगल में चालीस वर्ष तक पशुबलि और अन्नबलि मुझ ही को
+  <para style="q" vid="ACT 7:42">क्या तुम जंगल में चालीस वर्ष तक पशुबलि और अन्नबलि मुझ ही को
 </para>
-  <para style="q">चढ़ाते रहे? <char style="bdit" closed="true">(यिर्म. 7:18, यिर्म. 8:2, यिर्म. 19:13) </char>
+  <para style="q" vid="ACT 7:42">चढ़ाते रहे? <char style="bdit" closed="true">(यिर्म. 7:18, यिर्म. 8:2, यिर्म. 19:13) </char>
 <verse eid="ACT 7:42"/></para>
   <para style="q"><verse number="43" style="v" sid="ACT 7:43"/>और तुम <char style="it" closed="true">मोलेक</char><note style="f" caller="+"> <char style="fr" closed="false">7:43 </char><char style="fq" closed="false">मोलेक: </char><char style="ft" closed="false">यह शब्द इब्रानी से आता है जो “राजा” शब्द का वाचक है, यह अम्मोनियों का एक देवता था।</char></note> के तम्बू
 </para>
-  <para style="q">और रिफान देवता के तारे को लिए फिरते थे,
+  <para style="q" vid="ACT 7:43">और रिफान देवता के तारे को लिए फिरते थे,
 </para>
-  <para style="q">अर्थात् उन मूर्तियों को जिन्हें तुम ने दण्डवत् करने के लिये बनाया था।
+  <para style="q" vid="ACT 7:43">अर्थात् उन मूर्तियों को जिन्हें तुम ने दण्डवत् करने के लिये बनाया था।
 </para>
-  <para style="q">अतः मैं तुम्हें बाबेल के परे ले जाकर बसाऊँगा।’ <char style="bdit" closed="true">(आमो. 5:25,26) </char>
+  <para style="q" vid="ACT 7:43">अतः मैं तुम्हें बाबेल के परे ले जाकर बसाऊँगा।’ <char style="bdit" closed="true">(आमो. 5:25,26) </char>
 <verse eid="ACT 7:43"/></para>
   <para style="p"><verse number="44" style="v" sid="ACT 7:44"/>“साक्षी का तम्बू जंगल में हमारे पूर्वजों के बीच में था; जैसा उसने ठहराया, जिसने मूसा से कहा, ‘जो आकार तूने देखा है, उसके अनुसार इसे बना।’ <char style="bdit" closed="true">(निर्ग. 25:1-40, निर्ग. 25:40, निर्ग. 27:21, गिन. 1:50) </char>
 <verse eid="ACT 7:44"/><verse number="45" style="v" sid="ACT 7:45"/>उसी तम्बू को हमारे पूर्वजों ने पूर्वकाल से पाकर यहोशू के साथ यहाँ ले आए; जिस समय कि उन्होंने उन अन्यजातियों पर अधिकार पाया, जिन्हें परमेश्वर ने हमारे पूर्वजों के सामने से निकाल दिया, और वह दाऊद के समय तक रहा। <char style="bdit" closed="true">(यहो. 3:14-17, यहो. 18:1, यहो. 23:9, यहो. 24:18) </char>
@@ -457,11 +457,11 @@
 <verse eid="ACT 7:48"/></para>
   <para style="q"><verse number="49" style="v" sid="ACT 7:49"/>‘प्रभु कहता है, स्वर्ग मेरा सिंहासन
 </para>
-  <para style="q">और पृथ्वी मेरे पाँवों तले की चौकी है,
+  <para style="q" vid="ACT 7:49">और पृथ्वी मेरे पाँवों तले की चौकी है,
 </para>
-  <para style="q">मेरे लिये तुम किस प्रकार का घर बनाओगे?
+  <para style="q" vid="ACT 7:49">मेरे लिये तुम किस प्रकार का घर बनाओगे?
 </para>
-  <para style="q">और मेरे विश्राम का कौन सा स्थान होगा?
+  <para style="q" vid="ACT 7:49">और मेरे विश्राम का कौन सा स्थान होगा?
 <verse eid="ACT 7:49"/></para>
   <para style="q"><verse number="50" style="v" sid="ACT 7:50"/>क्या ये सब वस्तुएँ मेरे हाथ की बनाई नहीं?’ <char style="bdit" closed="true">(यशा. 66:1,2) </char>
 <verse eid="ACT 7:50"/></para>
@@ -469,7 +469,7 @@
 <verse eid="ACT 7:51"/><verse number="52" style="v" sid="ACT 7:52"/>भविष्यद्वक्ताओं में से किसको तुम्हारे पूर्वजों ने नहीं सताया? और उन्होंने उस धर्मी के आगमन का पूर्वकाल से सन्देश देनेवालों को मार डाला, और अब तुम भी उसके पकड़वानेवाले और मार डालनेवाले हुए <char style="bdit" closed="true">(2 इति. 36:16) </char>
 <verse eid="ACT 7:52"/><verse number="53" style="v" sid="ACT 7:53"/>तुम ने स्वर्गदूतों के द्वारा ठहराई हुई व्यवस्था तो पाई, परन्तु उसका पालन नहीं किया।”
 <verse eid="ACT 7:53"/></para>
-  <para style="s">स्तिफनुस की हत्या
+  <para style="s" vid="ACT 7:53">स्तिफनुस की हत्या
 </para>
   <para style="p"><verse number="54" style="v" sid="ACT 7:54"/>ये बातें सुनकर वे क्रोधित हुए और उस पर दाँत पीसने लगे। <char style="bdit" closed="true">(अय्यू. 16:9, भज. 35:16, भज. 37:12, भज. 112:10) </char>
 <verse eid="ACT 7:54"/><verse number="55" style="v" sid="ACT 7:55"/>परन्तु उसने पवित्र आत्मा से परिपूर्ण होकर स्वर्ग की ओर देखा और <char style="it" closed="true">परमेश्वर की महिमा को</char><note style="f" caller="+"> <char style="fr" closed="false">7:55 </char><char style="fq" closed="false">परमेश्वर की महिमा को: </char><char style="ft" closed="false">इसका मतलब है, कुछ शानदार प्रतिनिधित्व; एक वैभव, या प्रकाश, जो परमेश्वर की उपस्थिति का उचित प्रदर्शनी है। </char></note> और यीशु को परमेश्वर की दाहिनी ओर खड़ा देखकर
@@ -478,7 +478,7 @@
 <verse eid="ACT 7:57"/><verse number="58" style="v" sid="ACT 7:58"/>और उसे नगर के बाहर निकालकर पथराव करने लगे, और गवाहों ने अपने कपड़े शाऊल नामक एक जवान के पाँवों के पास उतार कर रखे।
 <verse eid="ACT 7:58"/><verse number="59" style="v" sid="ACT 7:59"/>और वे स्तिफनुस को पथराव करते रहे, और वह यह कहकर प्रार्थना करता रहा, “हे प्रभु यीशु, मेरी आत्मा को ग्रहण कर।” <char style="bdit" closed="true">(भज. 31:5) </char>
 <verse eid="ACT 7:59"/><verse number="60" style="v" sid="ACT 7:60"/>फिर घुटने टेककर ऊँचे शब्द से पुकारा, “हे प्रभु, यह पाप उन पर मत लगा।” और यह कहकर सो गया।
-<verse eid="ACT 7:60"/><verse eid="ACT 7:60"/></para>
+<verse eid="ACT 7:60"/></para>
   <chapter eid="ACT 7"/>
   <chapter number="8" style="c" sid="ACT 8"/>
   <para style="s">शाऊल का विश्वासियों पर अत्याचार
@@ -488,7 +488,7 @@
   <para style="p"><verse number="2" style="v" sid="ACT 8:2"/>और भक्तों ने स्तिफनुस को कब्र में रखा; और उसके लिये बड़ा विलाप किया।
 <verse eid="ACT 8:2"/><verse number="3" style="v" sid="ACT 8:3"/>पर शाऊल कलीसिया को उजाड़ रहा था; और घर-घर घुसकर पुरुषों और स्त्रियों को घसीट-घसीट कर बन्दीगृह में डालता था।
 <verse eid="ACT 8:3"/></para>
-  <para style="s">सामरिया में फिलिप्पुस
+  <para style="s" vid="ACT 8:3">सामरिया में फिलिप्पुस
 </para>
   <para style="p"><verse number="4" style="v" sid="ACT 8:4"/>मगर जो तितर-बितर हुए थे, वे सुसमाचार सुनाते हुए फिरे।
 <verse eid="ACT 8:4"/><verse number="5" style="v" sid="ACT 8:5"/>और <char style="it" closed="true">फिलिप्पुस</char><note style="f" caller="+"> <char style="fr" closed="false">8:5 </char><char style="fq" closed="false">फिलिप्पुस: </char><char style="ft" closed="false">सात सेवकों में से एक, प्रेरित 6:5; वह उसके बाद “सुसमाचार प्रचारक” कहा गया, प्रेरित 21:8।</char></note> सामरिया नगर में जाकर लोगों में मसीह का प्रचार करने लगा।
@@ -496,7 +496,7 @@
 <verse eid="ACT 8:6"/><verse number="7" style="v" sid="ACT 8:7"/>क्योंकि बहुतों में से अशुद्ध आत्माएँ बड़े शब्द से चिल्लाती हुई निकल गईं, और बहुत से लकवे के रोगी और लँगड़े भी अच्छे किए गए।
 <verse eid="ACT 8:7"/><verse number="8" style="v" sid="ACT 8:8"/>और उस नगर में बड़ा आनन्द छा गया।
 <verse eid="ACT 8:8"/></para>
-  <para style="s">शमौन जादूगर
+  <para style="s" vid="ACT 8:8">शमौन जादूगर
 </para>
   <para style="p"><verse number="9" style="v" sid="ACT 8:9"/>इससे पहले उस नगर में <char style="it" closed="true">शमौन</char><note style="f" caller="+"> <char style="fr" closed="false">8:9 </char><char style="fq" closed="false">शमौन: </char><char style="ft" closed="false">वह जादूगर की कला जानता था, अतः उसका नाम शमौन जादूगर था। </char></note> नामक एक मनुष्य था, जो जादू-टोना करके सामरिया के लोगों को चकित करता और अपने आपको एक बड़ा पुरुष बताता था।
 <verse eid="ACT 8:9"/><verse number="10" style="v" sid="ACT 8:10"/>और सब छोटे से लेकर बड़े तक उसका सम्मान कर कहते थे, “यह मनुष्य परमेश्वर की वह शक्ति है, जो महान कहलाती है।”
@@ -504,14 +504,14 @@
 <verse eid="ACT 8:11"/><verse number="12" style="v" sid="ACT 8:12"/>परन्तु जब उन्होंने फिलिप्पुस का विश्वास किया जो परमेश्वर के राज्य और यीशु मसीह के नाम का सुसमाचार सुनाता था तो लोग, क्या पुरुष, क्या स्त्री बपतिस्मा लेने लगे।
 <verse eid="ACT 8:12"/><verse number="13" style="v" sid="ACT 8:13"/>तब शमौन ने स्वयं भी विश्वास किया और बपतिस्मा लेकर फिलिप्पुस के साथ रहने लगा और चिन्ह और बड़े-बड़े सामर्थ्य के काम होते देखकर चकित होता था।
 <verse eid="ACT 8:13"/></para>
-  <para style="s">सामरियों का पवित्र आत्मा पाना
+  <para style="s" vid="ACT 8:13">सामरियों का पवित्र आत्मा पाना
 </para>
   <para style="p"><verse number="14" style="v" sid="ACT 8:14"/>जब प्रेरितों ने जो यरूशलेम में थे सुना कि सामरियों ने परमेश्वर का वचन मान लिया है तो पतरस और यूहन्ना को उनके पास भेजा।
 <verse eid="ACT 8:14"/><verse number="15" style="v" sid="ACT 8:15"/>और उन्होंने जाकर उनके लिये प्रार्थना की ताकि पवित्र आत्मा पाएँ।
 <verse eid="ACT 8:15"/><verse number="16" style="v" sid="ACT 8:16"/>क्योंकि पवित्र आत्मा अब तक उनमें से किसी पर न उतरा था, उन्होंने तो केवल प्रभु यीशु के नाम में बपतिस्मा लिया था।
 <verse eid="ACT 8:16"/><verse number="17" style="v" sid="ACT 8:17"/>तब उन्होंने उन पर हाथ रखे और उन्होंने पवित्र आत्मा पाया।
 <verse eid="ACT 8:17"/></para>
-  <para style="s">शमौन का पाप
+  <para style="s" vid="ACT 8:17">शमौन का पाप
 </para>
   <para style="p"><verse number="18" style="v" sid="ACT 8:18"/>जब शमौन ने देखा कि प्रेरितों के हाथ रखने से पवित्र आत्मा दिया जाता है, तो उनके पास रुपये लाकर कहा,
 <verse eid="ACT 8:18"/><verse number="19" style="v" sid="ACT 8:19"/>“यह शक्ति मुझे भी दो, कि जिस किसी पर हाथ रखूँ, वह पवित्र आत्मा पाए।”
@@ -523,7 +523,7 @@
 <verse eid="ACT 8:24"/></para>
   <para style="p"><verse number="25" style="v" sid="ACT 8:25"/>अतः पतरस और यूहन्ना गवाही देकर और प्रभु का वचन सुनाकर, यरूशलेम को लौट गए, और सामरियों के बहुत से गाँवों में सुसमाचार सुनाते गए।
 <verse eid="ACT 8:25"/></para>
-  <para style="s">कूश के खोजे को फिलिप्पुस का उपदेश
+  <para style="s" vid="ACT 8:25">कूश के खोजे को फिलिप्पुस का उपदेश
 </para>
   <para style="p"><verse number="26" style="v" sid="ACT 8:26"/>फिर प्रभु के एक स्वर्गदूत ने फिलिप्पुस से कहा, “उठकर दक्षिण की ओर उस मार्ग पर जा, जो यरूशलेम से गाज़ा को जाता है। यह रेगिस्तानी मार्ग है।”
 <verse eid="ACT 8:26"/><verse number="27" style="v" sid="ACT 8:27"/>वह उठकर चल दिया, और तब, कूश देश का एक मनुष्य आ रहा था, जो <char style="it" closed="true">खोजा</char><note style="f" caller="+"> <char style="fr" closed="false">8:27 </char><char style="fq" closed="false">खोजा: </char><char style="ft" closed="false">यह शब्द यहाँ पर “किसी भी गोपनीय अधिकारी या राज्य के सलाहकार” को निरुपित करने के लिए प्रयोग किया गया है।</char></note> और कूशियों की रानी कन्दाके का मंत्री और खजांची था, और आराधना करने को यरूशलेम आया था।
@@ -533,17 +533,17 @@
 <verse eid="ACT 8:30"/><verse number="31" style="v" sid="ACT 8:31"/>उसने कहा, “जब तक कोई मुझे न समझाए तो मैं कैसे समझूँ?” और उसने फिलिप्पुस से विनती की, कि चढ़कर उसके पास बैठे।
 <verse eid="ACT 8:31"/><verse number="32" style="v" sid="ACT 8:32"/>पवित्रशास्त्र का जो अध्याय वह पढ़ रहा था, वह यह था:
 </para>
-  <para style="q">“वह भेड़ के समान वध होने को पहुँचाया गया,
+  <para style="q" vid="ACT 8:32">“वह भेड़ के समान वध होने को पहुँचाया गया,
 </para>
-  <para style="q">और जैसा मेम्ना अपने ऊन कतरनेवालों के सामने चुपचाप रहता है, वैसे ही
+  <para style="q" vid="ACT 8:32">और जैसा मेम्ना अपने ऊन कतरनेवालों के सामने चुपचाप रहता है, वैसे ही
 </para>
-  <para style="q">उसने भी अपना मुँह न खोला,
+  <para style="q" vid="ACT 8:32">उसने भी अपना मुँह न खोला,
 <verse eid="ACT 8:32"/></para>
   <para style="q"><verse number="33" style="v" sid="ACT 8:33"/>उसकी दीनता में उसका न्याय होने नहीं पाया,
 </para>
-  <para style="q">और उसके समय के लोगों का वर्णन कौन करेगा?
+  <para style="q" vid="ACT 8:33">और उसके समय के लोगों का वर्णन कौन करेगा?
 </para>
-  <para style="q">क्योंकि पृथ्वी से उसका प्राण उठा लिया जाता है।” <char style="bdit" closed="true">(यशा. 53:7,8) </char>
+  <para style="q" vid="ACT 8:33">क्योंकि पृथ्वी से उसका प्राण उठा लिया जाता है।” <char style="bdit" closed="true">(यशा. 53:7,8) </char>
 <verse eid="ACT 8:33"/></para>
   <para style="p"><verse number="34" style="v" sid="ACT 8:34"/>इस पर खोजे ने फिलिप्पुस से पूछा, “मैं तुझ से विनती करता हूँ, यह बता कि भविष्यद्वक्ता यह किसके विषय में कहता है, अपने या किसी दूसरे के विषय में?”
 <verse eid="ACT 8:34"/><verse number="35" style="v" sid="ACT 8:35"/>तब फिलिप्पुस ने अपना मुँह खोला, और इसी शास्त्र से आरम्भ करके उसे यीशु का सुसमाचार सुनाया।
@@ -552,7 +552,7 @@
 <verse eid="ACT 8:37"/><verse number="38" style="v" sid="ACT 8:38"/>तब उसने रथ खड़ा करने की आज्ञा दी, और फिलिप्पुस और खोजा दोनों जल में उतर पड़े, और उसने उसे बपतिस्मा दिया।
 <verse eid="ACT 8:38"/><verse number="39" style="v" sid="ACT 8:39"/>जब वे जल में से निकलकर ऊपर आए, तो प्रभु का आत्मा फिलिप्पुस को उठा ले गया, और खोजे ने उसे फिर न देखा, और वह आनन्द करता हुआ अपने मार्ग चला गया। <char style="bdit" closed="true">(1 राजा. 18:12) </char>
 <verse eid="ACT 8:39"/><verse number="40" style="v" sid="ACT 8:40"/>पर फिलिप्पुस अश्दोद में आ निकला, और जब तक कैसरिया में न पहुँचा, तब तक नगर-नगर सुसमाचार सुनाता गया।
-<verse eid="ACT 8:40"/><verse eid="ACT 8:40"/></para>
+<verse eid="ACT 8:40"/></para>
   <chapter eid="ACT 8"/>
   <chapter number="9" style="c" sid="ACT 9"/>
   <para style="s">शाऊल का हृदय परिवर्तन
@@ -567,7 +567,7 @@
 <verse eid="ACT 9:7"/><verse number="8" style="v" sid="ACT 9:8"/>तब शाऊल भूमि पर से उठा, परन्तु जब आँखें खोलीं तो उसे कुछ दिखाई न दिया और वे उसका हाथ पकड़ के दमिश्क में ले गए।
 <verse eid="ACT 9:8"/><verse number="9" style="v" sid="ACT 9:9"/>और वह तीन दिन तक न देख सका, और न खाया और न पीया।
 <verse eid="ACT 9:9"/></para>
-  <para style="s">शाऊल का बपतिस्मा
+  <para style="s" vid="ACT 9:9">शाऊल का बपतिस्मा
 </para>
   <para style="p"><verse number="10" style="v" sid="ACT 9:10"/>दमिश्क में हनन्याह नामक एक चेला था, उससे प्रभु ने दर्शन में कहा, <char style="wj" closed="true">“हे हनन्याह!”</char> उसने कहा, “हाँ प्रभु।”
 <verse eid="ACT 9:10"/><verse number="11" style="v" sid="ACT 9:11"/>तब प्रभु ने उससे कहा, <char style="wj" closed="true">“उठकर उस गली में जा, जो ‘सीधी’ कहलाती है, और यहूदा के घर में शाऊल नामक एक तरसुस वासी को पूछ ले; क्योंकि वह प्रार्थना कर रहा है,</char>
@@ -580,7 +580,7 @@
 <verse eid="ACT 9:17"/><verse number="18" style="v" sid="ACT 9:18"/>और तुरन्त उसकी आँखों से छिलके से गिरे, और वह देखने लगा और उठकर बपतिस्मा लिया;
 <verse eid="ACT 9:18"/><verse number="19" style="v" sid="ACT 9:19"/>फिर भोजन करके बल पाया। वह कई दिन उन चेलों के साथ रहा जो दमिश्क में थे।
 <verse eid="ACT 9:19"/></para>
-  <para style="s">शाऊल द्वारा यीशु मसीह का प्रचार
+  <para style="s" vid="ACT 9:19">शाऊल द्वारा यीशु मसीह का प्रचार
 </para>
   <para style="p"><verse number="20" style="v" sid="ACT 9:20"/>और वह तुरन्त आराधनालयों में यीशु का प्रचार करने लगा, कि वह परमेश्वर का पुत्र है।
 <verse eid="ACT 9:20"/><verse number="21" style="v" sid="ACT 9:21"/>और सब सुननेवाले चकित होकर कहने लगे, “क्या यह वही व्यक्ति नहीं है जो यरूशलेम में उन्हें जो इस नाम को लेते थे नाश करता था, और यहाँ भी इसलिए आया था, कि उन्हें बाँधकर प्रधान याजकों के पास ले जाए?”
@@ -590,7 +590,7 @@
 <verse eid="ACT 9:23"/><verse number="24" style="v" sid="ACT 9:24"/>परन्तु उनकी युक्ति शाऊल को मालूम हो गई: वे तो उसको मार डालने के लिये रात दिन फाटकों पर घात में लगे रहते थे।
 <verse eid="ACT 9:24"/><verse number="25" style="v" sid="ACT 9:25"/>परन्तु रात को उसके चेलों ने उसे लेकर टोकरे में बैठाया, और शहरपनाह पर से लटकाकर उतार दिया।
 <verse eid="ACT 9:25"/></para>
-  <para style="s">यरूशलेम में शाऊल
+  <para style="s" vid="ACT 9:25">यरूशलेम में शाऊल
 </para>
   <para style="p"><verse number="26" style="v" sid="ACT 9:26"/>यरूशलेम में पहुँचकर उसने चेलों के साथ मिल जाने का उपाय किया परन्तु सब उससे डरते थे, क्योंकि उनको विश्वास न होता था, कि वह भी चेला है।
 <verse eid="ACT 9:26"/><verse number="27" style="v" sid="ACT 9:27"/>परन्तु बरनबास ने उसे अपने साथ प्रेरितों के पास ले जाकर उनसे कहा, कि इसने किस रीति से मार्ग में प्रभु को देखा, और उसने इससे बातें की; फिर दमिश्क में इसने कैसे साहस से यीशु के नाम का प्रचार किया।
@@ -600,14 +600,14 @@
 <verse eid="ACT 9:30"/></para>
   <para style="p"><verse number="31" style="v" sid="ACT 9:31"/>इस प्रकार सारे यहूदिया, और गलील, और सामरिया में कलीसिया को चैन मिला, और उसकी उन्नति होती गई; और वह प्रभु के भय और पवित्र आत्मा की शान्ति में चलती और बढ़ती गई।
 <verse eid="ACT 9:31"/></para>
-  <para style="s">ऐनियास का चंगा होना
+  <para style="s" vid="ACT 9:31">ऐनियास का चंगा होना
 </para>
   <para style="p"><verse number="32" style="v" sid="ACT 9:32"/>फिर ऐसा हुआ कि पतरस हर जगह फिरता हुआ, उन पवित्र लोगों के पास भी पहुँचा, जो <char style="it" closed="true">लुद्दा</char><note style="f" caller="+"> <char style="fr" closed="false">9:32 </char><char style="fq" closed="false">लुद्दा: </char><char style="ft" closed="false">यह नगर यरूशलेम से कैसरिया फिलिप्पी के मार्ग पर स्थित था।</char></note> में रहते थे।
 <verse eid="ACT 9:32"/><verse number="33" style="v" sid="ACT 9:33"/>वहाँ उसे ऐनियास नामक लकवे का मारा हुआ एक मनुष्य मिला, जो आठ वर्ष से खाट पर पड़ा था।
 <verse eid="ACT 9:33"/><verse number="34" style="v" sid="ACT 9:34"/>पतरस ने उससे कहा, “हे ऐनियास! यीशु मसीह तुझे चंगा करता है। उठ, अपना बिछौना उठा।” तब वह तुरन्त उठ खड़ा हुआ।
 <verse eid="ACT 9:34"/><verse number="35" style="v" sid="ACT 9:35"/>और लुद्दा और शारोन के सब रहनेवाले उसे देखकर प्रभु की ओर फिरे।
 <verse eid="ACT 9:35"/></para>
-  <para style="s">दोरकास को जीवनदान
+  <para style="s" vid="ACT 9:35">दोरकास को जीवनदान
 </para>
   <para style="p"><verse number="36" style="v" sid="ACT 9:36"/><char style="it" closed="true">याफा</char><note style="f" caller="+"> <char style="fr" closed="false">9:36 </char><char style="fq" closed="false">याफा: </char><char style="ft" closed="false">यह भूमध्य सागर पर स्थित एक समुद्र तटीय नगर था, कैसरिया के दक्षिण से करीब 30 मील, और यरूशलेम के उत्तर-पश्चिम से 45 मील की दूरी पर स्थित था।</char></note> में तबीता अर्थात् दोरकास नामक एक विश्वासिनी रहती थी, वह बहुत से भले-भले काम और दान किया करती थी।
 <verse eid="ACT 9:36"/><verse number="37" style="v" sid="ACT 9:37"/>उन्हीं दिनों में वह बीमार होकर मर गई; और उन्होंने उसे नहलाकर अटारी पर रख दिया।
@@ -617,7 +617,7 @@
 <verse eid="ACT 9:40"/><verse number="41" style="v" sid="ACT 9:41"/>उसने हाथ देकर उसे उठाया और पवित्र लोगों और विधवाओं को बुलाकर उसे जीवित और जागृत दिखा दिया।
 <verse eid="ACT 9:41"/><verse number="42" style="v" sid="ACT 9:42"/>यह बात सारे याफा में फैल गई; और बहुतों ने प्रभु पर विश्वास किया।
 <verse eid="ACT 9:42"/><verse number="43" style="v" sid="ACT 9:43"/>और पतरस याफा में शमौन नामक किसी चमड़े का धन्धा करनेवाले के यहाँ बहुत दिन तक रहा।
-<verse eid="ACT 9:43"/><verse eid="ACT 9:43"/></para>
+<verse eid="ACT 9:43"/></para>
   <chapter eid="ACT 9"/>
   <chapter number="10" style="c" sid="ACT 10"/>
   <para style="s">कुरनेलियुस का दर्शन
@@ -631,7 +631,7 @@
 <verse eid="ACT 10:6"/><verse number="7" style="v" sid="ACT 10:7"/>जब वह स्वर्गदूत जिसने उससे बातें की थी चला गया, तो उसने दो सेवक, और जो उसके पास उपस्थित रहा करते थे उनमें से एक भक्त सिपाही को बुलाया,
 <verse eid="ACT 10:7"/><verse number="8" style="v" sid="ACT 10:8"/>और उन्हें सब बातें बताकर याफा को भेजा।
 <verse eid="ACT 10:8"/></para>
-  <para style="s">पतरस का दर्शन
+  <para style="s" vid="ACT 10:8">पतरस का दर्शन
 </para>
   <para style="p"><verse number="9" style="v" sid="ACT 10:9"/>दूसरे दिन जब वे चलते-चलते नगर के पास पहुँचे, तो दोपहर के निकट पतरस छत पर प्रार्थना करने चढ़ा।
 <verse eid="ACT 10:9"/><verse number="10" style="v" sid="ACT 10:10"/>उसे भूख लगी और कुछ खाना चाहता था, परन्तु जब वे तैयार कर रहे थे तो वह बेसुध हो गया।
@@ -642,7 +642,7 @@
 <verse eid="ACT 10:14"/><verse number="15" style="v" sid="ACT 10:15"/>फिर दूसरी बार उसे वाणी सुनाई दी, <char style="wj" closed="true">“</char><char style="it" closed="true"><char style="wj" closed="true">जो कुछ परमेश्वर ने शुद्ध ठहराया है<note style="f" caller="+"> <char style="fr" closed="false">10:15 </char><char style="fq" closed="false">जो कुछ परमेश्वर ने शुद्ध ठहराया है: </char><char style="ft" closed="false">वह जो कुछ जिसे परमेश्वर ने शुद्ध कहा या शुद्ध घोषित किया है।</char></note></char></char><char style="wj" closed="true">, उसे तू अशुद्ध मत कह।”</char>
 <verse eid="ACT 10:15"/><verse number="16" style="v" sid="ACT 10:16"/>तीन बार ऐसा ही हुआ; तब तुरन्त वह चादर आकाश पर उठा लिया गया।
 <verse eid="ACT 10:16"/></para>
-  <para style="s">कुरनेलियुस के घर पतरस
+  <para style="s" vid="ACT 10:16">कुरनेलियुस के घर पतरस
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 10:17"/>जब पतरस अपने मन में दुविधा में था, कि यह दर्शन जो मैंने देखा क्या है, तब वे मनुष्य जिन्हें कुरनेलियुस ने भेजा था, शमौन के घर का पता लगाकर द्वार पर आ खड़े हुए।
 <verse eid="ACT 10:17"/><verse number="18" style="v" sid="ACT 10:18"/>और पुकारकर पूछने लगे, “क्या शमौन जो पतरस कहलाता है, यहाँ पर अतिथि है?”
@@ -664,7 +664,7 @@
 <verse eid="ACT 10:31"/><verse number="32" style="v" sid="ACT 10:32"/>इसलिए किसी को याफा भेजकर शमौन को जो पतरस कहलाता है, बुला। वह समुद्र के किनारे शमौन जो, चमड़े का धन्धा करनेवाले के घर में अतिथि है।’
 <verse eid="ACT 10:32"/><verse number="33" style="v" sid="ACT 10:33"/>तब मैंने तुरन्त तेरे पास लोग भेजे, और तूने भला किया जो आ गया। अब हम सब यहाँ परमेश्वर के सामने हैं, ताकि जो कुछ परमेश्वर ने तुझ से कहा है उसे सुनें।”
 <verse eid="ACT 10:33"/></para>
-  <para style="s">कुरनेलियुस के घर पतरस का उपदेश
+  <para style="s" vid="ACT 10:33">कुरनेलियुस के घर पतरस का उपदेश
 </para>
   <para style="p"><verse number="34" style="v" sid="ACT 10:34"/>तब पतरस ने मुँह खोलकर कहा, अब मुझे निश्चय हुआ, कि परमेश्वर किसी का पक्ष नहीं करता, <char style="bdit" closed="true">(व्यव. 10:17, 2 इति. 19:7) </char>
 <verse eid="ACT 10:34"/><verse number="35" style="v" sid="ACT 10:35"/>वरन् हर जाति में जो उससे डरता और धार्मिक काम करता है, वह उसे भाता है।
@@ -677,14 +677,14 @@
 <verse eid="ACT 10:41"/><verse number="42" style="v" sid="ACT 10:42"/>और उसने हमें आज्ञा दी कि लोगों में प्रचार करो और गवाही दो, कि यह वही है जिसे परमेश्वर ने जीवितों और मरे हुओं का न्यायी ठहराया है।
 <verse eid="ACT 10:42"/><verse number="43" style="v" sid="ACT 10:43"/>उसकी सब भविष्यद्वक्ता गवाही देते है कि जो कोई उस पर विश्वास करेगा, उसको उसके नाम के द्वारा पापों की क्षमा मिलेगी। <char style="bdit" closed="true">(यशा. 33:24, यशा. 53:5,6, यिर्म. 31:34, दानि. 9:24) </char>
 <verse eid="ACT 10:43"/></para>
-  <para style="s">गैर-यहूदियों पर पवित्र आत्मा का उतरना
+  <para style="s" vid="ACT 10:43">गैर-यहूदियों पर पवित्र आत्मा का उतरना
 </para>
   <para style="p"><verse number="44" style="v" sid="ACT 10:44"/>पतरस ये बातें कह ही रहा था कि <char style="it" closed="true">पवित्र आत्मा वचन के सब सुननेवालों पर उतर आया</char><note style="f" caller="+"> <char style="fr" closed="false">10:44 </char><char style="fq" closed="false">पवित्र आत्मा वचन के सब सुननेवालों पर उतर आया: </char><char style="ft" closed="false">अन्य भाषा के साथ उन्हें बोलने की सामर्थ्य प्रदान की।</char></note>।
 <verse eid="ACT 10:44"/><verse number="45" style="v" sid="ACT 10:45"/>और जितने खतना किए हुए विश्वासी पतरस के साथ आए थे, वे सब चकित हुए कि अन्यजातियों पर भी पवित्र आत्मा का दान उण्डेला गया है।
 <verse eid="ACT 10:45"/><verse number="46" style="v" sid="ACT 10:46"/>क्योंकि उन्होंने उन्हें भाँति-भाँति की भाषा बोलते और परमेश्वर की बड़ाई करते सुना। इस पर पतरस ने कहा,
 <verse eid="ACT 10:46"/><verse number="47" style="v" sid="ACT 10:47"/>“क्या अब कोई इन्हें जल से रोक सकता है कि ये बपतिस्मा न पाएँ, जिन्होंने हमारे समान पवित्र आत्मा पाया है?”
 <verse eid="ACT 10:47"/><verse number="48" style="v" sid="ACT 10:48"/>और उसने आज्ञा दी कि उन्हें यीशु मसीह के नाम में बपतिस्मा दिया जाए। तब उन्होंने उससे विनती की, कि कुछ दिन और हमारे साथ रह।
-<verse eid="ACT 10:48"/><verse eid="ACT 10:48"/></para>
+<verse eid="ACT 10:48"/></para>
   <chapter eid="ACT 10"/>
   <chapter number="11" style="c" sid="ACT 11"/>
   <para style="s">पतरस का यरूशलेम लौटना
@@ -708,7 +708,7 @@
 <verse eid="ACT 11:16"/><verse number="17" style="v" sid="ACT 11:17"/>अतः जबकि परमेश्वर ने उन्हें भी वही दान दिया, जो हमें प्रभु यीशु मसीह पर विश्वास करने से मिला; तो मैं कौन था जो परमेश्वर को रोक सकता था?”
 <verse eid="ACT 11:17"/><verse number="18" style="v" sid="ACT 11:18"/>यह सुनकर, वे चुप रहे, और परमेश्वर की बड़ाई करके कहने लगे, “तब तो परमेश्वर ने अन्यजातियों को भी जीवन के लिये मन फिराव का दान दिया है।”
 <verse eid="ACT 11:18"/></para>
-  <para style="s">अन्ताकिया में शाऊल और बरनबास
+  <para style="s" vid="ACT 11:18">अन्ताकिया में शाऊल और बरनबास
 </para>
   <para style="p"><verse number="19" style="v" sid="ACT 11:19"/>जो लोग उस क्लेश के मारे जो स्तिफनुस के कारण पड़ा था, तितर-बितर हो गए थे, वे फिरते-फिरते फीनीके और साइप्रस और अन्ताकिया में पहुँचे; परन्तु यहूदियों को छोड़ किसी और को वचन न सुनाते थे।
 <verse eid="ACT 11:19"/><verse number="20" style="v" sid="ACT 11:20"/>परन्तु उनमें से कुछ साइप्रस वासी और <char style="it" closed="true">कुरेनी</char><note style="f" caller="+"> <char style="fr" closed="false">11:20 </char><char style="fq" closed="false">कुरेनी: </char><char style="ft" closed="false">अफ्रीका में एक प्रांत और लीबिया का शहर था।।</char></note> थे, जो अन्ताकिया में आकर यूनानियों को भी प्रभु यीशु का सुसमाचार की बातें सुनाने लगे।
@@ -724,7 +724,7 @@
 <verse eid="ACT 11:28"/></para>
   <para style="p"><verse number="29" style="v" sid="ACT 11:29"/>तब चेलों ने निर्णय किया कि हर एक अपनी-अपनी पूँजी के अनुसार यहूदिया में रहनेवाले भाइयों की सेवा के लिये कुछ भेजे।
 <verse eid="ACT 11:29"/><verse number="30" style="v" sid="ACT 11:30"/>और उन्होंने ऐसा ही किया; और बरनबास और शाऊल के हाथ प्राचीनों के पास कुछ भेज दिया।
-<verse eid="ACT 11:30"/><verse eid="ACT 11:30"/></para>
+<verse eid="ACT 11:30"/></para>
   <chapter eid="ACT 11"/>
   <chapter number="12" style="c" sid="ACT 12"/>
   <para style="s">हेरोदेस की हिंसा
@@ -734,7 +734,7 @@
 <verse eid="ACT 12:2"/><verse number="3" style="v" sid="ACT 12:3"/>जब उसने देखा, कि यहूदी लोग इससे आनन्दित होते हैं, तो उसने पतरस को भी पकड़ लिया। वे दिन अख़मीरी रोटी के दिन थे।
 <verse eid="ACT 12:3"/><verse number="4" style="v" sid="ACT 12:4"/>और उसने उसे पकड़कर बन्दीगृह में डाला, और रखवाली के लिये, चार-चार सिपाहियों के चार पहरों में रखा, इस मनसा से कि फसह के बाद उसे लोगों के सामने लाए।
 <verse eid="ACT 12:4"/></para>
-  <para style="s">पतरस का बन्दीगृह से छुटकारा
+  <para style="s" vid="ACT 12:4">पतरस का बन्दीगृह से छुटकारा
 </para>
   <para style="p"><verse number="5" style="v" sid="ACT 12:5"/>बन्दीगृह में पतरस की रखवाली हो रही थी; परन्तु कलीसिया उसके लिये लौ लगाकर परमेश्वर से प्रार्थना कर रही थी।
 <verse eid="ACT 12:5"/><verse number="6" style="v" sid="ACT 12:6"/>और जब हेरोदेस उसे उनके सामने लाने को था, तो उसी रात पतरस दो जंजीरों से बंधा हुआ, दो सिपाहियों के बीच में सो रहा था; और पहरेदार द्वार पर बन्दीगृह की रखवाली कर रहे थे।
@@ -754,7 +754,7 @@
   <para style="p"><verse number="18" style="v" sid="ACT 12:18"/>भोर को सिपाहियों में बड़ी हलचल होने लगी कि पतरस कहाँ गया।
 <verse eid="ACT 12:18"/><verse number="19" style="v" sid="ACT 12:19"/>जब हेरोदेस ने उसकी खोज की और न पाया, तो पहरुओं की जाँच करके आज्ञा दी कि वे मार डाले जाएँ: और वह यहूदिया को छोड़कर कैसरिया में जाकर रहने लगा।
 <verse eid="ACT 12:19"/></para>
-  <para style="s">हेरोदेस का कीड़े पड़कर मरना
+  <para style="s" vid="ACT 12:19">हेरोदेस का कीड़े पड़कर मरना
 </para>
   <para style="p"><verse number="20" style="v" sid="ACT 12:20"/>हेरोदेस सोर और सीदोन के लोगों से बहुत अप्रसन्न था। तब वे एक चित्त होकर उसके पास आए और बलास्तुस को जो राजा का एक कर्मचारी था, मनाकर मेल करना चाहा; क्योंकि राजा के देश से उनके देश का पालन-पोषण होता था। <char style="bdit" closed="true">(1 राजा. 5:11, यहे. 27:17) </char>
 <verse eid="ACT 12:20"/><verse number="21" style="v" sid="ACT 12:21"/>ठहराए हुए दिन हेरोदेस राजवस्त्र पहनकर सिंहासन पर बैठा; और उनको व्याख्यान देने लगा।
@@ -764,7 +764,7 @@
   <para style="p"><verse number="24" style="v" sid="ACT 12:24"/>परन्तु <char style="it" closed="true">परमेश्वर का वचन बढ़ता और फैलता गया</char><note style="f" caller="+"> <char style="fr" closed="false">12:24 </char><char style="fq" closed="false">परमेश्वर का वचन बढ़ता और फैलता गया: </char><char style="ft" closed="false">सताव अब समाप्त हो गया था और कलीसिया को दबा देने के जितने भी प्रयास किए गए थे उनके बावजूद भी वह बढ़ती और फलवन्त होती गई।</char></note>।
 <verse eid="ACT 12:24"/></para>
   <para style="p"><verse number="25" style="v" sid="ACT 12:25"/>जब बरनबास और शाऊल अपनी सेवा पूरी कर चुके तो यूहन्ना को जो मरकुस कहलाता है, साथ लेकर यरूशलेम से लौटे।
-<verse eid="ACT 12:25"/><verse eid="ACT 12:25"/></para>
+<verse eid="ACT 12:25"/></para>
   <chapter eid="ACT 12"/>
   <chapter number="13" style="c" sid="ACT 13"/>
   <para style="s">बरनबास और शाऊल का भेजा जाना
@@ -773,7 +773,7 @@
 <verse eid="ACT 13:1"/><verse number="2" style="v" sid="ACT 13:2"/>जब वे उपवास सहित प्रभु की उपासना कर रहे थे, तो पवित्र आत्मा ने कहा, “मेरे लिये बरनबास और शाऊल को उस काम के लिये अलग करो जिसके लिये मैंने उन्हें बुलाया है।”
 <verse eid="ACT 13:2"/><verse number="3" style="v" sid="ACT 13:3"/>तब उन्होंने उपवास और प्रार्थना करके और उन पर हाथ रखकर उन्हें विदा किया।
 <verse eid="ACT 13:3"/></para>
-  <para style="s">पौलुस की प्रथम प्रचार-यात्रा
+  <para style="s" vid="ACT 13:3">पौलुस की प्रथम प्रचार-यात्रा
 </para>
   <para style="p"><verse number="4" style="v" sid="ACT 13:4"/>अतः वे पवित्र आत्मा के भेजे हुए सिलूकिया को गए; और वहाँ से जहाज पर चढ़कर साइप्रस को चले।
 <verse eid="ACT 13:4"/><verse number="5" style="v" sid="ACT 13:5"/>और <char style="it" closed="true">सलमीस</char><note style="f" caller="+"> <char style="fr" closed="false">13:5 </char><char style="fq" closed="false">सलमीस: </char><char style="ft" closed="false">यह साइप्रस का प्रमुख नगर और बंदरगाह था। यह द्वीप के दक्षिण पूर्वी तट पर स्थित था</char></note> में पहुँचकर, परमेश्वर का वचन यहूदियों के आराधनालयों में सुनाया; और यूहन्ना उनका सेवक था।
@@ -785,7 +785,7 @@
 <verse eid="ACT 13:10"/><verse number="11" style="v" sid="ACT 13:11"/>अब देख, प्रभु का हाथ तुझ पर पड़ा है; और तू कुछ समय तक अंधा रहेगा और सूर्य को न देखेगा।” तब तुरन्त धुंधलापन और अंधेरा उस पर छा गया, और वह इधर-उधर टटोलने लगा ताकि कोई उसका हाथ पकड़कर ले चले।
 <verse eid="ACT 13:11"/><verse number="12" style="v" sid="ACT 13:12"/>तब हाकिम ने जो कुछ हुआ था, देखकर और प्रभु के उपदेश से चकित होकर विश्वास किया।
 <verse eid="ACT 13:12"/></para>
-  <para style="s">पिसिदिया के अन्ताकिया में पौलुस का उपदेश
+  <para style="s" vid="ACT 13:12">पिसिदिया के अन्ताकिया में पौलुस का उपदेश
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 13:13"/>पौलुस और उसके साथी पाफुस से जहाज खोलकर <char style="it" closed="true">पंफूलिया के पिरगा में</char><note style="f" caller="+"> <char style="fr" closed="false">13:13 </char><char style="fq" closed="false">पंफूलिया के पिरगा में: </char><char style="ft" closed="false">पंफूलिया आसिया माइनर का एक प्रांत था, पिरगा पंफूलिया का एक महानगर था</char></note> आए; और यूहन्ना उन्हें छोड़कर यरूशलेम को लौट गया।
 <verse eid="ACT 13:13"/><verse number="14" style="v" sid="ACT 13:14"/>और पिरगा से आगे बढ़कर पिसिदिया के अन्ताकिया में पहुँचे; और सब्त के दिन आराधनालय में जाकर बैठ गए।
@@ -810,13 +810,13 @@
 <verse eid="ACT 13:31"/><verse number="32" style="v" sid="ACT 13:32"/>और हम तुम्हें उस प्रतिज्ञा के विषय में जो पूर्वजों से की गई थी, यह सुसमाचार सुनाते हैं,
 <verse eid="ACT 13:32"/><verse number="33" style="v" sid="ACT 13:33"/>कि परमेश्वर ने यीशु को जिलाकर, वही प्रतिज्ञा हमारी सन्तान के लिये पूरी की; जैसा दूसरे भजन में भी लिखा है,
 </para>
-  <para style="q">‘तू मेरा पुत्र है; आज मैं ही ने तुझे जन्माया है।’ <char style="bdit" closed="true">(भज. 2:7) </char>
+  <para style="q" vid="ACT 13:33">‘तू मेरा पुत्र है; आज मैं ही ने तुझे जन्माया है।’ <char style="bdit" closed="true">(भज. 2:7) </char>
 <verse eid="ACT 13:33"/><verse number="34" style="v" sid="ACT 13:34"/>और उसके इस रीति से मरे हुओं में से जिलाने के विषय में भी, कि वह कभी न सड़े, उसने यह कहा है,
 </para>
-  <para style="q">‘मैं दाऊद पर की पवित्र और अटल कृपा तुम पर करूँगा।’ <char style="bdit" closed="true">(यशा. 55:3) </char>
+  <para style="q" vid="ACT 13:34">‘मैं दाऊद पर की पवित्र और अटल कृपा तुम पर करूँगा।’ <char style="bdit" closed="true">(यशा. 55:3) </char>
 <verse eid="ACT 13:34"/><verse number="35" style="v" sid="ACT 13:35"/>इसलिए उसने एक और भजन में भी कहा है,
 </para>
-  <para style="q">‘तू अपने पवित्र जन को सड़ने न देगा।’ <char style="bdit" closed="true">(भज. 16:10) </char>
+  <para style="q" vid="ACT 13:35">‘तू अपने पवित्र जन को सड़ने न देगा।’ <char style="bdit" closed="true">(भज. 16:10) </char>
 <verse eid="ACT 13:35"/></para>
   <para style="p"><verse number="36" style="v" sid="ACT 13:36"/>“क्योंकि दाऊद तो परमेश्वर की इच्छा के अनुसार अपने समय में सेवा करके सो गया, और अपने पूर्वजों में जा मिला, और सड़ भी गया। <char style="bdit" closed="true">(न्या. 2:10, 1 राजा. 2:10) </char>
 <verse eid="ACT 13:36"/><verse number="37" style="v" sid="ACT 13:37"/>परन्तु जिसको परमेश्वर ने जिलाया, वह सड़ने नहीं पाया।
@@ -826,11 +826,11 @@
 <verse eid="ACT 13:40"/></para>
   <para style="q"><verse number="41" style="v" sid="ACT 13:41"/>‘हे निन्दा करनेवालों, देखो, और चकित हो, और मिट जाओ;
 </para>
-  <para style="q">क्योंकि मैं तुम्हारे दिनों में एक काम करता हूँ;
+  <para style="q" vid="ACT 13:41">क्योंकि मैं तुम्हारे दिनों में एक काम करता हूँ;
 </para>
-  <para style="q">ऐसा काम, कि यदि कोई तुम से उसकी चर्चा करे, तो तुम कभी विश्वास न करोगे।’” <char style="bdit" closed="true">(हब. 1:5) </char>
+  <para style="q" vid="ACT 13:41">ऐसा काम, कि यदि कोई तुम से उसकी चर्चा करे, तो तुम कभी विश्वास न करोगे।’” <char style="bdit" closed="true">(हब. 1:5) </char>
 <verse eid="ACT 13:41"/></para>
-  <para style="s">अन्ताकिया में पौलुस और बरनबास
+  <para style="s" vid="ACT 13:41">अन्ताकिया में पौलुस और बरनबास
 </para>
   <para style="p"><verse number="42" style="v" sid="ACT 13:42"/>उनके बाहर निकलते समय लोग उनसे विनती करने लगे, कि अगले सब्त के दिन हमें ये बातें फिर सुनाई जाएँ।
 <verse eid="ACT 13:42"/><verse number="43" style="v" sid="ACT 13:43"/>और जब आराधनालय उठ गई तो यहूदियों और यहूदी मत में आए हुए भक्तों में से बहुत से पौलुस और बरनबास के पीछे हो लिए; और उन्होंने उनसे बातें करके समझाया, कि परमेश्वर के अनुग्रह में बने रहो।
@@ -840,16 +840,16 @@
 <verse eid="ACT 13:45"/><verse number="46" style="v" sid="ACT 13:46"/>तब पौलुस और बरनबास ने निडर होकर कहा, “अवश्य था, कि परमेश्वर का वचन पहले तुम्हें सुनाया जाता; परन्तु जबकि तुम उसे दूर करते हो, और अपने को अनन्त जीवन के योग्य नहीं ठहराते, तो अब, हम अन्यजातियों की ओर फिरते हैं।
 <verse eid="ACT 13:46"/><verse number="47" style="v" sid="ACT 13:47"/>क्योंकि प्रभु ने हमें यह आज्ञा दी है,
 </para>
-  <para style="q">‘मैंने तुझे अन्यजातियों के लिये ज्योति ठहराया है,
+  <para style="q" vid="ACT 13:47">‘मैंने तुझे अन्यजातियों के लिये ज्योति ठहराया है,
 </para>
-  <para style="q">ताकि तू पृथ्वी की छोर तक उद्धार का द्वार हो।’” <char style="bdit" closed="true">(यशा. 49:6) </char>
+  <para style="q" vid="ACT 13:47">ताकि तू पृथ्वी की छोर तक उद्धार का द्वार हो।’” <char style="bdit" closed="true">(यशा. 49:6) </char>
 <verse eid="ACT 13:47"/></para>
   <para style="p"><verse number="48" style="v" sid="ACT 13:48"/>यह सुनकर अन्यजाति आनन्दित हुए, और परमेश्वर के वचन की बड़ाई करने लगे, और जितने अनन्त जीवन के लिये ठहराए गए थे, उन्होंने विश्वास किया।
 <verse eid="ACT 13:48"/><verse number="49" style="v" sid="ACT 13:49"/>तब प्रभु का वचन उस सारे देश में फैलने लगा।
 <verse eid="ACT 13:49"/><verse number="50" style="v" sid="ACT 13:50"/>परन्तु यहूदियों ने भक्त और कुलीन स्त्रियों को और नगर के प्रमुख लोगों को भड़काया, और पौलुस और बरनबास पर उपद्रव करवाकर उन्हें अपनी सीमा से बाहर निकाल दिया।
 <verse eid="ACT 13:50"/><verse number="51" style="v" sid="ACT 13:51"/>तब वे उनके सामने अपने पाँवों की धूल झाड़कर इकुनियुम को चले गए।
 <verse eid="ACT 13:51"/><verse number="52" style="v" sid="ACT 13:52"/>और चेले आनन्द से और पवित्र आत्मा से परिपूर्ण होते रहे।
-<verse eid="ACT 13:52"/><verse eid="ACT 13:52"/></para>
+<verse eid="ACT 13:52"/></para>
   <chapter eid="ACT 13"/>
   <chapter number="14" style="c" sid="ACT 14"/>
   <para style="s">पौलुस और बरनबास का इकुनियुम में विरोध
@@ -862,7 +862,7 @@
 <verse eid="ACT 14:5"/><verse number="6" style="v" sid="ACT 14:6"/>तो वे इस बात को जान गए, और <char style="it" closed="true">लुकाउनिया</char><note style="f" caller="+"> <char style="fr" closed="false">14:6 </char><char style="fq" closed="false">लुकाउनिया: </char><char style="ft" closed="false">लुकाउनिया आसिया माइनर के प्रान्तों में से एक था। </char></note> के लुस्त्रा और दिरबे नगरों में, और आस-पास के प्रदेशों में भाग गए।
 <verse eid="ACT 14:6"/><verse number="7" style="v" sid="ACT 14:7"/>और वहाँ सुसमाचार सुनाने लगे।
 <verse eid="ACT 14:7"/></para>
-  <para style="s">लुस्त्रा में एक लँगड़े का चंगा होना
+  <para style="s" vid="ACT 14:7">लुस्त्रा में एक लँगड़े का चंगा होना
 </para>
   <para style="p"><verse number="8" style="v" sid="ACT 14:8"/>लुस्त्रा में एक मनुष्य बैठा था, जो पाँवों का निर्बल था। वह जन्म ही से लँगड़ा था, और कभी न चला था।
 <verse eid="ACT 14:8"/><verse number="9" style="v" sid="ACT 14:9"/>वह पौलुस को बातें करते सुन रहा था और पौलुस ने उसकी ओर टकटकी लगाकर देखा कि इसको चंगा हो जाने का विश्वास है।
@@ -879,7 +879,7 @@
   <para style="p"><verse number="19" style="v" sid="ACT 14:19"/>परन्तु कितने यहूदियों ने अन्ताकिया और इकुनियुम से आकर लोगों को अपनी ओर कर लिया, और पौलुस पर पथराव किया, और मरा समझकर उसे नगर के बाहर घसीट ले गए।
 <verse eid="ACT 14:19"/><verse number="20" style="v" sid="ACT 14:20"/>पर जब चेले उसकी चारों ओर आ खड़े हुए, तो वह उठकर नगर में गया और दूसरे दिन बरनबास के साथ दिरबे को चला गया।
 <verse eid="ACT 14:20"/></para>
-  <para style="s">सीरिया के अन्ताकिया को लौटना
+  <para style="s" vid="ACT 14:20">सीरिया के अन्ताकिया को लौटना
 </para>
   <para style="p"><verse number="21" style="v" sid="ACT 14:21"/>और वे उस नगर के लोगों को सुसमाचार सुनाकर, और बहुत से चेले बनाकर, लुस्त्रा और इकुनियुम और अन्ताकिया को लौट आए।
 <verse eid="ACT 14:21"/><verse number="22" style="v" sid="ACT 14:22"/>और चेलों के मन को स्थिर करते रहे और यह उपदेश देते थे कि विश्वास में बने रहो; और यह कहते थे, “हमें बड़े क्लेश उठाकर परमेश्वर के राज्य में प्रवेश करना होगा।”
@@ -890,7 +890,7 @@
 <verse eid="ACT 14:25"/><verse number="26" style="v" sid="ACT 14:26"/>और वहाँ से जहाज द्वारा अन्ताकिया गये, जहाँ वे उस काम के लिये जो उन्होंने पूरा किया था परमेश्वर के अनुग्रह में सौंपे गए।
 <verse eid="ACT 14:26"/><verse number="27" style="v" sid="ACT 14:27"/>वहाँ पहुँचकर, उन्होंने कलीसिया इकट्ठी की और बताया, कि परमेश्वर ने हमारे साथ होकर कैसे बड़े-बड़े काम किए! और अन्यजातियों के लिये <char style="it" closed="true">विश्वास का द्वार खोल दिया</char><note style="f" caller="+"> <char style="fr" closed="false">14:27 </char><char style="fq" closed="false">विश्वास का द्वार खोल दिया: </char><char style="ft" closed="false">अन्यजातियों को सुसमाचार प्रचार करने का एक अवसर सुसज्जित था।</char></note>।
 <verse eid="ACT 14:27"/><verse number="28" style="v" sid="ACT 14:28"/>और वे चेलों के साथ बहुत दिन तक रहे।
-<verse eid="ACT 14:28"/><verse eid="ACT 14:28"/></para>
+<verse eid="ACT 14:28"/></para>
   <chapter eid="ACT 14"/>
   <chapter number="15" style="c" sid="ACT 15"/>
   <para style="s">यरूशलेम की सभा
@@ -910,7 +910,7 @@
 <verse eid="ACT 15:11"/></para>
   <para style="p"><verse number="12" style="v" sid="ACT 15:12"/>तब सारी सभा चुपचाप होकर बरनबास और पौलुस की सुनने लगी, कि परमेश्वर ने उनके द्वारा अन्यजातियों में कैसे-कैसे बड़े चिन्ह, और अद्भुत काम दिखाए।
 <verse eid="ACT 15:12"/></para>
-  <para style="s">याकूब का निर्णय
+  <para style="s" vid="ACT 15:12">याकूब का निर्णय
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 15:13"/>जब वे चुप हुए, तो याकूब कहने लगा, “हे भाइयों, मेरी सुनो।
 <verse eid="ACT 15:13"/><verse number="14" style="v" sid="ACT 15:14"/>शमौन ने बताया, कि परमेश्वर ने पहले-पहल अन्यजातियों पर कैसी कृपादृष्टि की, कि उनमें से अपने नाम के लिये एक लोग बना ले।
@@ -918,9 +918,9 @@
 <verse eid="ACT 15:15"/></para>
   <para style="q"><verse number="16" style="v" sid="ACT 15:16"/>‘इसके बाद मैं फिर आकर दाऊद का गिरा हुआ डेरा उठाऊँगा,
 </para>
-  <para style="q">और उसके खंडहरों को फिर बनाऊँगा,
+  <para style="q" vid="ACT 15:16">और उसके खंडहरों को फिर बनाऊँगा,
 </para>
-  <para style="q">और उसे खड़ा करूँगा, <char style="bdit" closed="true">(यिर्म. 12:15) </char>
+  <para style="q" vid="ACT 15:16">और उसे खड़ा करूँगा, <char style="bdit" closed="true">(यिर्म. 12:15) </char>
 <verse eid="ACT 15:16"/></para>
   <para style="q"><verse number="17" style="v" sid="ACT 15:17"/>इसलिए कि शेष मनुष्य, अर्थात् सब अन्यजाति जो मेरे नाम के कहलाते हैं, प्रभु को ढूँढ़ें,
 <verse eid="ACT 15:17"/></para>
@@ -930,7 +930,7 @@
 <verse eid="ACT 15:19"/><verse number="20" style="v" sid="ACT 15:20"/>परन्तु उन्हें लिख भेजें, कि वे <char style="it" closed="true">मूरतों की अशुद्धताओं</char><note style="f" caller="+"> <char style="fr" closed="false">15:20 </char><char style="fq" closed="false">मूरतों की अशुद्धताओं: </char><char style="ft" closed="false">अशुद्ध का मतलब किसी भी तरह का अपवित्रीकरण। परन्तु यहाँ स्पष्ट रूप से निरुपित किया गया है कि उन पशुओं का माँस जो मूरतों को बलिदान किया गया था।</char></note> और व्यभिचार और गला घोंटे हुओं के माँस से और लहू से परे रहें। <char style="bdit" closed="true">(उत्प. 9:4, लैव्य. 3:17, लैव्य. 17:10-14) </char>
 <verse eid="ACT 15:20"/><verse number="21" style="v" sid="ACT 15:21"/>क्योंकि पुराने समय से नगर-नगर मूसा की व्यवस्था के प्रचार करनेवाले होते चले आए है, और वह हर सब्त के दिन आराधनालय में पढ़ी जाती है।”
 <verse eid="ACT 15:21"/></para>
-  <para style="s">गैर-यहूदी विश्वासियों को पत्र
+  <para style="s" vid="ACT 15:21">गैर-यहूदी विश्वासियों को पत्र
 </para>
   <para style="p"><verse number="22" style="v" sid="ACT 15:22"/>तब सारी कलीसिया सहित प्रेरितों और प्राचीनों को अच्छा लगा, कि अपने में से कुछ मनुष्यों को चुनें, अर्थात् यहूदा, जो बरसब्बास कहलाता है, और सीलास को जो भाइयों में मुखिया थे; और उन्हें पौलुस और बरनबास के साथ अन्ताकिया को भेजें।
 <verse eid="ACT 15:22"/><verse number="23" style="v" sid="ACT 15:23"/>और उन्होंने उनके हाथ यह लिख भेजा: “अन्ताकिया और सीरिया और किलिकिया के रहनेवाले भाइयों को जो अन्यजातियों में से हैं, प्रेरितों और प्राचीन भाइयों का नमस्कार!
@@ -948,18 +948,18 @@
 <verse eid="ACT 15:33"/><verse number="34" style="v" sid="ACT 15:34"/>(परन्तु सीलास को वहाँ रहना अच्छा लगा।)
 <verse eid="ACT 15:34"/><verse number="35" style="v" sid="ACT 15:35"/>और पौलुस और बरनबास अन्ताकिया में रह गए: और अन्य बहुत से लोगों के साथ प्रभु के वचन का उपदेश करते और सुसमाचार सुनाते रहे।
 <verse eid="ACT 15:35"/></para>
-  <para style="s">पौलुस और बरनबास में मतभेद
+  <para style="s" vid="ACT 15:35">पौलुस और बरनबास में मतभेद
 </para>
   <para style="p"><verse number="36" style="v" sid="ACT 15:36"/>कुछ दिन बाद पौलुस ने बरनबास से कहा, “जिन-जिन नगरों में हमने प्रभु का वचन सुनाया था, आओ, फिर उनमें चलकर अपने भाइयों को देखें कि कैसे हैं।”
 <verse eid="ACT 15:36"/><verse number="37" style="v" sid="ACT 15:37"/>तब बरनबास ने यूहन्ना को जो मरकुस कहलाता है, साथ लेने का विचार किया।
 <verse eid="ACT 15:37"/><verse number="38" style="v" sid="ACT 15:38"/>परन्तु पौलुस ने उसे जो पंफूलिया में उनसे अलग हो गया था, और काम पर उनके साथ न गया, साथ ले जाना अच्छा न समझा।
 <verse eid="ACT 15:38"/><verse number="39" style="v" sid="ACT 15:39"/>अतः ऐसा विवाद उठा कि वे एक दूसरे से अलग हो गए; और बरनबास, मरकुस को लेकर जहाज से साइप्रस को चला गया।
 <verse eid="ACT 15:39"/></para>
-  <para style="s">पौलुस की (सीलास के साथ) द्वितीय प्रचार-यात्रा
+  <para style="s" vid="ACT 15:39">पौलुस की (सीलास के साथ) द्वितीय प्रचार-यात्रा
 </para>
   <para style="p"><verse number="40" style="v" sid="ACT 15:40"/>परन्तु पौलुस ने सीलास को चुन लिया, और भाइयों से परमेश्वर के अनुग्रह में सौंपा जाकर वहाँ से चला गया।
 <verse eid="ACT 15:40"/><verse number="41" style="v" sid="ACT 15:41"/>और कलीसियाओं को स्थिर करता हुआ, सीरिया और किलिकिया से होते हुए निकला।
-<verse eid="ACT 15:41"/><verse eid="ACT 15:41"/></para>
+<verse eid="ACT 15:41"/></para>
   <chapter eid="ACT 15"/>
   <chapter number="16" style="c" sid="ACT 16"/>
   <para style="s">पौलुस और तीमुथियुस
@@ -970,7 +970,7 @@
 <verse eid="ACT 16:3"/><verse number="4" style="v" sid="ACT 16:4"/>और नगर-नगर जाते हुए वे उन विधियों को जो यरूशलेम के प्रेरितों और प्राचीनों ने ठहराई थीं, मानने के लिये उन्हें पहुँचाते जाते थे।
 <verse eid="ACT 16:4"/><verse number="5" style="v" sid="ACT 16:5"/>इस प्रकार कलीसियाएँ विश्वास में स्थिर होती गई और गिनती में प्रतिदिन बढ़ती गई।
 <verse eid="ACT 16:5"/></para>
-  <para style="s">पौलुस का दर्शन
+  <para style="s" vid="ACT 16:5">पौलुस का दर्शन
 </para>
   <para style="p"><verse number="6" style="v" sid="ACT 16:6"/>और वे फ्रूगिया और गलातिया प्रदेशों में से होकर गए, क्योंकि पवित्र आत्मा ने उन्हें आसिया में वचन सुनाने से मना किया।
 <verse eid="ACT 16:6"/><verse number="7" style="v" sid="ACT 16:7"/>और उन्होंने <char style="it" closed="true">मूसिया</char><note style="f" caller="+"> <char style="fr" closed="false">16:7 </char><char style="fq" closed="false">मूसिया: </char><char style="ft" closed="false">यह आसिया माइनर का एक प्रांत था, जिसके उत्तर में प्रोपोंतिस था।</char></note> के निकट पहुँचकर, बितूनिया में जाना चाहा; परन्तु यीशु के आत्मा ने उन्हें जाने न दिया।
@@ -982,12 +982,12 @@
 <verse eid="ACT 16:11"/><verse number="12" style="v" sid="ACT 16:12"/>वहाँ से हम <char style="it" closed="true">फिलिप्पी</char><note style="f" caller="+"> <char style="fr" closed="false">16:12 </char><char style="fq" closed="false">फिलिप्पी: </char><char style="ft" closed="false">इस नगर का भूतपूर्व नाम दाथोस था। सिकंदर महान के पिता, फिलिप के द्वारा इसकी मरम्मत और विभूषित हुई थी।</char></note> में पहुँचे, जो मकिदुनिया प्रान्त का मुख्य नगर, और रोमियों की बस्ती है; और हम उस नगर में कुछ दिन तक रहे।
 <verse eid="ACT 16:12"/><verse number="13" style="v" sid="ACT 16:13"/>सब्त के दिन हम नगर के फाटक के बाहर नदी के किनारे यह समझकर गए कि वहाँ प्रार्थना करने का स्थान होगा; और बैठकर उन स्त्रियों से जो इकट्ठी हुई थीं, बातें करने लगे।
 <verse eid="ACT 16:13"/></para>
-  <para style="s">यूरोप कि प्रथम विश्वासी
+  <para style="s" vid="ACT 16:13">यूरोप कि प्रथम विश्वासी
 </para>
   <para style="p"><verse number="14" style="v" sid="ACT 16:14"/>और लुदिया नाम थुआतीरा नगर की बैंगनी कपड़े बेचनेवाली एक भक्त स्त्री सुन रही थी, और प्रभु ने उसका मन खोला, ताकि पौलुस की बातों पर ध्यान लगाए।
 <verse eid="ACT 16:14"/><verse number="15" style="v" sid="ACT 16:15"/>और जब उसने अपने घराने समेत बपतिस्मा लिया, तो उसने विनती की, “यदि तुम मुझे प्रभु की विश्वासिनी समझते हो, तो चलकर मेरे घर में रहो,” और वह हमें मनाकर ले गई।
 <verse eid="ACT 16:15"/></para>
-  <para style="s">दुष्ट आत्मा से छुटकारा
+  <para style="s" vid="ACT 16:15">दुष्ट आत्मा से छुटकारा
 </para>
   <para style="p"><verse number="16" style="v" sid="ACT 16:16"/>जब हम प्रार्थना करने की जगह जा रहे थे, तो हमें एक दासी मिली, जिसमें भावी कहनेवाली आत्मा थी; और भावी कहने से अपने स्वामियों के लिये बहुत कुछ कमा लाती थी।
 <verse eid="ACT 16:16"/><verse number="17" style="v" sid="ACT 16:17"/>वह पौलुस के और हमारे पीछे आकर चिल्लाने लगी, “ये मनुष्य परमप्रधान परमेश्वर के दास हैं, जो हमें उद्धार के मार्ग की कथा सुनाते हैं।”
@@ -997,13 +997,13 @@
 <verse eid="ACT 16:19"/><verse number="20" style="v" sid="ACT 16:20"/>और उन्हें फौजदारी के हाकिमों के पास ले जाकर कहा, “ये लोग जो यहूदी हैं, हमारे नगर में बड़ी हलचल मचा रहे हैं; <char style="bdit" closed="true">(1 राजा. 18:17) </char>
 <verse eid="ACT 16:20"/><verse number="21" style="v" sid="ACT 16:21"/>और ऐसी रीतियाँ बता रहे हैं, जिन्हें ग्रहण करना या मानना हम रोमियों के लिये ठीक नहीं।”
 <verse eid="ACT 16:21"/></para>
-  <para style="s">पौलुस और सीलास बन्दीगृह में
+  <para style="s" vid="ACT 16:21">पौलुस और सीलास बन्दीगृह में
 </para>
   <para style="p"><verse number="22" style="v" sid="ACT 16:22"/>तब भीड़ के लोग उनके विरोध में इकट्ठे होकर चढ़ आए, और हाकिमों ने उनके कपड़े फाड़कर उतार डाले, और उन्हें बेंत मारने की आज्ञा दी।
 <verse eid="ACT 16:22"/><verse number="23" style="v" sid="ACT 16:23"/>और बहुत बेंत लगवाकर उन्होंने उन्हें बन्दीगृह में डाल दिया और दरोगा को आज्ञा दी कि उन्हें सावधानी से रखे।
 <verse eid="ACT 16:23"/><verse number="24" style="v" sid="ACT 16:24"/>उसने ऐसी आज्ञा पाकर उन्हें भीतर की कोठरी में रखा और उनके पाँव काठ में ठोंक दिए।
 <verse eid="ACT 16:24"/></para>
-  <para style="s">पौलुस और सीलास को बन्दीगृह से छुटकारा
+  <para style="s" vid="ACT 16:24">पौलुस और सीलास को बन्दीगृह से छुटकारा
 </para>
   <para style="p"><verse number="25" style="v" sid="ACT 16:25"/>आधी रात के लगभग पौलुस और सीलास प्रार्थना करते हुए परमेश्वर के भजन गा रहे थे, और कैदी उनकी सुन रहे थे।
 <verse eid="ACT 16:25"/><verse number="26" style="v" sid="ACT 16:26"/>कि इतने में अचानक एक बड़ा भूकम्प हुआ, यहाँ तक कि बन्दीगृह की नींव हिल गई, और तुरन्त सब द्वार खुल गए; और सब के बन्धन खुल गए।
@@ -1011,7 +1011,7 @@
 <verse eid="ACT 16:27"/><verse number="28" style="v" sid="ACT 16:28"/>परन्तु पौलुस ने ऊँचे शब्द से पुकारकर कहा, “अपने आपको कुछ हानि न पहुँचा, क्योंकि हम सब यहीं हैं।”
 <verse eid="ACT 16:28"/><verse number="29" style="v" sid="ACT 16:29"/>तब वह दिया मँगवाकर भीतर आया और काँपता हुआ पौलुस और सीलास के आगे गिरा;
 <verse eid="ACT 16:29"/></para>
-  <para style="s">दरोगा का हृदय परिवर्तन
+  <para style="s" vid="ACT 16:29">दरोगा का हृदय परिवर्तन
 </para>
   <para style="p"><verse number="30" style="v" sid="ACT 16:30"/>और उन्हें बाहर लाकर कहा, “हे सज्जनों, उद्धार पाने के लिये मैं क्या करूँ?”
 <verse eid="ACT 16:30"/><verse number="31" style="v" sid="ACT 16:31"/>उन्होंने कहा, “प्रभु यीशु मसीह पर विश्वास कर, तो तू और तेरा घराना उद्धार पाएगा।”
@@ -1025,7 +1025,7 @@
 <verse eid="ACT 16:37"/><verse number="38" style="v" sid="ACT 16:38"/>सिपाहियों ने ये बातें हाकिमों से कह दीं, और वे यह सुनकर कि रोमी हैं, डर गए,
 <verse eid="ACT 16:38"/><verse number="39" style="v" sid="ACT 16:39"/>और आकर उन्हें मनाया, और बाहर ले जाकर विनती की, कि नगर से चले जाएँ।
 <verse eid="ACT 16:39"/><verse number="40" style="v" sid="ACT 16:40"/>वे बन्दीगृह से निकलकर लुदिया के यहाँ गए, और भाइयों से भेंट करके उन्हें शान्ति दी, और चले गए।
-<verse eid="ACT 16:40"/><verse eid="ACT 16:40"/></para>
+<verse eid="ACT 16:40"/></para>
   <chapter eid="ACT 16"/>
   <chapter number="17" style="c" sid="ACT 17"/>
   <para style="s">थिस्सलुनीके नगर में पौलुस और सीलास
@@ -1040,7 +1040,7 @@
 <verse eid="ACT 17:7"/><verse number="8" style="v" sid="ACT 17:8"/>जब भीड़ और नगर के हाकिमों ने ये बातें सुनीं, तो वे परेशान हो गये।
 <verse eid="ACT 17:8"/><verse number="9" style="v" sid="ACT 17:9"/>और उन्होंने यासोन और बाकी लोगों को जमानत पर छोड़ दिया।
 <verse eid="ACT 17:9"/></para>
-  <para style="s">बिरीया नगर में पौलुस और सीलास
+  <para style="s" vid="ACT 17:9">बिरीया नगर में पौलुस और सीलास
 </para>
   <para style="p"><verse number="10" style="v" sid="ACT 17:10"/>भाइयों ने तुरन्त रात ही रात पौलुस और सीलास को बिरीया में भेज दिया, और वे वहाँ पहुँचकर यहूदियों के आराधनालय में गए।
 <verse eid="ACT 17:10"/><verse number="11" style="v" sid="ACT 17:11"/>ये लोग तो थिस्सलुनीके के यहूदियों से भले थे और उन्होंने बड़ी लालसा से वचन ग्रहण किया, और प्रतिदिन पवित्रशास्त्रों में ढूँढ़ते रहे कि ये बातें ऐसी ही हैं कि नहीं।
@@ -1049,7 +1049,7 @@
 <verse eid="ACT 17:13"/><verse number="14" style="v" sid="ACT 17:14"/>तब भाइयों ने तुरन्त पौलुस को विदा किया कि समुद्र के किनारे चला जाए; परन्तु सीलास और तीमुथियुस वहीं रह गए।
 <verse eid="ACT 17:14"/><verse number="15" style="v" sid="ACT 17:15"/>पौलुस के पहुँचाने वाले उसे एथेंस तक ले गए, और सीलास और तीमुथियुस के लिये यह निर्देश लेकर विदा हुए कि मेरे पास अति शीघ्र आओ।
 <verse eid="ACT 17:15"/></para>
-  <para style="s">एथेंस नगर में पौलुस
+  <para style="s" vid="ACT 17:15">एथेंस नगर में पौलुस
 </para>
   <para style="p"><verse number="16" style="v" sid="ACT 17:16"/>जब पौलुस एथेंस में उनकी प्रतीक्षा कर रहा था, तो नगर को मूरतों से भरा हुआ देखकर उसका जी जल उठा।
 <verse eid="ACT 17:16"/><verse number="17" style="v" sid="ACT 17:17"/>अतः वह आराधनालय में यहूदियों और भक्तों से और चौक में जो लोग मिलते थे, उनसे हर दिन वाद-विवाद किया करता था।
@@ -1058,7 +1058,7 @@
 <verse eid="ACT 17:19"/><verse number="20" style="v" sid="ACT 17:20"/>क्योंकि तू अनोखी बातें हमें सुनाता है, इसलिए हम जानना चाहते हैं कि इनका अर्थ क्या है?”
 <verse eid="ACT 17:20"/><verse number="21" style="v" sid="ACT 17:21"/>(इसलिए कि सब एथेंस वासी और परदेशी जो वहाँ रहते थे नई-नई बातें कहने और सुनने के सिवाय और किसी काम में समय नहीं बिताते थे।)
 <verse eid="ACT 17:21"/></para>
-  <para style="s">अरियुपगुस में पौलुस का उपदेश
+  <para style="s" vid="ACT 17:21">अरियुपगुस में पौलुस का उपदेश
 </para>
   <para style="p"><verse number="22" style="v" sid="ACT 17:22"/>तब पौलुस ने अरियुपगुस के बीच में खड़ा होकर कहा, “हे एथेंस के लोगों, मैं देखता हूँ कि तुम हर बात में देवताओं के बड़े माननेवाले हो।
 <verse eid="ACT 17:22"/><verse number="23" style="v" sid="ACT 17:23"/>क्योंकि मैं फिरते हुए तुम्हारी पूजने की वस्तुओं को देख रहा था, तो एक ऐसी वेदी भी पाई, जिस पर लिखा था, ‘अनजाने ईश्वर के लिये।’ इसलिए जिसे तुम बिना जाने पूजते हो, मैं तुम्हें उसका समाचार सुनाता हूँ।
@@ -1074,7 +1074,7 @@
   <para style="p"><verse number="32" style="v" sid="ACT 17:32"/>मरे हुओं के पुनरुत्थान की बात सुनकर कितने तो उपहास करने लगे, और कितनों ने कहा, “यह बात हम तुझ से फिर कभी सुनेंगे।”
 <verse eid="ACT 17:32"/><verse number="33" style="v" sid="ACT 17:33"/>इस पर पौलुस उनके बीच में से चला गया।
 <verse eid="ACT 17:33"/><verse number="34" style="v" sid="ACT 17:34"/>परन्तु कुछ मनुष्य उसके साथ मिल गए, और विश्वास किया; जिनमें दियुनुसियुस जो अरियुपगुस का सदस्य था, और दमरिस नामक एक स्त्री थी, और उनके साथ और भी कितने लोग थे।
-<verse eid="ACT 17:34"/><verse eid="ACT 17:34"/></para>
+<verse eid="ACT 17:34"/></para>
   <chapter eid="ACT 17"/>
   <chapter number="18" style="c" sid="ACT 18"/>
   <para style="s">कुरिन्थुस में पौलुस
@@ -1099,7 +1099,7 @@
 <verse eid="ACT 18:15"/><verse number="16" style="v" sid="ACT 18:16"/>और उसने उन्हें न्याय आसन के सामने से निकलवा दिया।
 <verse eid="ACT 18:16"/><verse number="17" style="v" sid="ACT 18:17"/>तब सब लोगों ने आराधनालय के सरदार सोस्थिनेस को पकड़ के न्याय आसन के सामने मारा। परन्तु गल्लियो ने इन बातों की कुछ भी चिन्ता न की।
 <verse eid="ACT 18:17"/></para>
-  <para style="s">अन्ताकिया को लौटना
+  <para style="s" vid="ACT 18:17">अन्ताकिया को लौटना
 </para>
   <para style="p"><verse number="18" style="v" sid="ACT 18:18"/>अतः पौलुस बहुत दिन तक वहाँ रहा, फिर भाइयों से विदा होकर किंख्रिया में इसलिए सिर मुँड़ाया, क्योंकि उसने मन्नत मानी थी और जहाज पर सीरिया को चल दिया और उसके साथ प्रिस्किल्ला और अक्विला थे। <char style="bdit" closed="true">(गिन. 6:18) </char>
 <verse eid="ACT 18:18"/><verse number="19" style="v" sid="ACT 18:19"/>और उसने <char style="it" closed="true">इफिसुस</char><note style="f" caller="+"> <char style="fr" closed="false">18:19 </char><char style="fq" closed="false">इफिसुस: </char><char style="ft" closed="false">यह नगर इओनिआ, आसिया माइनर में था, करीब 40 मील स्मुरना के दक्षिण में था।</char></note> में पहुँचकर उनको वहाँ छोड़ा, और आप ही आराधनालय में जाकर यहूदियों से विवाद करने लगा।
@@ -1107,18 +1107,18 @@
 <verse eid="ACT 18:20"/><verse number="21" style="v" sid="ACT 18:21"/>परन्तु यह कहकर उनसे विदा हुआ, “यदि परमेश्वर चाहे तो मैं तुम्हारे पास फिर आऊँगा।” तब इफिसुस से जहाज खोलकर चल दिया;
 <verse eid="ACT 18:21"/><verse number="22" style="v" sid="ACT 18:22"/>और कैसरिया में उतरकर (यरूशलेम को) गया और कलीसिया को नमस्कार करके अन्ताकिया में आया।
 <verse eid="ACT 18:22"/></para>
-  <para style="s">पौलुस का तृतीय प्रचार-यात्रा का आरम्भ
+  <para style="s" vid="ACT 18:22">पौलुस का तृतीय प्रचार-यात्रा का आरम्भ
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 18:23"/>फिर कुछ दिन रहकर वहाँ से चला गया, और एक ओर से गलातिया और फ्रूगिया में सब चेलों को स्थिर करता फिरा।
 <verse eid="ACT 18:23"/></para>
-  <para style="s">अपुल्लोस नामक विद्वान पुरुष
+  <para style="s" vid="ACT 18:23">अपुल्लोस नामक विद्वान पुरुष
 </para>
   <para style="p"><verse number="24" style="v" sid="ACT 18:24"/>अपुल्लोस नामक एक यहूदी जिसका जन्म <char style="it" closed="true">सिकन्दरिया</char><note style="f" caller="+"> <char style="fr" closed="false">18:24 </char><char style="fq" closed="false">सिकन्दरिया: </char><char style="ft" closed="false">सिकन्दरिया मिस्र का एक नगर था, इसे सिकंदर महान द्वारा स्थापित किया गया था।</char></note> में हुआ था, जो विद्वान पुरुष था और पवित्रशास्त्र को अच्छी तरह से जानता था इफिसुस में आया।
 <verse eid="ACT 18:24"/><verse number="25" style="v" sid="ACT 18:25"/>उसने प्रभु के मार्ग की शिक्षा पाई थी, और मन लगाकर यीशु के विषय में ठीक-ठीक सुनाता और सिखाता था, परन्तु वह केवल यूहन्ना के बपतिस्मा की बात जानता था।
 <verse eid="ACT 18:25"/><verse number="26" style="v" sid="ACT 18:26"/>वह आराधनालय में निडर होकर बोलने लगा, पर प्रिस्किल्ला और अक्विला उसकी बातें सुनकर, उसे अपने यहाँ ले गए और परमेश्वर का मार्ग उसको और भी स्पष्ट रूप से बताया।
 <verse eid="ACT 18:26"/><verse number="27" style="v" sid="ACT 18:27"/>और जब उसने निश्चय किया कि पार उतरकर अखाया को जाए तो भाइयों ने उसे ढाढ़स देकर चेलों को लिखा कि वे उससे अच्छी तरह मिलें, और उसने पहुँचकर वहाँ उन लोगों की बड़ी सहायता की जिन्होंने अनुग्रह के कारण विश्वास किया था।
 <verse eid="ACT 18:27"/><verse number="28" style="v" sid="ACT 18:28"/>अपुल्लोस ने अपनी शक्ति और कौशल के साथ यहूदियों को सार्वजनिक रूप से अभिभूत किया, पवित्रशास्त्र से प्रमाण दे देकर कि यीशु ही मसीह है।
-<verse eid="ACT 18:28"/><verse eid="ACT 18:28"/></para>
+<verse eid="ACT 18:28"/></para>
   <chapter eid="ACT 18"/>
   <chapter number="19" style="c" sid="ACT 19"/>
   <para style="s">इफिसुस में पौलुस
@@ -1135,7 +1135,7 @@
 <verse eid="ACT 19:8"/><verse number="9" style="v" sid="ACT 19:9"/>परन्तु जब कुछ लोगों ने कठोर होकर उसकी नहीं मानी वरन् लोगों के सामने इस पंथ को बुरा कहने लगे, तो उसने उनको छोड़कर चेलों को अलग कर लिया, और प्रतिदिन तुरन्नुस की पाठशाला में वाद-विवाद किया करता था।
 <verse eid="ACT 19:9"/><verse number="10" style="v" sid="ACT 19:10"/>दो वर्ष तक यही होता रहा, यहाँ तक कि आसिया के रहनेवाले क्या यहूदी, क्या यूनानी सब ने प्रभु का वचन सुन लिया।
 <verse eid="ACT 19:10"/></para>
-  <para style="s">इफिसुस में सामर्थ्य के अनोखे काम
+  <para style="s" vid="ACT 19:10">इफिसुस में सामर्थ्य के अनोखे काम
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 19:11"/>और परमेश्वर पौलुस के हाथों से सामर्थ्य के अद्भुत काम दिखाता था।
 <verse eid="ACT 19:11"/><verse number="12" style="v" sid="ACT 19:12"/>यहाँ तक कि रूमाल और अँगोछे उसकी देह से स्पर्श कराकर बीमारों पर डालते थे, और उनकी बीमारियाँ दूर हो जाती थी; और दुष्टात्माएँ उनमें से निकल जाया करती थीं।
@@ -1151,7 +1151,7 @@
   <para style="p"><verse number="21" style="v" sid="ACT 19:21"/>जब ये बातें हो चुकी तो पौलुस ने आत्मा में ठाना कि <char style="it" closed="true">मकिदुनिया और अखाया</char><note style="f" caller="+"> <char style="fr" closed="false">19:21 </char><char style="fq" closed="false">मकिदुनिया और अखाया: </char><char style="ft" closed="false">इन स्थानों में उन्होंने उत्कर्षित कलीसियाओं की स्थापना की थी।</char></note> से होकर यरूशलेम को जाऊँ, और कहा, “वहाँ जाने के बाद मुझे रोम को भी देखना अवश्य है।”
 <verse eid="ACT 19:21"/><verse number="22" style="v" sid="ACT 19:22"/>इसलिए अपनी सेवा करनेवालों में से तीमुथियुस और इरास्तुस को मकिदुनिया में भेजकर आप कुछ दिन आसिया में रह गया।
 <verse eid="ACT 19:22"/></para>
-  <para style="s">इफिसुस में उपद्रव
+  <para style="s" vid="ACT 19:22">इफिसुस में उपद्रव
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 19:23"/>उस समय उस पन्थ के विषय में बड़ा हुल्लड़ हुआ।
 <verse eid="ACT 19:23"/><verse number="24" style="v" sid="ACT 19:24"/>क्योंकि दिमेत्रियुस नाम का एक सुनार अरतिमिस के चाँदी के मन्दिर बनवाकर, कारीगरों को बहुत काम दिलाया करता था।
@@ -1173,7 +1173,7 @@
 <verse eid="ACT 19:38"/><verse number="39" style="v" sid="ACT 19:39"/>परन्तु यदि तुम किसी और बात के विषय में कुछ पूछना चाहते हो, तो नियत सभा में फैसला किया जाएगा।
 <verse eid="ACT 19:39"/><verse number="40" style="v" sid="ACT 19:40"/>क्योंकि आज के बलवे के कारण हम पर दोष लगाए जाने का डर है, इसलिए कि इसका कोई कारण नहीं, अतः हम इस भीड़ के इकट्ठा होने का कोई उत्तर न दे सकेंगे।”
 <verse eid="ACT 19:40"/><verse number="41" style="v" sid="ACT 19:41"/>और यह कह के उसने सभा को विदा किया।
-<verse eid="ACT 19:41"/><verse eid="ACT 19:41"/></para>
+<verse eid="ACT 19:41"/></para>
   <chapter eid="ACT 19"/>
   <chapter number="20" style="c" sid="ACT 20"/>
   <para style="s">मकिदुनिया, यूनान और त्रोआस में पौलुस
@@ -1185,7 +1185,7 @@
 <verse eid="ACT 20:4"/><verse number="5" style="v" sid="ACT 20:5"/>पर वे आगे जाकर त्रोआस में हमारी प्रतीक्षा करते रहे।
 <verse eid="ACT 20:5"/><verse number="6" style="v" sid="ACT 20:6"/>और हम अख़मीरी रोटी के दिनों के बाद फिलिप्पी से जहाज पर चढ़कर पाँच दिन में त्रोआस में उनके पास पहुँचे, और सात दिन तक वहीं रहे।
 <verse eid="ACT 20:6"/></para>
-  <para style="s">यूतुखुस का जिलाया जाना
+  <para style="s" vid="ACT 20:6">यूतुखुस का जिलाया जाना
 </para>
   <para style="p"><verse number="7" style="v" sid="ACT 20:7"/>सप्ताह के पहले दिन जब हम रोटी तोड़ने के लिये इकट्ठे हुए, तो पौलुस ने जो दूसरे दिन चले जाने पर था, उनसे बातें की, और आधी रात तक उपदेश देता रहा।
 <verse eid="ACT 20:7"/><verse number="8" style="v" sid="ACT 20:8"/>जिस अटारी पर हम इकट्ठे थे, उसमें बहुत दीये जल रहे थे।
@@ -1194,14 +1194,14 @@
 <verse eid="ACT 20:10"/><verse number="11" style="v" sid="ACT 20:11"/>और ऊपर जाकर रोटी तोड़ी और खाकर इतनी देर तक उनसे बातें करता रहा कि पौ फट गई; फिर वह चला गया।
 <verse eid="ACT 20:11"/><verse number="12" style="v" sid="ACT 20:12"/>और वे उस जवान को जीवित ले आए, और बहुत शान्ति पाई।
 <verse eid="ACT 20:12"/></para>
-  <para style="s">त्रोआस से मीलेतुस की यात्रा
+  <para style="s" vid="ACT 20:12">त्रोआस से मीलेतुस की यात्रा
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 20:13"/>हम पहले से जहाज पर चढ़कर अस्सुस को इस विचार से आगे गए, कि वहाँ से हम पौलुस को चढ़ा लें क्योंकि उसने यह इसलिए ठहराया था, कि आप ही पैदल जानेवाला था।
 <verse eid="ACT 20:13"/><verse number="14" style="v" sid="ACT 20:14"/>जब वह अस्सुस में हमें मिला तो हम उसे चढ़ाकर <char style="it" closed="true">मितुलेने</char><note style="f" caller="+"> <char style="fr" closed="false">20:14 </char><char style="fq" closed="false">मितुलेने: </char><char style="ft" closed="false">यह लेसबोस के द्वीप की राजधानी थी।</char></note> में आए।
 <verse eid="ACT 20:14"/><verse number="15" style="v" sid="ACT 20:15"/>और वहाँ से जहाज खोलकर हम दूसरे दिन खियुस के सामने पहुँचे, और अगले दिन सामुस में जा पहुँचे, फिर दूसरे दिन मीलेतुस में आए।
 <verse eid="ACT 20:15"/><verse number="16" style="v" sid="ACT 20:16"/>क्योंकि पौलुस ने इफिसुस के पास से होकर जाने की ठानी थी, कि कहीं ऐसा न हो, कि उसे आसिया में देर लगे; क्योंकि वह जल्दी में था, कि यदि हो सके, तो वह पिन्तेकुस्त के दिन यरूशलेम में रहे।
 <verse eid="ACT 20:16"/></para>
-  <para style="s">इफिसुस के प्राचीनों को उपदेश
+  <para style="s" vid="ACT 20:16">इफिसुस के प्राचीनों को उपदेश
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 20:17"/>और उसने मीलेतुस से इफिसुस में कहला भेजा, और कलीसिया के प्राचीनों को बुलवाया।
 <verse eid="ACT 20:17"/><verse number="18" style="v" sid="ACT 20:18"/>जब वे उसके पास आए, तो उनसे कहा, “तुम जानते हो, कि पहले ही दिन से जब मैं आसिया में पहुँचा, मैं हर समय तुम्हारे साथ किस प्रकार रहा।
@@ -1226,7 +1226,7 @@
   <para style="p"><verse number="36" style="v" sid="ACT 20:36"/>यह कहकर उसने घुटने टेके और उन सब के साथ प्रार्थना की।
 <verse eid="ACT 20:36"/><verse number="37" style="v" sid="ACT 20:37"/>तब वे सब बहुत रोए और पौलुस के गले लिपटकर उसे चूमने लगे।
 <verse eid="ACT 20:37"/><verse number="38" style="v" sid="ACT 20:38"/>वे विशेष करके इस बात का शोक करते थे, जो उसने कही थी, कि तुम मेरा मुँह फिर न देखोगे। और उन्होंने उसे जहाज तक पहुँचाया।
-<verse eid="ACT 20:38"/><verse eid="ACT 20:38"/></para>
+<verse eid="ACT 20:38"/></para>
   <chapter eid="ACT 20"/>
   <chapter number="21" style="c" sid="ACT 21"/>
   <para style="s">यरूशलेम की यात्रा
@@ -1250,7 +1250,7 @@
   <para style="p"><verse number="15" style="v" sid="ACT 21:15"/>उन दिनों के बाद हमने तैयारी की और यरूशलेम को चल दिए।
 <verse eid="ACT 21:15"/><verse number="16" style="v" sid="ACT 21:16"/>कैसरिया के भी कुछ चेले हमारे साथ हो लिए, और मनासोन नामक साइप्रस के एक पुराने चेले को साथ ले आए, कि हम उसके यहाँ टिकें।
 <verse eid="ACT 21:16"/></para>
-  <para style="s">यरूशलेम में पौलुस का आगमन
+  <para style="s" vid="ACT 21:16">यरूशलेम में पौलुस का आगमन
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 21:17"/>जब हम यरूशलेम में पहुँचे, तब भाइयों ने बड़े आनन्द के साथ हमारा स्वागत किया।
 <verse eid="ACT 21:17"/><verse number="18" style="v" sid="ACT 21:18"/>दूसरे दिन पौलुस हमें लेकर याकूब के पास गया, जहाँ सब प्राचीन इकट्ठे थे।
@@ -1263,7 +1263,7 @@
 <verse eid="ACT 21:24"/><verse number="25" style="v" sid="ACT 21:25"/>परन्तु उन अन्यजातियों के विषय में जिन्होंने विश्वास किया है, हमने यह निर्णय करके लिख भेजा है कि वे मूर्तियों के सामने बलि किए हुए माँस से, और लहू से, और गला घोंटे हुओं के माँस से, और व्यभिचार से, बचे रहें।”
 <verse eid="ACT 21:25"/><verse number="26" style="v" sid="ACT 21:26"/>तब पौलुस उन मनुष्यों को लेकर, और दूसरे दिन उनके साथ शुद्ध होकर मन्दिर में गया, और वहाँ बता दिया, कि शुद्ध होने के दिन, अर्थात् उनमें से हर एक के लिये चढ़ावा चढ़ाए जाने तक के दिन कब पूरे होंगे। <char style="bdit" closed="true">(गिन. 6:13-21) </char>
 <verse eid="ACT 21:26"/></para>
-  <para style="s">मन्दिर में पौलुस की गिरफ्तारी
+  <para style="s" vid="ACT 21:26">मन्दिर में पौलुस की गिरफ्तारी
 </para>
   <para style="p"><verse number="27" style="v" sid="ACT 21:27"/>जब वे सात दिन पूरे होने पर थे, तो आसिया के यहूदियों ने पौलुस को मन्दिर में देखकर सब लोगों को भड़काया, और यह चिल्ला चिल्लाकर उसको पकड़ लिया,
 <verse eid="ACT 21:27"/><verse number="28" style="v" sid="ACT 21:28"/>“हे इस्राएलियों, सहायता करो; यह वही मनुष्य है, जो लोगों के, और व्यवस्था के, और इस स्थान के विरोध में हर जगह सब लोगों को सिखाता है, यहाँ तक कि यूनानियों को भी मन्दिर में लाकर उसने इस पवित्रस्थान को अपवित्र किया है।”
@@ -1280,7 +1280,7 @@
 <verse eid="ACT 21:37"/><verse number="38" style="v" sid="ACT 21:38"/>क्या तू वह मिस्री नहीं, जो इन दिनों से पहले बलवाई बनाकर चार हजार हथियार-बन्द लोगों को जंगल में ले गया?”
 <verse eid="ACT 21:38"/><verse number="39" style="v" sid="ACT 21:39"/>पौलुस ने कहा, “मैं तो तरसुस का यहूदी मनुष्य हूँ! किलिकिया के प्रसिद्ध नगर का निवासी हूँ। और मैं तुझ से विनती करता हूँ, कि मुझे लोगों से बातें करने दे।”
 <verse eid="ACT 21:39"/><verse number="40" style="v" sid="ACT 21:40"/>जब उसने आज्ञा दी, तो पौलुस ने सीढ़ी पर खड़े होकर लोगों को हाथ से संकेत किया। जब वे चुप हो गए, तो वह इब्रानी भाषा में बोलने लगा:
-<verse eid="ACT 21:40"/><verse eid="ACT 21:40"/></para>
+<verse eid="ACT 21:40"/></para>
   <chapter eid="ACT 21"/>
   <chapter number="22" style="c" sid="ACT 22"/>
   <para style="s">भीड़ में पौलुस का सन्देश
@@ -1293,7 +1293,7 @@
 <verse eid="ACT 22:3"/><verse number="4" style="v" sid="ACT 22:4"/>मैंने पुरुष और स्त्री दोनों को बाँधकर, और बन्दीगृह में डालकर, इस पंथ को यहाँ तक सताया, कि उन्हें मरवा भी डाला।
 <verse eid="ACT 22:4"/><verse number="5" style="v" sid="ACT 22:5"/>स्वयं महायाजक और सब पुरनिए गवाह हैं; कि उनमें से मैं भाइयों के नाम पर चिट्ठियाँ लेकर दमिश्क को चला जा रहा था, कि जो वहाँ हों उन्हें दण्ड दिलाने के लिये बाँधकर यरूशलेम में लाऊँ।
 <verse eid="ACT 22:5"/></para>
-  <para style="s">हृदय-परिवर्तन का वर्णन
+  <para style="s" vid="ACT 22:5">हृदय-परिवर्तन का वर्णन
 </para>
   <para style="p"><verse number="6" style="v" sid="ACT 22:6"/>“जब मैं यात्रा करके दमिश्क के निकट पहुँचा, तो ऐसा हुआ कि दोपहर के लगभग अचानक एक बड़ी ज्योति आकाश से मेरे चारों ओर चमकी।
 <verse eid="ACT 22:6"/><verse number="7" style="v" sid="ACT 22:7"/>और मैं भूमि पर गिर पड़ा: और यह वाणी सुनी, <char style="wj" closed="true">‘हे शाऊल, हे शाऊल, तू मुझे क्यों सताता है?’</char>
@@ -1323,10 +1323,10 @@
 <verse eid="ACT 22:27"/><verse number="28" style="v" sid="ACT 22:28"/>यह सुनकर सैन्य-दल के सरदार ने कहा, “मैंने रोमी होने का पद बहुत रुपये देकर पाया है।” पौलुस ने कहा, “मैं तो जन्म से रोमी हूँ।”
 <verse eid="ACT 22:28"/><verse number="29" style="v" sid="ACT 22:29"/>तब जो लोग उसे जाँचने पर थे, वे तुरन्त उसके पास से हट गए; और सैन्य-दल का सरदार भी यह जानकर कि यह रोमी है, और उसने उसे बाँधा है, डर गया।
 <verse eid="ACT 22:29"/></para>
-  <para style="s">महासभा के सामने पौलुस
+  <para style="s" vid="ACT 22:29">महासभा के सामने पौलुस
 </para>
   <para style="p"><verse number="30" style="v" sid="ACT 22:30"/>दूसरे दिन वह ठीक-ठीक जानने की इच्छा से कि यहूदी उस पर क्यों दोष लगाते हैं, इसलिए उसके बन्धन खोल दिए; और प्रधान याजकों और सारी महासभा को इकट्ठे होने की आज्ञा दी, और पौलुस को नीचे ले जाकर उनके सामने खड़ा कर दिया।
-<verse eid="ACT 22:30"/><verse eid="ACT 22:30"/></para>
+<verse eid="ACT 22:30"/></para>
   <chapter eid="ACT 22"/>
   <chapter number="23" style="c" sid="ACT 23"/>
   <para style="p"><verse number="1" style="v" sid="ACT 23:1"/>पौलुस ने महासभा की ओर टकटकी लगाकर देखा, और कहा, “हे भाइयों, मैंने आज तक परमेश्वर के लिये बिलकुल सच्चे विवेक से जीवन बिताया है।”
@@ -1335,7 +1335,7 @@
 <verse eid="ACT 23:3"/><verse number="4" style="v" sid="ACT 23:4"/>जो पास खड़े थे, उन्होंने कहा, “क्या तू परमेश्वर के महायाजक को बुरा-भला कहता है?”
 <verse eid="ACT 23:4"/><verse number="5" style="v" sid="ACT 23:5"/>पौलुस ने कहा, “हे भाइयों, मैं नहीं जानता था, कि यह महायाजक है; क्योंकि लिखा है,
 </para>
-  <para style="q">‘अपने लोगों के प्रधान को बुरा न कह।’” <char style="bdit" closed="true">(निर्ग. 22:28) </char>
+  <para style="q" vid="ACT 23:5">‘अपने लोगों के प्रधान को बुरा न कह।’” <char style="bdit" closed="true">(निर्ग. 22:28) </char>
 <verse eid="ACT 23:5"/></para>
   <para style="p"><verse number="6" style="v" sid="ACT 23:6"/>तब पौलुस ने यह जानकर, कि एक दल सदूकियों और दूसरा फरीसियों का है, महासभा में पुकारकर कहा, “हे भाइयों, मैं फरीसी और फरीसियों के वंश का हूँ, मरे हुओं की आशा और पुनरुत्थान के विषय में मेरा मुकद्दमा हो रहा है।”
 <verse eid="ACT 23:6"/><verse number="7" style="v" sid="ACT 23:7"/>जब उसने यह बात कही तो फरीसियों और सदूकियों में झगड़ा होने लगा; और सभा में फूट पड़ गई।
@@ -1345,7 +1345,7 @@
 <verse eid="ACT 23:10"/></para>
   <para style="p"><verse number="11" style="v" sid="ACT 23:11"/>उसी रात प्रभु ने उसके पास आ खड़े होकर कहा, <char style="wj" closed="true">“हे पौलुस, धैर्य रख; क्योंकि जैसी तूने यरूशलेम में मेरी गवाही दी, वैसी ही तुझे रोम में भी गवाही देनी होगी।”</char>
 <verse eid="ACT 23:11"/></para>
-  <para style="s">पौलुस की हत्या का षड्‍यंत्र
+  <para style="s" vid="ACT 23:11">पौलुस की हत्या का षड्‍यंत्र
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 23:12"/>जब दिन हुआ, तो यहूदियों ने एका किया, और शपथ खाई कि जब तक हम पौलुस को मार न डालें, यदि हम खाएँ या पीएँ तो हम पर धिक्कार।
 <verse eid="ACT 23:12"/><verse number="13" style="v" sid="ACT 23:13"/>जिन्होंने यह शपथ खाई थी, वे चालीस जन से अधिक थे।
@@ -1360,7 +1360,7 @@
 <verse eid="ACT 23:20"/><verse number="21" style="v" sid="ACT 23:21"/>परन्तु उनकी मत मानना, क्योंकि उनमें से चालीस के ऊपर मनुष्य उसकी घात में हैं, जिन्होंने यह ठान लिया है कि जब तक वे पौलुस को मार न डालें, तब तक न खाएँगे और न पीएँगे, और अब वे तैयार हैं और तेरे वचन की प्रतीक्षा कर रहे हैं।”
 <verse eid="ACT 23:21"/><verse number="22" style="v" sid="ACT 23:22"/>तब सैन्य-दल के सरदार ने जवान को यह निर्देश देकर विदा किया, “किसी से न कहना कि तूने मुझ को ये बातें बताई हैं।”
 <verse eid="ACT 23:22"/></para>
-  <para style="s">पौलुस का कैसरिया को भेजा जाना
+  <para style="s" vid="ACT 23:22">पौलुस का कैसरिया को भेजा जाना
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 23:23"/>उसने तब दो सूबेदारों को बुलाकर कहा, “दो सौ सिपाही, सत्तर सवार, और दो सौ भालैत को कैसरिया जाने के लिये तैयार कर रख, तू रात के तीसरे पहर को निकलना।
 <verse eid="ACT 23:23"/><verse number="24" style="v" sid="ACT 23:24"/>और पौलुस की सवारी के लिये घोड़े तैयार रखो कि उसे <char style="it" closed="true">फेलिक्स राज्यपाल</char><note style="f" caller="+"> <char style="fr" closed="false">23:24 </char><char style="fq" closed="false">फेलिक्स राज्यपाल: </char><char style="ft" closed="false">यहूदिया का हाकिम, उसका नाम अनतोलियाई फेलिक्स था।</char></note> के पास सुरक्षित पहुँचा दें।”
@@ -1377,7 +1377,7 @@
 <verse eid="ACT 23:32"/><verse number="33" style="v" sid="ACT 23:33"/>उन्होंने कैसरिया में पहुँचकर राज्यपाल को चिट्ठी दी; और पौलुस को भी उसके सामने खड़ा किया।
 <verse eid="ACT 23:33"/><verse number="34" style="v" sid="ACT 23:34"/>उसने पढ़कर पूछा, “यह किस प्रदेश का है?” और जब जान लिया कि किलिकिया का है;
 <verse eid="ACT 23:34"/><verse number="35" style="v" sid="ACT 23:35"/>तो उससे कहा, “जब तेरे मुद्दई भी आएँगे, तो मैं तेरा मुकद्दमा करूँगा।” और उसने उसे हेरोदेस के किले में, पहरे में रखने की आज्ञा दी।
-<verse eid="ACT 23:35"/><verse eid="ACT 23:35"/></para>
+<verse eid="ACT 23:35"/></para>
   <chapter eid="ACT 23"/>
   <chapter number="24" style="c" sid="ACT 24"/>
   <para style="s">फेलिक्स के सामने पौलुस
@@ -1393,7 +1393,7 @@
 <verse eid="ACT 24:7"/><verse number="8" style="v" sid="ACT 24:8"/>और इस पर दोष लगाने वालों को तेरे सम्मुख आने की आज्ञा दी।] इन सब बातों को जिनके विषय में हम उस पर दोष लगाते हैं, तू स्वयं उसको जाँच करके जान लेगा।”
 <verse eid="ACT 24:8"/><verse number="9" style="v" sid="ACT 24:9"/>यहूदियों ने भी उसका साथ देकर कहा, ये बातें इसी प्रकार की हैं।
 <verse eid="ACT 24:9"/></para>
-  <para style="s">फेलिक्स के सम्मुख पौलुस का प्रत्युत्तर
+  <para style="s" vid="ACT 24:9">फेलिक्स के सम्मुख पौलुस का प्रत्युत्तर
 </para>
   <para style="p"><verse number="10" style="v" sid="ACT 24:10"/>जब राज्यपाल ने पौलुस को बोलने के लिये संकेत किया तो उसने उत्तर दिया: “मैं यह जानकर कि तू बहुत वर्षों से इस जाति का न्याय करता है, आनन्द से अपना प्रत्युत्तर देता हूँ।,
 <verse eid="ACT 24:10"/><verse number="11" style="v" sid="ACT 24:11"/>तू आप जान सकता है, कि जब से मैं यरूशलेम में आराधना करने को आया, मुझे बारह दिन से ऊपर नहीं हुए।
@@ -1410,13 +1410,13 @@
 <verse eid="ACT 24:21"/><verse number="22" style="v" sid="ACT 24:22"/>फेलिक्स ने जो इस पंथ की बातें ठीक-ठीक जानता था, उन्हें यह कहकर टाल दिया, “जब सैन्य-दल का सरदार लूसियास आएगा, तो तुम्हारी बात का निर्णय करूँगा।”
 <verse eid="ACT 24:22"/><verse number="23" style="v" sid="ACT 24:23"/>और सूबेदार को आज्ञा दी, कि पौलुस को कुछ छूट में रखकर रखवाली करना, और उसके मित्रों में से किसी को भी उसकी सेवा करने से न रोकना।
 <verse eid="ACT 24:23"/></para>
-  <para style="s">पौलुस की फेलिक्स और उसकी पत्नी से बातचीत
+  <para style="s" vid="ACT 24:23">पौलुस की फेलिक्स और उसकी पत्नी से बातचीत
 </para>
   <para style="p"><verse number="24" style="v" sid="ACT 24:24"/>कुछ दिनों के बाद फेलिक्स अपनी पत्नी <char style="it" closed="true">द्रुसिल्ला</char><note style="f" caller="+"> <char style="fr" closed="false">24:24 </char><char style="fq" closed="false">द्रुसिल्ला: </char><char style="ft" closed="false">द्रुसिल्ला हेरोदेस अग्रिप्पा की बेटी थी।</char></note> को, जो यहूदिनी थी, साथ लेकर आया और पौलुस को बुलवाकर उस विश्वास के विषय में जो मसीह यीशु पर है, उससे सुना।
 <verse eid="ACT 24:24"/><verse number="25" style="v" sid="ACT 24:25"/>जब वह धार्मिकता और संयम और आनेवाले न्याय की चर्चा कर रहा था, तो फेलिक्स ने भयभीत होकर उत्तर दिया, “अभी तो जा; अवसर पाकर मैं तुझे फिर बुलाऊँगा।”
 <verse eid="ACT 24:25"/><verse number="26" style="v" sid="ACT 24:26"/>उसे पौलुस से कुछ धन मिलने की भी आशा थी; इसलिए और भी बुला-बुलाकर उससे बातें किया करता था।
 <verse eid="ACT 24:26"/><verse number="27" style="v" sid="ACT 24:27"/>परन्तु जब दो वर्ष बीत गए, तो पुरकियुस फेस्तुस, फेलिक्स की जगह पर आया, और फेलिक्स यहूदियों को खुश करने की इच्छा से पौलुस को बन्दी ही छोड़ गया।
-<verse eid="ACT 24:27"/><verse eid="ACT 24:27"/></para>
+<verse eid="ACT 24:27"/></para>
   <chapter eid="ACT 24"/>
   <chapter number="25" style="c" sid="ACT 25"/>
   <para style="s">फेस्तुस के सम्मुख
@@ -1432,13 +1432,13 @@
 <verse eid="ACT 25:7"/><verse number="8" style="v" sid="ACT 25:8"/>परन्तु पौलुस ने उत्तर दिया, “मैंने न तो यहूदियों की व्यवस्था के और न मन्दिर के, और न कैसर के विरुद्ध कोई अपराध किया है।”
 <verse eid="ACT 25:8"/><verse number="9" style="v" sid="ACT 25:9"/>तब फेस्तुस ने यहूदियों को खुश करने की इच्छा से पौलुस को उत्तर दिया, “क्या तू चाहता है कि यरूशलेम को जाए; और वहाँ मेरे सामने तेरा यह मुकद्दमा तय किया जाए?”
 <verse eid="ACT 25:9"/></para>
-  <para style="s">पौलुस का कैसर की दुहाई देना
+  <para style="s" vid="ACT 25:9">पौलुस का कैसर की दुहाई देना
 </para>
   <para style="p"><verse number="10" style="v" sid="ACT 25:10"/>पौलुस ने कहा, “मैं कैसर के न्याय आसन के सामने खड़ा हूँ; मेरे मुकद्दमे का यहीं फैसला होना चाहिए। जैसा तू अच्छी तरह जानता है, यहूदियों का मैंने कुछ अपराध नहीं किया।
 <verse eid="ACT 25:10"/><verse number="11" style="v" sid="ACT 25:11"/>यदि अपराधी हूँ और मार डाले जाने योग्य कोई काम किया है, तो मरने से नहीं मुकरता; परन्तु जिन बातों का ये मुझ पर दोष लगाते हैं, यदि उनमें से कोई बात सच न ठहरे, तो कोई मुझे उनके हाथ नहीं सौंप सकता। मैं कैसर की दुहाई देता हूँ।”
 <verse eid="ACT 25:11"/><verse number="12" style="v" sid="ACT 25:12"/>तब फेस्तुस ने मंत्रियों की सभा के साथ विचार करके उत्तर दिया, “तूने कैसर की दुहाई दी है, तो तू कैसर के पास ही जाएगा।”
 <verse eid="ACT 25:12"/></para>
-  <para style="s">अग्रिप्पा के सम्मुख पौलुस
+  <para style="s" vid="ACT 25:12">अग्रिप्पा के सम्मुख पौलुस
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 25:13"/>कुछ दिन बीतने के बाद <char style="it" closed="true">अग्रिप्पा राजा</char><note style="f" caller="+"> <char style="fr" closed="false">25:13 </char><char style="fq" closed="false">अग्रिप्पा राजा: </char><char style="ft" closed="false">यह अग्रिप्पा हेरोदेस अग्रिप्पा का पुत्र था प्रेरित 12:1, और हेरोदेस महान का प्रपौत्र था।</char></note> और बिरनीके ने कैसरिया में आकर फेस्तुस से भेंट की।
 <verse eid="ACT 25:13"/><verse number="14" style="v" sid="ACT 25:14"/>उनके बहुत दिन वहाँ रहने के बाद फेस्तुस ने पौलुस के विषय में राजा को बताया, “एक मनुष्य है, जिसे फेलिक्स बन्दी छोड़ गया है।
@@ -1456,7 +1456,7 @@
 <verse eid="ACT 25:24"/><verse number="25" style="v" sid="ACT 25:25"/>परन्तु मैंने जान लिया कि उसने ऐसा कुछ नहीं किया कि मार डाला जाए; और जबकि उसने आप ही महाराजाधिराज की दुहाई दी, तो मैंने उसे भेजने का निर्णय किया।
 <verse eid="ACT 25:25"/><verse number="26" style="v" sid="ACT 25:26"/>परन्तु मैंने उसके विषय में <char style="it" closed="true">कोई ठीक बात नहीं पाई कि महाराजाधिराज को लिखूँ</char><note style="f" caller="+"> <char style="fr" closed="false">25:26 </char><char style="fq" closed="false">कोई ठीक बात नहीं पाई कि महाराजाधिराज को लिखूँ: </char><char style="ft" closed="false">लिखने के लिए कुछ भी निश्चित और सुव्यवस्थित नहीं। वे रोमन कानून के विरुद्ध किसी भी अपराध में पौलुस को दोषी नहीं ठहरा पाए।</char></note>, इसलिए मैं उसे तुम्हारे सामने और विशेष करके हे राजा अग्रिप्पा तेरे सामने लाया हूँ, कि जाँचने के बाद मुझे कुछ लिखने को मिले।
 <verse eid="ACT 25:26"/><verse number="27" style="v" sid="ACT 25:27"/>क्योंकि बन्दी को भेजना और जो दोष उस पर लगाए गए, उन्हें न बताना, मुझे व्यर्थ समझ पड़ता है।”
-<verse eid="ACT 25:27"/><verse eid="ACT 25:27"/></para>
+<verse eid="ACT 25:27"/></para>
   <chapter eid="ACT 25"/>
   <chapter number="26" style="c" sid="ACT 26"/>
   <para style="s">अग्रिप्पा के सम्मुख स्पष्टीकरण
@@ -1500,7 +1500,7 @@
   <para style="p"><verse number="30" style="v" sid="ACT 26:30"/>तब राजा और राज्यपाल और बिरनीके और उनके साथ बैठनेवाले उठ खड़े हुए;
 <verse eid="ACT 26:30"/><verse number="31" style="v" sid="ACT 26:31"/>और अलग जाकर आपस में कहने लगे, “यह मनुष्य <char style="it" closed="true">ऐसा तो कुछ नहीं करता, जो मृत्यु-दण्ड या बन्दीगृह में डाले जाने के योग्य हो</char><note style="f" caller="+"> <char style="fr" closed="false">26:31 </char><char style="fq" closed="false">ऐसा तो कुछ नहीं करता, .... योग्य हो: </char><char style="ft" closed="false">यह निष्कर्ष था जो यहूदियों के द्वारा उसके विरुद्ध लगाए गए आरोप को सुनने के बाद आया था।</char></note>।
 <verse eid="ACT 26:31"/><verse number="32" style="v" sid="ACT 26:32"/>अग्रिप्पा ने फेस्तुस से कहा, “यदि यह मनुष्य कैसर की दुहाई न देता, तो छूट सकता था।”
-<verse eid="ACT 26:32"/><verse eid="ACT 26:32"/></para>
+<verse eid="ACT 26:32"/></para>
   <chapter eid="ACT 26"/>
   <chapter number="27" style="c" sid="ACT 27"/>
   <para style="s">पौलुस का रोम भेजा जाना
@@ -1514,14 +1514,14 @@
 <verse eid="ACT 27:6"/><verse number="7" style="v" sid="ACT 27:7"/>जब हम बहुत दिनों तक धीरे धीरे चलकर कठिनता से कनिदुस के सामने पहुँचे, तो इसलिए कि हवा हमें आगे बढ़ने न देती थी, हम सलमोने के सामने से होकर क्रेते की आड़ में चले;
 <verse eid="ACT 27:7"/><verse number="8" style="v" sid="ACT 27:8"/>और उसके किनारे-किनारे कठिनता से चलकर ‘शुभलंगरबारी’ नामक एक जगह पहुँचे, जहाँ से लसया नगर निकट था।
 <verse eid="ACT 27:8"/></para>
-  <para style="s">पौलुस की सलाह नज़रअंदाज़
+  <para style="s" vid="ACT 27:8">पौलुस की सलाह नज़रअंदाज़
 </para>
   <para style="p"><verse number="9" style="v" sid="ACT 27:9"/>जब बहुत दिन बीत गए, और जलयात्रा में जोखिम इसलिए होती थी कि उपवास के दिन अब बीत चुके थे, तो पौलुस ने उन्हें यह कहकर चेतावनी दी,
 <verse eid="ACT 27:9"/><verse number="10" style="v" sid="ACT 27:10"/>“हे सज्जनों, मुझे ऐसा जान पड़ता है कि इस यात्रा में विपत्ति और बहुत हानि, न केवल माल और जहाज की वरन् हमारे प्राणों की भी होनेवाली है।”
 <verse eid="ACT 27:10"/><verse number="11" style="v" sid="ACT 27:11"/>परन्तु सूबेदार ने कप्ता‍न और जहाज के स्वामी की बातों को पौलुस की बातों से बढ़कर माना।
 <verse eid="ACT 27:11"/><verse number="12" style="v" sid="ACT 27:12"/>वह बन्दरगाह जाड़ा काटने के लिये अच्छा न था; इसलिए बहुतों का विचार हुआ कि वहाँ से जहाज खोलकर यदि किसी रीति से हो सके तो <char style="it" closed="true">फीनिक्स</char><note style="f" caller="+"> <char style="fr" closed="false">27:12 </char><char style="fq" closed="false">फीनिक्स: </char><char style="ft" closed="false">यह एक बन्दरगाह या क्रेते के दक्षिण की ओर टिकने का एक स्थान था</char></note> में पहुँचकर जाड़ा काटें। यह तो क्रेते का एक बन्दरगाह है जो दक्षिण-पश्चिम और उत्तर-पश्चिम की ओर खुलता है।
 <verse eid="ACT 27:12"/></para>
-  <para style="s">समुद्र में तूफान
+  <para style="s" vid="ACT 27:12">समुद्र में तूफान
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 27:13"/>जब दक्षिणी हवा बहने लगी, तो उन्होंने सोचा कि उन्हें जिसकी जरूरत थी वह उनके पास थी, इसलिए लंगर उठाया और किनारे के किनारे, समुद्र तट के पास चल दिए।
 <verse eid="ACT 27:13"/><verse number="14" style="v" sid="ACT 27:14"/>परन्तु थोड़ी देर में जमीन की ओर से एक बड़ी आँधी उठी, जो ‘यूरकुलीन’ कहलाती है।
@@ -1539,7 +1539,7 @@
 <verse eid="ACT 27:24"/><verse number="25" style="v" sid="ACT 27:25"/>इसलिए, हे सज्जनों, ढाढ़स बाँधो; क्योंकि मैं परमेश्वर पर विश्वास करता हूँ, कि जैसा मुझसे कहा गया है, वैसा ही होगा।
 <verse eid="ACT 27:25"/><verse number="26" style="v" sid="ACT 27:26"/>परन्तु हमें किसी टापू पर जा टिकना होगा।”
 <verse eid="ACT 27:26"/></para>
-  <para style="s">जहाज का टूटना
+  <para style="s" vid="ACT 27:26">जहाज का टूटना
 </para>
   <para style="p"><verse number="27" style="v" sid="ACT 27:27"/>जब चौदहवीं रात हुई, और हम अद्रिया समुद्र में भटक रहे थे, तो आधी रात के निकट मल्लाहों ने अनुमान से जाना कि हम किसी देश के निकट पहुँच रहे हैं।
 <verse eid="ACT 27:27"/><verse number="28" style="v" sid="ACT 27:28"/>थाह लेकर उन्होंने बीस पुरसा गहरा पाया और थोड़ा आगे बढ़कर फिर थाह ली, तो पन्द्रह पुरसा पाया।
@@ -1561,7 +1561,7 @@
 <verse eid="ACT 27:41"/><verse number="42" style="v" sid="ACT 27:42"/>तब सिपाहियों का यह विचार हुआ कि बन्दियों को मार डालें; ऐसा न हो कि कोई तैर कर निकल भागे।
 <verse eid="ACT 27:42"/><verse number="43" style="v" sid="ACT 27:43"/>परन्तु सूबेदार ने पौलुस को बचाने की इच्छा से उन्हें इस विचार से रोका, और यह कहा, कि जो तैर सकते हैं, पहले कूदकर किनारे पर निकल जाएँ।
 <verse eid="ACT 27:43"/><verse number="44" style="v" sid="ACT 27:44"/>और बाकी कोई पटरों पर, और कोई जहाज की अन्य वस्तुओं के सहारे निकल जाएँ, इस रीति से सब कोई भूमि पर बच निकले।
-<verse eid="ACT 27:44"/><verse eid="ACT 27:44"/></para>
+<verse eid="ACT 27:44"/></para>
   <chapter eid="ACT 27"/>
   <chapter number="28" style="c" sid="ACT 28"/>
   <para style="s">माल्टा द्वीप में पौलुस का स्वागत
@@ -1578,7 +1578,7 @@
 <verse eid="ACT 28:8"/><verse number="9" style="v" sid="ACT 28:9"/>जब ऐसा हुआ, तो उस टापू के बाकी बीमार आए, और चंगे किए गए।
 <verse eid="ACT 28:9"/><verse number="10" style="v" sid="ACT 28:10"/>उन्होंने हमारा बहुत आदर किया, और जब हम चलने लगे, तो जो कुछ हमारे लिये आवश्यक था, जहाज पर रख दिया।
 <verse eid="ACT 28:10"/></para>
-  <para style="s">माल्टा द्वीप से रोम की ओर
+  <para style="s" vid="ACT 28:10">माल्टा द्वीप से रोम की ओर
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 28:11"/>तीन महीने के बाद हम सिकन्दरिया के एक जहाज पर चल निकले, जो उस टापू में जाड़े काट रहा था, और जिसका चिन्ह दियुसकूरी था।
 <verse eid="ACT 28:11"/><verse number="12" style="v" sid="ACT 28:12"/><char style="it" closed="true">सुरकूसा</char><note style="f" caller="+"> <char style="fr" closed="false">28:12 </char><char style="fq" closed="false">सुरकूसा: </char><char style="ft" closed="false">यह पूर्वी तट पर सिसिली के द्वीप की राजधानी था।</char></note> में लंगर डाल करके हम तीन दिन टिके रहे।
@@ -1588,7 +1588,7 @@
 <verse eid="ACT 28:15"/></para>
   <para style="p"><verse number="16" style="v" sid="ACT 28:16"/>जब हम रोम में पहुँचे, तो पौलुस को एक सिपाही के साथ जो उसकी रखवाली करता था, अकेले रहने की आज्ञा हुई।
 <verse eid="ACT 28:16"/></para>
-  <para style="s">पौलुस रोम में
+  <para style="s" vid="ACT 28:16">पौलुस रोम में
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 28:17"/>तीन दिन के बाद उसने यहूदियों के प्रमुख लोगों को बुलाया, और जब वे इकट्ठे हुए तो उनसे कहा, “हे भाइयों, मैंने अपने लोगों के या पूर्वजों की प्रथाओं के विरोध में कुछ भी नहीं किया, फिर भी बन्दी बनाकर यरूशलेम से रोमियों के हाथ सौंपा गया।
 <verse eid="ACT 28:17"/><verse number="18" style="v" sid="ACT 28:18"/>उन्होंने मुझे जाँचकर छोड़ देना चाहा, क्योंकि मुझ में मृत्यु के योग्य कोई दोष न था।
@@ -1602,25 +1602,25 @@
 <verse eid="ACT 28:24"/><verse number="25" style="v" sid="ACT 28:25"/>जब वे आपस में एकमत न हुए, तो पौलुस के इस एक बात के कहने पर चले गए, “पवित्र आत्मा ने यशायाह भविष्यद्वक्ता के द्वारा तुम्हारे पूर्वजों से ठीक ही कहा,
 <verse eid="ACT 28:25"/><verse number="26" style="v" sid="ACT 28:26"/>‘जाकर इन लोगों से कह,
 </para>
-  <para style="q">कि सुनते तो रहोगे, परन्तु न समझोगे,
+  <para style="q" vid="ACT 28:26">कि सुनते तो रहोगे, परन्तु न समझोगे,
 </para>
-  <para style="q">और देखते तो रहोगे, परन्तु न बूझोगे;
+  <para style="q" vid="ACT 28:26">और देखते तो रहोगे, परन्तु न बूझोगे;
 <verse eid="ACT 28:26"/></para>
   <para style="q"><verse number="27" style="v" sid="ACT 28:27"/>क्योंकि इन लोगों का मन मोटा,
 </para>
-  <para style="q">और उनके कान भारी हो गए हैं,
+  <para style="q" vid="ACT 28:27">और उनके कान भारी हो गए हैं,
 </para>
-  <para style="q">और उन्होंने अपनी आँखें बन्द की हैं,
+  <para style="q" vid="ACT 28:27">और उन्होंने अपनी आँखें बन्द की हैं,
 </para>
-  <para style="q">ऐसा न हो कि वे कभी आँखों से देखें,
+  <para style="q" vid="ACT 28:27">ऐसा न हो कि वे कभी आँखों से देखें,
 </para>
-  <para style="q">और कानों से सुनें,
+  <para style="q" vid="ACT 28:27">और कानों से सुनें,
 </para>
-  <para style="q">और मन से समझें
+  <para style="q" vid="ACT 28:27">और मन से समझें
 </para>
-  <para style="q">और फिरें,
+  <para style="q" vid="ACT 28:27">और फिरें,
 </para>
-  <para style="q">और मैं उन्हें चंगा करूँ।’ <char style="bdit" closed="true">(यशा. 6:9,10) </char>
+  <para style="q" vid="ACT 28:27">और मैं उन्हें चंगा करूँ।’ <char style="bdit" closed="true">(यशा. 6:9,10) </char>
 <verse eid="ACT 28:27"/></para>
   <para style="p"><verse number="28" style="v" sid="ACT 28:28"/>“अतः तुम जानो, कि परमेश्वर के इस उद्धार की कथा अन्यजातियों के पास भेजी गई है, और वे सुनेंगे।” <char style="bdit" closed="true">(भज. 67:2, भज. 98:3, यशा. 40:5) </char>
 <verse eid="ACT 28:28"/><verse number="29" style="v" sid="ACT 28:29"/>जब उसने यह कहा तो यहूदी आपस में बहुत विवाद करने लगे और वहाँ से चले गए।
